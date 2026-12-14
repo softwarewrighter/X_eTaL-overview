@@ -1,0 +1,234 @@
+# The X_eTaL family: every repository that holds .xtl/.xtlm code or
+# files asks of one that does. scripts/collect.py reads each one from
+# GitHub (never from a local working tree, which may be stale or busy),
+# so this file is the only list to keep current.
+#
+# tier: where a repository sits in the "stream" (upstream first)
+#   core       the language itself
+#   library    general libraries written in X_eTaL
+#   extension  Rust extensions, hosts, accelerators
+#   domain     domain libraries (ML, flow-based programming, ...)
+#   app        programs that dogfood the rest (demos, games, studies)
+#   tool       tooling the family uses (agents, goldens)
+#
+# asks_targets: how an asks file's name maps to the repository asked.
+#   The default rule (scripts/collect.py) handles xetal-asks.md,
+#   xetal-<x>-asks.md, X_eTaL-<x>-asks.md and <x>-asks.md; list a file
+#   here only when the default is wrong. "@prefix" means the file mixes
+#   targets and the id prefix decides (see id_prefixes).
+#
+# Found 2026-12-13 by listing every repository pushed since 2026-07 in
+# softwarewrighter and the sw-* / hardwarewrighter orgs and looking for
+# .xtl/.xtlm files and docs/*asks*.md.
+
+[[repo]]
+name = "X_eTaL"
+gh = "softwarewrighter/X_eTaL"
+tier = "core"
+about = "the language: lexer, parser, types, evaluator, CLI, live demo; keeps the inbound asks ledger docs/asks.toml"
+inbound_ledger = "docs/asks.toml"
+# Files in X_eTaL named <repo>-asks.md are generated *outbound* pages
+# (what each sibling must change), not asks X_eTaL makes.
+skip_asks_files = ["docs/asks.md", "docs/local-asks.md", "docs/*-asks.md"]
+
+[[repo]]
+name = "X_eTaL-libraries"
+gh = "softwarewrighter/X_eTaL-libraries"
+tier = "library"
+about = "general libraries (Strings, Format, Random, Bits, Matrix, Equations, ...)"
+
+[[repo]]
+name = "X_eTaL-data-structures"
+gh = "softwarewrighter/X_eTaL-data-structures"
+tier = "library"
+about = "data-structure libraries"
+
+[[repo]]
+name = "X_eTaL-algorithms"
+gh = "softwarewrighter/X_eTaL-algorithms"
+tier = "library"
+about = "algorithm libraries over the data structures"
+
+[[repo]]
+name = "X_eTaL-tensors"
+gh = "softwarewrighter/X_eTaL-tensors"
+tier = "library"
+about = "tensor libraries and notebooks"
+
+[[repo]]
+name = "X_eTaL-extensions"
+gh = "softwarewrighter/X_eTaL-extensions"
+tier = "extension"
+about = "Rust extensions (web, values, array files, boards, ...); queues inbound work under .agentrail-queue/"
+
+[[repo]]
+name = "X_eTaL-gpu"
+gh = "softwarewrighter/X_eTaL-gpu"
+tier = "extension"
+about = "GPU acceleration"
+
+[[repo]]
+name = "X_eTaL-graphics"
+gh = "softwarewrighter/X_eTaL-graphics"
+tier = "extension"
+about = "graphics host and operations"
+
+[[repo]]
+name = "X_eTaL-fpga"
+gh = "hardwarewrighter/X_eTaL-fpga"
+tier = "extension"
+about = "FPGA targets (not cloned on every machine)"
+
+[[repo]]
+name = "X_eTaL-ML"
+gh = "softwarewrighter/X_eTaL-ML"
+tier = "domain"
+about = "machine-learning libraries and demos"
+asks_targets = { "docs/fine-tuning-asks.md" = "X_eTaL-fine-tuning", "docs/gpu-asks.md" = "X_eTaL-gpu", "docs/manifolds-asks.md" = "X_eTaL-manifolds" }
+
+[[repo]]
+name = "X_eTaL-FBP"
+gh = "softwarewrighter/X_eTaL-FBP"
+tier = "domain"
+about = "flow-based programming"
+
+[[repo]]
+name = "X_eTaL-fine-tuning"
+gh = "softwarewrighter/X_eTaL-fine-tuning"
+tier = "domain"
+about = "fine-tuning studies on X_eTaL-ML"
+
+[[repo]]
+name = "X_eTaL-manifolds"
+gh = "softwarewrighter/X_eTaL-manifolds"
+tier = "domain"
+about = "manifold studies on X_eTaL-ML"
+
+[[repo]]
+name = "X_eTaL-demos"
+gh = "softwarewrighter/X_eTaL-demos"
+tier = "app"
+about = "demonstration programs"
+
+[[repo]]
+name = "X_eTaL-games"
+gh = "softwarewrighter/X_eTaL-games"
+tier = "app"
+about = "games"
+
+[[repo]]
+name = "X_eTaL-video"
+gh = "softwarewrighter/X_eTaL-video"
+tier = "app"
+about = "video production in X_eTaL"
+
+[[repo]]
+name = "X_eTaL-microservices"
+gh = "softwarewrighter/X_eTaL-microservices"
+tier = "app"
+about = "microservices on FBP"
+
+[[repo]]
+name = "X_eTaL-RSI"
+gh = "softwarewrighter/X_eTaL-RSI"
+tier = "app"
+about = "RSI study"
+
+[[repo]]
+name = "X_eTaL-RET"
+gh = "softwarewrighter/X_eTaL-RET"
+tier = "app"
+about = "RET study (on tensors)"
+asks_targets = { "docs/extensions-asks.md" = "X_eTaL-extensions", "docs/libraries-asks.md" = "X_eTaL-libraries", "docs/tensors-asks.md" = "X_eTaL-tensors" }
+
+[[repo]]
+name = "X_eTaL-WSP"
+gh = "softwarewrighter/X_eTaL-WSP"
+tier = "app"
+about = "WSP study (on X_eTaL-ML)"
+asks_targets = { "docs/asks.md" = "@prefix" }
+id_prefixes = { X = "X_eTaL", M = "X_eTaL-ML", L = "X_eTaL-libraries" }
+
+[[repo]]
+name = "X_eTaL-WSL"
+gh = "softwarewrighter/X_eTaL-WSL"
+tier = "app"
+about = "weight-space learning: populations of trained networks as data (new 2026-12-13)"
+asks_targets = { "docs/asks.md" = "@prefix" }
+id_prefixes = { X = "X_eTaL", E = "X_eTaL-extensions", M = "X_eTaL-ML", L = "X_eTaL-libraries" }
+
+[[repo]]
+name = "X_eTaL-circuits"
+gh = "softwarewrighter/X_eTaL-circuits"
+tier = "app"
+about = "circuit (interpretability) studies"
+asks_targets = { "docs/xetal-ml-asks.md" = "X_eTaL-ML" }
+
+[[repo]]
+name = "X_eTaL-idiom-finder"
+gh = "softwarewrighter/X_eTaL-idiom-finder"
+tier = "app"
+about = "idiom mining over the family's code"
+
+[[repo]]
+name = "evolving-game"
+gh = "sw-fun/evolving-game"
+tier = "app"
+about = "an evolving game (sw-fun; not cloned on every machine)"
+asks_targets = { "docs/agentrail-asks.md" = "agentrail-rs" }
+
+[[repo]]
+name = "try-forma"
+gh = "softwarewrighter/try-forma"
+tier = "app"
+about = "Forma experiments on X_eTaL-graphics"
+asks_targets = { "docs/graphics-asks.md" = "X_eTaL-graphics" }
+
+[[repo]]
+name = "snowflow_demo-fork"
+gh = "softwarewrighter/snowflow_demo-fork"
+tier = "app"
+about = "snowflow demo ported to X_eTaL"
+
+[[repo]]
+name = "console-3D"
+gh = "softwarewrighter/console-3D"
+tier = "app"
+about = "3D console models (some .xtl)"
+
+[[repo]]
+name = "s1130-3D"
+gh = "softwarewrighter/s1130-3D"
+tier = "app"
+about = "IBM 1130 3D model (some .xtl)"
+
+[[repo]]
+name = "s5100-3D"
+gh = "softwarewrighter/s5100-3D"
+tier = "app"
+about = "IBM 5100 3D model (some .xtl)"
+
+[[repo]]
+name = "hex1000"
+gh = "hardwarewrighter/hex1000"
+tier = "app"
+about = "hex1000 hardware (some .xtl; pinned by X_eTaL-extensions)"
+
+[[repo]]
+name = "sw-ga144"
+gh = "sw-embed/sw-ga144"
+tier = "app"
+about = "GA144 work (a couple of .xtl)"
+
+[[repo]]
+name = "X_eTaL-skills"
+gh = "softwarewrighter/X_eTaL-skills"
+tier = "tool"
+about = "agent skills for writing X_eTaL"
+
+[[repo]]
+name = "agentrail-rs"
+gh = "sw-vibe-coding/agentrail-rs"
+tier = "tool"
+about = "the saga/step tool every repository uses"
+fetch = false

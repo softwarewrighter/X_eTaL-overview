@@ -1,0 +1,8 @@
+number = 2
+slug = "triage-xetal-disagreements"
+status = "pending"
+description = "Walk docs/status.md Disagreements; record the action for each in the asker's ..."
+role = "production"
+context_files = []
+created_at = "2026-12-13T17:19:37"
+commits = []

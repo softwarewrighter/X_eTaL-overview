@@ -1,0 +1,1 @@
+Give each sibling its docs/actions page as a step in its own saga; normalize asks files (ids, status words, prose into tables).

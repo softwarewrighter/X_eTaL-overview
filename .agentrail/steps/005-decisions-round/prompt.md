@@ -1,0 +1,1 @@
+Walk docs/decisions.md with the user; record answers in data/decisions.toml and where they govern.

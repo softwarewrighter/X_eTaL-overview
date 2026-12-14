@@ -1,0 +1,1 @@
+Build the registry, mirrors, collector, report pages, process doc and decisions queue; first analysis of all repositories.

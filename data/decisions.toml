@@ -1,0 +1,116 @@
+# Questions for the user, with enough context to answer. scripts/report.py
+# renders docs/decisions.md. An agent that needs a decision adds an entry
+# here (id D-<SLUG>, state "open"), with options and a recommendation, and
+# links it from the ask or step that waits. On an answer: state = "answered",
+# answer, answered (date), and the record goes where the decision governs
+# (X_eTaL: docs/lang-choices.md).
+
+[[decision]]
+id = "D-HUB"
+state = "open"
+priority = "P0"
+question = "Is X_eTaL-overview the canonical inbound ledger for every upstream except X_eTaL?"
+raised_by = "X_eTaL-overview"
+raised_in = "initial analysis, 2026-12-13"
+blocks = "every non-X_eTaL upstream's triage"
+context = """Only X_eTaL keeps an inbound ledger (docs/asks.toml, repros run by its gate). X_eTaL-libraries, -extensions, -ML, -gpu, -graphics, -tensors, -FBP, -fine-tuning, -manifolds, -data-structures and -algorithms have none: the asker's file is the only record, and several askers note they keep it "by hand at each re-pin". About 90 open asks target these repositories."""
+options = [
+  "A: each upstream keeps its own docs/asks.toml like X_eTaL (copy scripts/asks.py); the overview aggregates.",
+  "B: the overview keeps one data/inbound/<upstream>.toml per upstream (state, plan step, reason); upstream agents update it here.",
+  "C: no inbound ledgers; the askers' files stay the only record and the overview only reports.",
+]
+recommendation = "A for X_eTaL-libraries and X_eTaL-extensions (most inbound asks, real repros possible), B for the rest until they have enough asks to justify it. X_eTaL stays the language upstream; this repository is the coordination hub, not a code upstream."
+
+[[decision]]
+id = "D-DECLINED-OPEN"
+state = "open"
+priority = "P1"
+question = "Asks X_eTaL declined that the askers still list as open: close them as declined, or reopen upstream?"
+raised_by = "X_eTaL-overview"
+raised_in = "docs/status.md, disagreements"
+blocks = "X_eTaL-libraries X6, X7, X8 (and similar rows)"
+context = """X_eTaL's ledger declines (or defers to the wish list) big integers (X6), matrix divide / domino (X7) and dyadic format (X8); X_eTaL-libraries keeps them "open" with workarounds (Floats; Gauss-Jordan in Matrix; Format builds digits). All three can live in libraries (Matrix's solve, Format), and big integers fit the type-extension mechanism planned for complex numbers."""
+options = [
+  "A: askers mark them declined (with X_eTaL's reason) and keep the library workaround as the answer.",
+  "B: reopen one or more upstream (say which and why).",
+]
+recommendation = "A: consistent with keeping the base language small. Revisit big integers only together with complex numbers (D-COMPLEX)."
+
+[[decision]]
+id = "D-COMPLEX"
+state = "open"
+priority = "P2"
+question = "Complex numbers: build them (X_eTaL Saga 31), and as a built-in type or through the type-extension mechanism?"
+raised_by = "X_eTaL (lang-choices section 15); asked by X_eTaL-demos (mandelbrot, julia)"
+raised_in = "X_eTaL docs/lang-choices.md section 15, docs/plan.md Saga 31 (undecided)"
+blocks = "X_eTaL-demos #10; FFT work"
+context = """The literal `3j4` is reserved (a lex error today). The demos use two Float planes as the workaround, which works. lang-choices lists complex numbers 'via the same type-extension mechanism' as an option."""
+options = [
+  "A: not now; keep the two-plane workaround and mark the ask declined-for-now.",
+  "B: a type extension (library-defined numeric type) plus the `3j4` literal.",
+  "C: a built-in element kind.",
+]
+recommendation = "A until a second asker needs it; if built, B, which also answers big integers."
+
+[[decision]]
+id = "D-ACCEL"
+state = "open"
+priority = "P1"
+question = "Where does the accelerator IR live: in X_eTaL (components/accel) or in an extension repository, with X_eTaL only giving a stable Core dump?"
+raised_by = "X_eTaL-gpu (G1, G2, G4, G6) and X_eTaL-fpga (F1, F2, F4, F7)"
+raised_in = "their docs/xetal-asks.md"
+blocks = "8 asks across two repositories, most marked blocked"
+context = """Both ask the same: a typed dataflow IR, lowering from Core, a stable `xetal core` dump, and target selection on the command line. Putting the IR in X_eTaL grows the core; putting it in an extension needs only a stable Core contract (G4/F4) and a crate API from source to Core (G11)."""
+options = [
+  "A: X_eTaL gives a stable, versioned Core dump and a source-to-Core crate API; the IR and lowering live in a shared extension crate.",
+  "B: X_eTaL owns the IR and the lowering.",
+]
+recommendation = "A: it keeps the language small and lets GPU and FPGA share one IR without a language release per change."
+
+[[decision]]
+id = "D-TAILCALLS"
+state = "open"
+priority = "P2"
+question = "Proper tail calls (constant stack for self-calls in tail position) in the evaluator?"
+raised_by = "X_eTaL-algorithms (X2), X_eTaL-fpga (F14, 'asked by the user 2026-10-14')"
+raised_in = "their asks files"
+blocks = "loops without a count"
+context = "A runtime change, no new syntax or type. Today a loop is guarded recursion and deep recursion overflows; `p_ower` covers counted loops."
+options = ["A: yes, self tail calls only.", "B: general tail calls.", "C: no; a library `w_hile` over p_ower."]
+recommendation = "A: cheap, invisible to the language, and closes two asks."
+
+[[decision]]
+id = "D-TEXT-BYTES"
+state = "open"
+priority = "P2"
+question = "Text questions still open in lang-choices section 15: normalization beyond literals, and a compact in-memory form for character arrays."
+raised_by = "X_eTaL (lang-choices section 15)"
+raised_in = "X_eTaL docs/lang-choices.md section 15"
+blocks = "X_eTaL-libraries X16 ([]U_CHAR beyond ASCII) indirectly"
+context = "Decided: one text model (D221), file encodings, `[]U_CHAR` for any code point (QD7), glyphs (D222); bytes now come as the Byte type (T12, step 279). Still open: NFC beyond literals (files, comparing, searching); a one/two/four-byte storage form invisible to programs."
+options = ["A: normalize on read and compare; compact storage later as a speed item.", "B: literals only; leave the rest to a Unicode library."]
+recommendation = "B for now (smallest base), revisit with a measured need."
+
+[[decision]]
+id = "D-GRAPHICS-QUESTIONS"
+state = "open"
+priority = "P1"
+question = "X_eTaL-graphics' six questions to X_eTaL-extensions (G1-G8): supported third-party hosts, a registration hook, continuous drawing, API-change notices, scene vs graphics for GPU drawing."
+raised_by = "X_eTaL-graphics"
+raised_in = "X_eTaL-graphics docs/xetal-asks.md, 'The six questions'"
+blocks = "X_eTaL-graphics Saga 3+, evolving-game's 3D asks, try-forma"
+context = "Written as prose with no status; X_eTaL-extensions has no record of having answered. G6 (should `scene` gain its own wgpu path or draw through graphics?) is an architecture choice."
+options = ["A: graphics is the one GPU drawing path; extensions supports downstream hosts and a registration hook.", "B: scene gets its own wgpu path."]
+recommendation = "A (one GPU path); ask the extensions agent to answer each question in writing."
+
+[[decision]]
+id = "D-ONE-XETAL"
+state = "open"
+priority = "P1"
+question = "Should every sibling be required to sit on one X_eTaL commit (a family-wide pin train), or may pins drift?"
+raised_by = "evolving-game (#1 to X_eTaL-graphics: 'One X_eTaL', its rule D11)"
+raised_in = "evolving-game docs/xetal-graphics-asks.md"
+blocks = "repositories that combine two siblings pinned at different X_eTaL commits"
+context = "Pins drift widely (docs/repos.md shows some hundreds of commits behind). A combined program (graphics + extensions + libraries) needs them on one X_eTaL."
+options = ["A: a weekly family pin train: the overview names a known-good X_eTaL commit and each sibling moves to it.", "B: let pins drift; combine only at release tags.", "C: X_eTaL tags releases more often; siblings pin tags."]
+recommendation = "C with A as its process: a tag every week or two, and the overview tracks who is on it."

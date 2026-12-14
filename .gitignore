@@ -1,0 +1,7 @@
+# Bare mirrors of every family repository (scripts/mirror.sh)
+/.cache/
+/.venv/
+__pycache__/
+# agentrail raw session transcripts (large, local only)
+.agentrail/sessions/*.jsonl
+.agentrail-archive/*/sessions/*.jsonl

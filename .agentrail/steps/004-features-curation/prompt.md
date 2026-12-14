@@ -1,0 +1,1 @@
+Empty the Unsorted feature group in data/features.toml; one feature per capability with phase and gating asks.

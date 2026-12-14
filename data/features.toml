@@ -1,0 +1,88 @@
+# Features the asks add up to. scripts/report.py puts each ask in the
+# first feature whose `match` pattern (a regex over the ask text) hits it,
+# or that names it in `asks` ("asker→target:id"). `rung` is where the
+# overview thinks the work belongs (docs/process.md, the extension ladder).
+# Order matters: specific features first.
+
+[[feature]]
+name = "Speed: kernels, matrix product, scans"
+rung = "X_eTaL runtime (no language change)"
+match = ["i_nner", "multiply-add", "kernel", "quadratic", "O\\(n\\^2\\)", "faster", "slow", "regression", "Fast paths", "storage when nothing else", "Reading one item costs"]
+note = "The largest cluster of open asks, from many askers; X_eTaL's Saga 22 (vector kernels) is the plan of record."
+
+[[feature]]
+name = "Host bindings: arrays in and out, in-process API, native hook"
+rung = "X_eTaL host crates (Saga 23), then extensions"
+match = ["xetal-play", "native hook", "without text", "in binary", "Rust API", "crate API", "\\[\\]S_VO", "memory store"]
+
+[[feature]]
+name = "Accelerator IR and lowering (GPU, FPGA)"
+rung = "extension (X_eTaL-gpu / -fpga), with a stable Core dump from X_eTaL"
+match = ["accelerator IR", "lowering", "Core IR dump", "Device selection", "Target selection", "Sized integer", "static shapes", "Tuples in the lowering"]
+note = "X_eTaL-gpu and X_eTaL-fpga ask for the same four things (G1/F1, G2/F2, G4/F4, G6/F7). Decision D-ACCEL asks where the IR lives."
+
+[[feature]]
+name = "Array files (XTLARR01, safetensors)"
+rung = "extension (X_eTaL-extensions' xetal-arrayfile)"
+match = ["XTLARR01", "safetensors", "array file", "array-file"]
+
+[[feature]]
+name = "Numbers: big ints, complex, bits, formatting"
+rung = "mostly libraries; complex numbers via the type-extension mechanism"
+match = ["Big whole numbers", "Complex numbers", "Float's bits", "Number formatting", "e_ncode", "Matrix divide"]
+note = "Several of these were declined by X_eTaL but stay open in the askers' files (see decisions D-DECLINED-OPEN)."
+
+[[feature]]
+name = "Text: Unicode, boxed strings, joins"
+rung = "X_eTaL (text model D221) and Strings library"
+match = ["U_CHAR", "boxed strings", "boxed texts", "empty result typed `Char`", "f_ormat` of a tuple", "Numbers in data files"]
+
+[[feature]]
+name = "Type checker bugs (Never, generalization)"
+rung = "X_eTaL type checker (bugs: always accepted)"
+match = ["`Never`", "Never", "not generic", "fixed too early", "open numeric type", "rebinds an immutable"]
+
+[[feature]]
+name = "Loops and tail calls"
+rung = "X_eTaL runtime (no new syntax)"
+match = ["tail", "seeded left fold", "without a count", "three arguments"]
+
+[[feature]]
+name = "Diagnostics, lints, docs of the contract"
+rung = "X_eTaL tooling"
+match = ["lint", "error\\[", "Fold orders", "minimum Rust", "macro contract", "notice when", "Say why", "xetal doc", "unspecified", "generated site", "Stronger lint", "escapes"]
+
+[[feature]]
+name = "Pages, terminal, notebook, playground"
+rung = "X_eTaL web crates"
+match = ["terminal pane", "notebook", "playground", "evaluation trace", "Host events", "time: a quad"]
+
+[[feature]]
+name = "Graphics host and scenes"
+rung = "extension (X_eTaL-graphics, X_eTaL-extensions' bridge)"
+match = ["Surface", "window", "GLB", "skinning", "Shadows", "overlay from SVG", "Water", "Events for a game", "host built outside", "registration hook", "scene", "starter", "forma", "lints\\] workspace", "freshly built library", "piece's own name", "Weather", "light at a place", "Sound", "Music"]
+
+[[feature]]
+name = "Mathematics libraries (Matrix, Trig, Special, Equations, Geometry)"
+rung = "general libraries (X_eTaL-libraries)"
+match = ["Matrix", "Trig", "Special library", "Equations", "derivative", "differentiation", "gradients", "LaTeX", "eigen", "Singular", "SVD", "Procrustes", "Cholesky", "Sinkhorn", "Integrators", "divergence", "distances", "g_cd", "GELU", "angles", "determinants", "Forman", "nearest", "scan seeded"]
+
+[[feature]]
+name = "Library odds and ends (Random, Strings, Graphs, Check, Plot)"
+rung = "general libraries (X_eTaL-libraries)"
+match = ["Random", "Strings", "g_raph<", "Check's", "Plot", "presets", "array words", "Tensor \\(", "Contract \\(", "Neural, Conv"]
+
+[[feature]]
+name = "ML libraries and studies"
+rung = "domain library (X_eTaL-ML)"
+match = ["QLoRA", "mixture-of-experts", "MoE", "transformer", "Attention", "in-context", "Flow's mathematics", "scripts, shared", "Pin X_eTaL-ML", "newer X_eTaL inside"]
+
+[[feature]]
+name = "Flow-based programming contracts"
+rung = "domain library (X_eTaL-FBP)"
+match = ["Packet", "Port contracts", "placement", "per delivery"]
+
+[[feature]]
+name = "Data structures and algorithms"
+rung = "general libraries (data-structures / algorithms)"
+match = ["binary tree", "trace shape", "stack, queue"]

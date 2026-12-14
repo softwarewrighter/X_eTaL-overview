@@ -1,0 +1,1 @@
+For each upstream without an inbound ledger, place every open ask on the extension ladder and recommend take, redirect or decline; questions to data/decisions.toml.

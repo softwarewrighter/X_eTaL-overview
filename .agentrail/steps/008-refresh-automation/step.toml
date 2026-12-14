@@ -1,0 +1,8 @@
+number = 8
+slug = "refresh-automation"
+status = "pending"
+description = "Schedule mirror/collect/report and commit the pages; fail on a new unparsed a..."
+role = "production"
+context_files = []
+created_at = "2026-12-13T17:19:37"
+commits = []

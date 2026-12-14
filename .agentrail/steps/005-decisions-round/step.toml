@@ -1,0 +1,8 @@
+number = 5
+slug = "decisions-round"
+status = "pending"
+description = "Walk docs/decisions.md with the user; record answers in data/decisions.toml a..."
+role = "production"
+context_files = []
+created_at = "2026-12-13T17:19:37"
+commits = []
