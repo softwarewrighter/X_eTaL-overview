@@ -1,8 +1,9 @@
 number = 1
 slug = "bootstrap"
-status = "in-progress"
+status = "completed"
 description = "Build the registry, mirrors, collector, report pages, process doc and decisio..."
 role = "production"
 context_files = []
 created_at = "2026-12-13T17:19:37"
-commits = []
+completed_at = "2026-12-13T17:19:48"
+commits = ["1fc61194f8e540e207dfb5c53258a8eb1c7547e9"]
