@@ -1,0 +1,1 @@
+Added X_eTaL-shaders, reasoning-from-scratch (feat/xetal), train-xetal, modular-fork; branch support in the mirrors; scripts/discover.py scans every branch; pages refreshed (362 asks).
