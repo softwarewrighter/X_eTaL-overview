@@ -381,7 +381,8 @@ upstream; this repository is the coordination hub. Read
   `finished.md`, `history.md`, `repos.md`, `features.md`, `decisions.md`
   and `docs/actions/` come from `scripts/report.py`. Edit the inputs:
   `repos.toml`, `data/features.toml`, `data/decisions.toml`.
-- **Refresh before a judgment**: `scripts/mirror.sh`, then
+- **Refresh before a judgment**: `.venv/bin/python scripts/discover.py`
+  (repositories missing from `repos.toml`), `scripts/mirror.sh`, then
   `.venv/bin/python scripts/collect.py` and `scripts/report.py`. Commit
   `data/*.json` with the pages so the record matches what was read.
 - **Keep the base language small.** When triaging, apply the extension

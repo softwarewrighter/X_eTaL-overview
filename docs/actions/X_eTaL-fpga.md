@@ -7,7 +7,7 @@ FPGA targets (not cloned on every machine). Head: 4be77d8 2026-12-05 plan: X_eTa
 
 ## As an asker
 
-- **Re-pin X_eTaL** (`XETAL_COMMIT` is 215 commits behind, pinned 2026-11-29): unblocks F6, F11; then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL** (`XETAL_COMMIT` is 234 commits behind, pinned 2026-11-29): unblocks F6, F11; then re-run the gates and drop the workarounds.
 - **Re-pin X_eTaL-extensions** (`XETAL_EXTENSIONS_COMMIT` is 269 commits behind, pinned 2026-10-15); then re-run the gates and drop the workarounds.
 - **Re-pin X_eTaL-libraries** (`XETAL_LIBRARIES_COMMIT` is 182 commits behind, pinned 2026-10-08); then re-run the gates and drop the workarounds.
 - `F3` (X_eTaL): declined upstream: record it, redirect, or argue again. Ask: **Sized integer types and static shapes** (research7 section 12, "Types become surprisingly valuable": `i8[16]`, `i16[1…

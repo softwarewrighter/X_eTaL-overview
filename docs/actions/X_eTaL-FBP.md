@@ -8,7 +8,7 @@ flow-based programming. Head: 62795a7 2026-12-06 chore: complete Saga 2 step 5 (
 ## As an asker
 
 - **Re-pin X_eTaL-libraries** (`LIBRARIES_COMMIT` is 24 commits behind, pinned 2026-11-15); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL** (`XETAL_COMMIT` is 215 commits behind, pinned 2026-11-29); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL** (`XETAL_COMMIT` is 234 commits behind, pinned 2026-11-29); then re-run the gates and drop the workarounds.
 - `X4` (X_eTaL): not in X_eTaL's ledger. Ask: A lambda given to a function that answers a closure is fixed too early: in `'{ v -> f_loor v }`, `f_loor` is `Num a =>…
 - `X5` (X_eTaL): not in X_eTaL's ledger. Ask: A top-level definition used before it is written is not generic: its first use fixes its type. `u:f_l := { x -> u:g_en…
 

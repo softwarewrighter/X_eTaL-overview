@@ -705,6 +705,28 @@
    "first": true
   },
   {
+   "repo": "X_eTaL-data-structures",
+   "target": "X_eTaL-libraries",
+   "id": "XL1",
+   "date": "2026-12-13T16:08:31-08:00",
+   "commit": "32183aa7",
+   "bucket": "landed",
+   "status": "landed (ce4d208)",
+   "ask": "Numbers' `g_cd` (and `l_cm`, which calls it) on whole arrays: Euclid's algorithm on every pair at once, not one pair at a time through `e_ach`",
+   "first": false
+  },
+  {
+   "repo": "X_eTaL-data-structures",
+   "target": "X_eTaL-libraries",
+   "id": "XL2",
+   "date": "2026-12-13T16:08:31-08:00",
+   "commit": "32183aa7",
+   "bucket": "blocked",
+   "status": "open",
+   "ask": "Numbers' `g_cd` on a single pair: Euclid's plain recursion, as before XL1, when the arguments hold one pair",
+   "first": true
+  },
+  {
    "repo": "X_eTaL-algorithms",
    "target": "X_eTaL",
    "id": "X1",
@@ -1032,6 +1054,17 @@
    "bucket": "landed",
    "status": "landed at 63421ce (X_eTaL step 274; found at bcdd353)",
    "ask": "A rounding built-in: at bcdd353 `r_ound 2.5` was `error[unknown-builtin]`; `f_loor` and `c_eiling` existed. Quantization rounds to the nearest integer, and ML l",
+   "first": false
+  },
+  {
+   "repo": "X_eTaL-tensors",
+   "target": "X_eTaL",
+   "id": "T1",
+   "date": "2026-12-14T17:24:07-08:00",
+   "commit": "e6727fcc",
+   "bucket": "declined",
+   "status": "dropped: declined upstream (2026-12-11, X_eTaL step 274's note: the `m_ax`/`m_in` form stays; X_eTaL-libraries X17; upst",
+   "ask": "A comparison's result has an open numeric type (`(Num b, Truthy b)`), so a shape computed with one infers a result type the caller must fix: `p + (p = 1) * q - ",
    "first": false
   },
   {
@@ -1695,6 +1728,149 @@
    "first": true
   },
   {
+   "repo": "X_eTaL-shaders",
+   "target": "X_eTaL",
+   "id": "X1",
+   "date": "2026-12-15T13:13:20-08:00",
+   "commit": "7276c7aa",
+   "bucket": "blocked",
+   "status": "not yet taken (supports X_eTaL's ledger GPU11, new there)",
+   "ask": "a promised crate API from source to Core: parse a program, load its libraries, give each definition's Core and source span. At X_eTaL d02110b8 X_eTaL-gpu's lowe",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-shaders",
+   "target": "X_eTaL-gpu",
+   "id": "GP1",
+   "date": "2026-12-15T13:13:20-08:00",
+   "commit": "7276c7aa",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "`components/lower` and `components/xir` kept building on the X_eTaL that X_eTaL-graphics and X_eTaL-extensions pin (c8b09e7a today: it does), and their public f",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-shaders",
+   "target": "X_eTaL-gpu",
+   "id": "GP2",
+   "date": "2026-12-15T13:13:20-08:00",
+   "commit": "7276c7aa",
+   "bucket": "blocked",
+   "status": "not yet taken (its own G9 asks X_eTaL the same)",
+   "ask": "a tuple result as several program outputs: `{ p c -> ((p c_at 0.0 1.0), c) }` is refused with \"the function gives a tuple, which the device cannot return\"",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-shaders",
+   "target": "X_eTaL-gpu",
+   "id": "GP3",
+   "date": "2026-12-15T13:13:20-08:00",
+   "commit": "7276c7aa",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "map operations for `a_tan`, `t_anh`, `e_rf` and `c_eiling`: each refused as \"outside the subset the device runs\"",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-shaders",
+   "target": "X_eTaL-gpu",
+   "id": "GP4",
+   "date": "2026-12-15T13:13:20-08:00",
+   "commit": "7276c7aa",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "an opaque operation: a named function the caller registers, with its result type, kept in XIR as a call and given meaning by the backend (texture sampling, scre",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-shaders",
+   "target": "X_eTaL-gpu",
+   "id": "GP5",
+   "date": "2026-12-15T13:13:20-08:00",
+   "commit": "7276c7aa",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "`lower_function_regions` without starting a thread (or with the caller choosing), so that it runs in a browser",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-shaders",
+   "target": "X_eTaL-gpu",
+   "id": "GP6",
+   "date": "2026-12-15T13:13:20-08:00",
+   "commit": "7276c7aa",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "source lines from `lower_function`: every value it makes is recorded as \"the accelerated function\", and a refusal has no line",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-shaders",
+   "target": "X_eTaL-gpu",
+   "id": "GP7",
+   "date": "2026-12-15T13:13:20-08:00",
+   "commit": "7276c7aa",
+   "bucket": "blocked",
+   "status": "not yet taken (supports X_eTaL-extensions' E12)",
+   "ask": "a WGSL compute backend for XIR, on a wgpu device the caller gives",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-shaders",
+   "target": "X_eTaL-graphics",
+   "id": "GR1",
+   "date": "2026-12-15T13:13:20-08:00",
+   "commit": "7276c7aa",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "a pipeline made from WGSL given at run time, checked against its interface first, for the flat triangles (`Triangle::flat`) and then the lit meshes",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-shaders",
+   "target": "X_eTaL-graphics",
+   "id": "GR2",
+   "date": "2026-12-15T13:13:20-08:00",
+   "commit": "7276c7aa",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "agree the interfaces `flat-v1`, `surface-v1`, `instanced-v1` and `post-v1` as versioned contracts (docs/plan.md S10): what each pipeline gives a shader and expe",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-shaders",
+   "target": "X_eTaL-graphics",
+   "id": "GR3",
+   "date": "2026-12-15T13:13:20-08:00",
+   "commit": "7276c7aa",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "a shader as a resource of the facade: load one from its artifacts, set it on a mesh, change its uniforms, release it (the research proposes `gx:s_haderLoad!`, `",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-shaders",
+   "target": "X_eTaL-graphics",
+   "id": "GR4",
+   "date": "2026-12-15T13:13:20-08:00",
+   "commit": "7276c7aa",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "its plan's research track lists \"X_eTaL to WGSL shader generation\": point it here",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-shaders",
+   "target": "X_eTaL-libraries",
+   "id": "L1",
+   "date": "2026-12-15T13:13:20-08:00",
+   "commit": "7276c7aa",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "Vector3's arithmetic apart from its checks, so that one definition serves the CPU and a shader. Today `l:d_ot` checks shapes (which fold away) and that its argu",
+   "first": true
+  },
+  {
    "repo": "X_eTaL-fpga",
    "target": "X_eTaL",
    "id": "F1",
@@ -2166,6 +2342,83 @@
    "status": "landed (step manifolds-asks)",
    "ask": "",
    "first": true
+  },
+  {
+   "repo": "X_eTaL-ML",
+   "target": "reasoning",
+   "id": "RM1",
+   "date": "2026-12-14T11:56:06-08:00",
+   "commit": "4b176939",
+   "bucket": "progress",
+   "status": "planned (step rm-attention)",
+   "ask": "",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-ML",
+   "target": "reasoning",
+   "id": "RM2",
+   "date": "2026-12-14T11:56:06-08:00",
+   "commit": "4b176939",
+   "bucket": "progress",
+   "status": "planned (step rm-attention)",
+   "ask": "",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-ML",
+   "target": "reasoning",
+   "id": "RM3",
+   "date": "2026-12-14T11:56:06-08:00",
+   "commit": "4b176939",
+   "bucket": "progress",
+   "status": "planned (step rm-attention)",
+   "ask": "",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-ML",
+   "target": "reasoning",
+   "id": "RM4",
+   "date": "2026-12-14T11:56:06-08:00",
+   "commit": "4b176939",
+   "bucket": "landed",
+   "status": "landed (step rm-norm-sample, 2026-12-14)",
+   "ask": "",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-ML",
+   "target": "reasoning",
+   "id": "RM5",
+   "date": "2026-12-14T11:56:06-08:00",
+   "commit": "4b176939",
+   "bucket": "progress",
+   "status": "planned (step rm-kl)",
+   "ask": "",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-ML",
+   "target": "reasoning",
+   "id": "RM6",
+   "date": "2026-12-14T11:56:06-08:00",
+   "commit": "4b176939",
+   "bucket": "landed",
+   "status": "landed (step rm-norm-sample, 2026-12-14)",
+   "ask": "",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-ML",
+   "target": "reasoning",
+   "id": "RM5",
+   "date": "2026-12-14T20:28:53-08:00",
+   "commit": "456250f9",
+   "bucket": "landed",
+   "status": "landed (step rm-kl, 2026-12-14)",
+   "ask": "",
+   "first": false
   },
   {
    "repo": "X_eTaL-ML",
@@ -2643,23 +2896,23 @@
   {
    "repo": "X_eTaL-ML",
    "target": "X_eTaL",
-   "id": "E1",
-   "date": "2026-10-23T07:29:48-07:00",
-   "commit": "235ee83e",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "A descending range, `sum t:=T..1 | dz[t-1]`, is not refused by the reader: the expansion dies with `error[domain]: a count cannot be -1` at the call, which name",
-   "first": false
-  },
-  {
-   "repo": "X_eTaL-ML",
-   "target": "X_eTaL",
    "id": "E3",
    "date": "2026-10-23T07:29:48-07:00",
    "commit": "235ee83e",
    "bucket": "removed",
    "status": "removed from the asks file",
    "ask": "The caller's functions by name: `D(z[k])` and `eps_theta(z[k], t, c)` are refused (`d_ecode is not a function of an equation (exp, log, sqrt, abs, max, min)`). ",
+   "first": false
+  },
+  {
+   "repo": "X_eTaL-ML",
+   "target": "X_eTaL",
+   "id": "E1",
+   "date": "2026-10-23T07:29:48-07:00",
+   "commit": "235ee83e",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "A descending range, `sum t:=T..1 | dz[t-1]`, is not refused by the reader: the expansion dies with `error[domain]: a count cannot be -1` at the call, which name",
    "first": false
   },
   {
@@ -5710,6 +5963,39 @@
    "first": true
   },
   {
+   "repo": "X_eTaL-WSL",
+   "target": "X_eTaL",
+   "id": "X1",
+   "date": "2026-12-13T17:08:12-08:00",
+   "commit": "98a7023d",
+   "bucket": "blocked",
+   "status": "not yet taken; to be measured (Saga 1 step 3)",
+   "ask": "X_eTaL Saga 22 (vector kernels; its ask M16): a kernel for `'+ '* i_nner` on Float matrices; this repository adds its numbers (training a zoo member) to the exi",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-WSL",
+   "target": "X_eTaL-extensions",
+   "id": "E1",
+   "date": "2026-12-13T17:08:12-08:00",
+   "commit": "98a7023d",
+   "bucket": "blocked",
+   "status": "not yet taken; to be measured",
+   "ask": "X_eTaL-extensions Saga 20 (`tensors`): its kernels, and later a threaded matrix product, for training a weight autoencoder",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-WSL",
+   "target": "X_eTaL-extensions",
+   "id": "E2",
+   "date": "2026-12-13T17:08:12-08:00",
+   "commit": "98a7023d",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "X_eTaL-extensions Saga 19's array files (XTLARR01, safetensors) readable from X_eTaL, for zoos past what text weights allow",
+   "first": true
+  },
+  {
    "repo": "X_eTaL-circuits",
    "target": "X_eTaL-extensions",
    "id": "X1",
@@ -5785,6 +6071,215 @@
    "status": "open",
    "ask": "The playground opens a program given in its URL (for example `#src=` with the program encoded), so a page can link to it with code filled in",
    "first": true
+  },
+  {
+   "repo": "reasoning-from-scratch",
+   "target": "X_eTaL-ML",
+   "id": "RM1",
+   "date": "2026-12-11T11:41:35-08:00",
+   "commit": "9626dcbe",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "Rotary position embedding, split-halves form, configurable base theta, applied at given absolute positions",
+   "first": true
+  },
+  {
+   "repo": "reasoning-from-scratch",
+   "target": "X_eTaL-ML",
+   "id": "RM2",
+   "date": "2026-12-11T11:41:35-08:00",
+   "commit": "9626dcbe",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "Multi-head grouped-query attention: query heads sharing key and value heads, an optional per-head normalization of queries and keys, a causal mask with a positi",
+   "first": true
+  },
+  {
+   "repo": "reasoning-from-scratch",
+   "target": "X_eTaL-ML",
+   "id": "RM3",
+   "date": "2026-12-11T11:41:35-08:00",
+   "commit": "9626dcbe",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "A key and value cache for incremental decoding: prefill, append one position, read for attention",
+   "first": true
+  },
+  {
+   "repo": "reasoning-from-scratch",
+   "target": "X_eTaL-ML",
+   "id": "RM4",
+   "date": "2026-12-11T11:41:35-08:00",
+   "commit": "9626dcbe",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "Nucleus (top-p) filtering in Sample, keeping the token that crosses p and renormalizing; Sample's plan row lists it",
+   "first": true
+  },
+  {
+   "repo": "reasoning-from-scratch",
+   "target": "X_eTaL-ML",
+   "id": "RM5",
+   "date": "2026-12-11T11:41:35-08:00",
+   "commit": "9626dcbe",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "KL divergence between two distributions and per-token log-probability of chosen ids, with analytic gradients",
+   "first": true
+  },
+  {
+   "repo": "reasoning-from-scratch",
+   "target": "X_eTaL-ML",
+   "id": "RM6",
+   "date": "2026-12-12T13:49:49-08:00",
+   "commit": "7ad7fe1d",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "(probe `rmsnorm`) RMSNorm with the epsilon as a parameter: `Norm`'s `r_ms` fixes it at 1e-5, and Qwen3 uses 1e-6",
+   "first": true
+  },
+  {
+   "repo": "reasoning-from-scratch",
+   "target": "X_eTaL",
+   "id": "RX1",
+   "date": "2026-12-11T11:41:35-08:00",
+   "commit": "9626dcbe",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "Read a file's bytes as an Int vector (0 to 255), with an offset and a length, so a range of a large binary file can be read without loading it whole",
+   "first": true
+  },
+  {
+   "repo": "reasoning-from-scratch",
+   "target": "X_eTaL",
+   "id": "M16",
+   "date": "2026-12-11T11:41:35-08:00",
+   "commit": "9626dcbe",
+   "bucket": "progress",
+   "status": "planned",
+   "ask": "The matrix product's speed (filed by X_eTaL-ML): about 85 ns per multiply-add at the inventoried pin",
+   "first": true
+  },
+  {
+   "repo": "reasoning-from-scratch",
+   "target": "X_eTaL",
+   "id": "E1",
+   "date": "2026-12-11T11:41:35-08:00",
+   "commit": "9626dcbe",
+   "bucket": "progress",
+   "status": "planned",
+   "ask": "A native hook with arrays passed in binary (X_eTaL Saga 23; filed by X_eTaL-extensions)",
+   "first": true
+  },
+  {
+   "repo": "reasoning-from-scratch",
+   "target": "X_eTaL",
+   "id": "S11",
+   "date": "2026-12-11T11:41:35-08:00",
+   "commit": "9626dcbe",
+   "bucket": "progress",
+   "status": "planned",
+   "ask": "`@test` registration and a test command (X_eTaL Saga 33, decided in `docs/lang-choices.md`)",
+   "first": true
+  },
+  {
+   "repo": "reasoning-from-scratch",
+   "target": "X_eTaL",
+   "id": "RX2",
+   "date": "2026-12-13T13:41:47-08:00",
+   "commit": "7cecc99c",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "`xetal fmt` fully parenthesizes a long right-to-left chain, and past 64 levels its own output no longer parses (error[too-deep]), which breaks `parse(fmt(parse(",
+   "first": true
+  },
+  {
+   "repo": "reasoning-from-scratch",
+   "target": "X_eTaL",
+   "id": "RX3",
+   "date": "2026-12-15T12:14:52-08:00",
+   "commit": "b8f3c864",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "File operations beyond whole-file write: rename a file (atomic replace on the same file system: write a temporary file, then rename it over the target), append ",
+   "first": true
+  },
+  {
+   "repo": "reasoning-from-scratch",
+   "target": "X_eTaL-extensions",
+   "id": "RE1",
+   "date": "2026-12-11T11:41:35-08:00",
+   "commit": "9626dcbe",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "A safetensors reader: header text, tensor directory, and a named tensor (or a row range of it) decoded from bf16, f16, or f32 to Floats, within ABI v1's 64 Mi e",
+   "first": true
+  },
+  {
+   "repo": "reasoning-from-scratch",
+   "target": "X_eTaL-extensions",
+   "id": "RE2",
+   "date": "2026-12-11T11:41:35-08:00",
+   "commit": "9626dcbe",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "A byte-level BPE tokenizer from a Hugging Face `tokenizer.json`, including its NFC normalizer and added control tokens: Text to Int ids, ids to Text",
+   "first": true
+  },
+  {
+   "repo": "reasoning-from-scratch",
+   "target": "X_eTaL-extensions",
+   "id": "RE3",
+   "date": "2026-12-11T11:41:35-08:00",
+   "commit": "9626dcbe",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "Generic dense kernels: matrix product and matrix-vector product in f32 accumulation, portable (Accelerate on macOS, a portable or OpenBLAS path on Linux, select",
+   "first": true
+  },
+  {
+   "repo": "reasoning-from-scratch",
+   "target": "X_eTaL-extensions",
+   "id": "RE4",
+   "date": "2026-12-11T11:41:35-08:00",
+   "commit": "9626dcbe",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "Resident tensors: handles to native arrays (ABI v1 reserves handle tags) so weights and the KV cache load once and RE3's kernels take handles instead of copying",
+   "first": true
+  },
+  {
+   "repo": "reasoning-from-scratch",
+   "target": "X_eTaL-libraries",
+   "id": "RL1",
+   "date": "2026-12-11T11:41:35-08:00",
+   "commit": "9626dcbe",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "A bounded JSON reader: objects, arrays, strings with escapes including `\\u`, numbers, true, false, null, into nested boxes, with size and depth budgets and clas",
+   "first": true
+  },
+  {
+   "repo": "reasoning-from-scratch",
+   "target": "X_eTaL-libraries",
+   "id": "X6",
+   "date": "2026-12-11T11:41:35-08:00",
+   "commit": "9626dcbe",
+   "bucket": "declined",
+   "status": "declined",
+   "ask": "Big integers or exact rationals (filed by X_eTaL-libraries with X_eTaL; declined for now, wish list after launch)",
+   "first": true
+  },
+  {
+   "repo": "reasoning-from-scratch",
+   "target": "X_eTaL-libraries",
+   "id": "RL1",
+   "date": "2026-12-12T18:19:11-08:00",
+   "commit": "72da30f7",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "(probe `absent-json`) A bounded JSON reader: objects, arrays, strings with escapes including `\\u`, numbers, true, false, null, into nested boxes, with size and ",
+   "first": false
   },
   {
    "repo": "evolving-game",
@@ -6449,12 +6944,12 @@
   {
    "repo": "try-forma",
    "target": "X_eTaL-graphics",
-   "id": "T6",
+   "id": "T1",
    "date": "2026-12-11T14:09:53-08:00",
    "commit": "cc93af80",
    "bucket": "removed",
    "status": "removed from the asks file",
-   "ask": "metallic, roughness, alpha",
+   "ask": "instance rows with a full transform",
    "first": false
   },
   {
@@ -6471,23 +6966,12 @@
   {
    "repo": "try-forma",
    "target": "X_eTaL-graphics",
-   "id": "T5",
+   "id": "T8",
    "date": "2026-12-11T14:09:53-08:00",
    "commit": "cc93af80",
    "bucket": "removed",
    "status": "removed from the asks file",
-   "ask": "meshes over 65,536 vertices",
-   "first": false
-  },
-  {
-   "repo": "try-forma",
-   "target": "X_eTaL-graphics",
-   "id": "T3",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "glTF import with the node tree",
+   "ask": "light-giving materials",
    "first": false
   },
   {
@@ -6504,23 +6988,23 @@
   {
    "repo": "try-forma",
    "target": "X_eTaL-graphics",
-   "id": "T1",
+   "id": "T6",
    "date": "2026-12-11T14:09:53-08:00",
    "commit": "cc93af80",
    "bucket": "removed",
    "status": "removed from the asks file",
-   "ask": "instance rows with a full transform",
+   "ask": "metallic, roughness, alpha",
    "first": false
   },
   {
    "repo": "try-forma",
    "target": "X_eTaL-graphics",
-   "id": "T8",
+   "id": "T3",
    "date": "2026-12-11T14:09:53-08:00",
    "commit": "cc93af80",
    "bucket": "removed",
    "status": "removed from the asks file",
-   "ask": "light-giving materials",
+   "ask": "glTF import with the node tree",
    "first": false
   },
   {
@@ -6532,6 +7016,17 @@
    "bucket": "removed",
    "status": "removed from the asks file",
    "ask": "skinning",
+   "first": false
+  },
+  {
+   "repo": "try-forma",
+   "target": "X_eTaL-graphics",
+   "id": "T5",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "meshes over 65,536 vertices",
    "first": false
   },
   {
@@ -6778,6 +7273,13 @@
   },
   {
    "repo": "X_eTaL-data-structures",
+   "pin": "LIBRARIES_COMMIT",
+   "target": "X_eTaL-libraries",
+   "date": "2026-12-13T13:25:51-08:00",
+   "commit": "ce4d20849a3a47ec72e5f625e45a596f8695bbb0"
+  },
+  {
+   "repo": "X_eTaL-data-structures",
    "pin": "XETAL_COMMIT",
    "target": "X_eTaL",
    "date": "2026-11-28T08:11:16-08:00",
@@ -6789,6 +7291,13 @@
    "target": "X_eTaL",
    "date": "2026-11-29T18:35:46Z",
    "commit": "bcdd3530491d7277014cd650c65fa644c01e339c"
+  },
+  {
+   "repo": "X_eTaL-data-structures",
+   "pin": "XETAL_COMMIT",
+   "target": "X_eTaL",
+   "date": "2026-12-13T13:25:22-08:00",
+   "commit": "b43a5346a1fa5f433c9c2943c5cf2e960109ecac"
   },
   {
    "repo": "X_eTaL-algorithms",
@@ -7776,6 +8285,34 @@
    "target": "X_eTaL",
    "date": "2026-12-06T11:14:53-08:00",
    "commit": "915a0756a8f73e6710aca4efad9ab521f8048178"
+  },
+  {
+   "repo": "reasoning-from-scratch",
+   "pin": "XETAL_COMMIT",
+   "target": "X_eTaL",
+   "date": "2026-12-12T13:49:49-08:00",
+   "commit": "d1ba8a22a06ebe1493bd0c4f636c7d540e200805"
+  },
+  {
+   "repo": "reasoning-from-scratch",
+   "pin": "XETAL_DATA_STRUCTURES_COMMIT",
+   "target": "X_eTaL-data-structures",
+   "date": "2026-12-12T13:49:49-08:00",
+   "commit": "fe4e94633c3ec726702c8036127c7f4ab697e891"
+  },
+  {
+   "repo": "reasoning-from-scratch",
+   "pin": "XETAL_LIBRARIES_COMMIT",
+   "target": "X_eTaL-libraries",
+   "date": "2026-12-12T13:49:49-08:00",
+   "commit": "c7e812e5002c936f3cecdea1fa65dff772ea7119"
+  },
+  {
+   "repo": "reasoning-from-scratch",
+   "pin": "XETAL_ML_COMMIT",
+   "target": "X_eTaL-ML",
+   "date": "2026-12-12T13:49:49-08:00",
+   "commit": "b04bf347d605d8a960a7d7597374eebba4de653f"
   },
   {
    "repo": "evolving-game",
@@ -9554,6 +10091,13 @@
    "repo": "X_eTaL-libraries",
    "id": "X24",
    "date": "2026-12-12T17:34:59-08:00",
+   "state": "landed",
+   "first": false
+  },
+  {
+   "repo": "reasoning-from-scratch",
+   "id": "RX1",
+   "date": "2026-12-14T09:50:48-08:00",
    "state": "landed",
    "first": false
   }

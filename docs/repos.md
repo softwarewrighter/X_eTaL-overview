@@ -12,13 +12,14 @@ flowchart BT
         n7["X_eTaL-algorithms"]
         n9["X_eTaL-data-structures"]
         n18["X_eTaL-libraries"]
-        n22["X_eTaL-tensors"]
+        n23["X_eTaL-tensors"]
     end
     subgraph extension
         n11["X_eTaL-extensions"]
         n13["X_eTaL-fpga"]
         n15["X_eTaL-gpu"]
         n16["X_eTaL-graphics"]
+        n21["X_eTaL-shaders"]
     end
     subgraph domain
         n1["X_eTaL-FBP"]
@@ -36,19 +37,22 @@ flowchart BT
         n14["X_eTaL-games"]
         n17["X_eTaL-idiom-finder"]
         n20["X_eTaL-microservices"]
-        n23["X_eTaL-video"]
-        n25["console-3D"]
-        n26["evolving-game"]
-        n27["hex1000"]
-        n28["s1130-3D"]
-        n29["s5100-3D"]
-        n30["snowflow_demo-fork"]
-        n31["sw-ga144"]
-        n32["try-forma"]
+        n24["X_eTaL-video"]
+        n26["console-3D"]
+        n27["evolving-game"]
+        n28["hex1000"]
+        n29["modular-fork"]
+        n31["reasoning-from-scratch"]
+        n32["s1130-3D"]
+        n33["s5100-3D"]
+        n34["snowflow_demo-fork"]
+        n35["sw-ga144"]
+        n36["train-xetal"]
+        n37["try-forma"]
     end
     subgraph tool
-        n21["X_eTaL-skills"]
-        n24["agentrail-rs"]
+        n22["X_eTaL-skills"]
+        n25["agentrail-rs"]
     end
     n1 --> n0
     n1 --> n18
@@ -57,11 +61,14 @@ flowchart BT
     n2 -.-> n15
     n2 --> n18
     n2 -.-> n19
+    n2 -.-> n30
     n3 --> n0
     n3 --> n18
-    n3 --> n22
+    n3 --> n23
     n4 --> n0
     n4 --> n18
+    n5 -.-> n0
+    n5 -.-> n11
     n6 -.-> n0
     n6 --> n2
     n6 -.-> n18
@@ -81,7 +88,7 @@ flowchart BT
     n11 --> n13
     n11 --> n15
     n11 --> n18
-    n11 --> n27
+    n11 --> n28
     n12 --> n2
     n12 --> n18
     n13 --> n0
@@ -104,57 +111,70 @@ flowchart BT
     n20 --> n1
     n20 -.-> n11
     n20 --> n18
-    n22 --> n0
-    n22 --> n18
+    n21 -.-> n0
+    n21 -.-> n15
+    n21 -.-> n16
+    n21 -.-> n18
     n23 --> n0
-    n25 --> n11
-    n26 --> n0
+    n23 --> n18
+    n24 --> n0
     n26 --> n11
-    n26 --> n14
-    n26 -.-> n16
-    n26 --> n18
     n27 --> n0
+    n27 --> n11
+    n27 --> n14
+    n27 -.-> n16
     n27 --> n18
-    n32 --> n11
-    n32 -.-> n16
-    n32 --> n18
-    n32 --> n22
+    n28 --> n0
+    n28 --> n18
+    n31 --> n0
+    n31 --> n2
+    n31 --> n9
+    n31 -.-> n11
+    n31 --> n18
+    n37 --> n11
+    n37 -.-> n16
+    n37 --> n18
+    n37 --> n23
 ```
 
 ## Each repository
 
 | Repository | Tier | Head | .xtl | CHANGES.md | Saga | Pins (commits behind) |
 | ---------- | ---- | ---- | ---- | ---------- | ---- | --------------------- |
-| [X_eTaL](https://github.com/softwarewrighter/X_eTaL) | core | c0710ce2 2026-12-13 Merge pull request #218 from softwarewr… | 313 | 2026-12-13 | web-playground · step 113 113-editors-expanded-view |  |
-| [X_eTaL-libraries](https://github.com/softwarewrighter/X_eTaL-libraries) | library | 71a1b81 2026-12-12 chore: close step 024 numbers-gcd-arrays | 553 | 2026-12-12 | matrix-subspaces · step 19 019-legacy-glass-sampling | X_eTaL `b43a5346` 3 behind |
-| [X_eTaL-data-structures](https://github.com/softwarewrighter/X_eTaL-data-structures) | library | fe4e946 2026-12-05 saga: complete core step 2 (prefix) | 85 | 2026-12-05 | core · step 3 003-fenwick | X_eTaL-libraries `c7e812e5` 24 behind<br>X_eTaL `bcdd3530` 215 behind |
-| [X_eTaL-algorithms](https://github.com/softwarewrighter/X_eTaL-algorithms) | library | 846f907 2026-12-05 vendor: pin X_eTaL-data-structures at a7… | 53 | 2026-12-05 | algorithms-dp-strings · step 1 001-pins | X_eTaL-data-structures `a71bd796` 2 behind<br>X_eTaL-libraries `98e174e6` 9 behind<br>X_eTaL `7d726a48` 81 behind |
-| [X_eTaL-tensors](https://github.com/softwarewrighter/X_eTaL-tensors) | library | b58f735 2026-12-12 chore: complete Saga 3 step 9 (explorers) | 115 | 2026-12-12 | live-site · step 10 010-networks | X_eTaL-libraries `c7e812e5` 24 behind<br>X_eTaL `63421ce2` 18 behind |
-| [X_eTaL-extensions](https://github.com/softwarewrighter/X_eTaL-extensions) | extension | 873dedaa 2026-12-13 plan: step 050 covers Linux machines an… | 186 | 2026-12-13 | blender · step 44 044-gpu-run-m1 | X_eTaL-fpga `8eeedf3d` 9 behind<br>X_eTaL-gpu `3910b5e2` 84 behind<br>hex1000 `b7148fea` 0 behind<br>X_eTaL-libraries `9132a1c4` 26 behind<br>X_eTaL `c8b09e7a` 22 behind |
-| [X_eTaL-gpu](https://github.com/softwarewrighter/X_eTaL-gpu) | extension | 9766314 2026-12-03 build: pin Rust in rust-toolchain.toml;… | 51 | 2026-12-02 | gpu-models · step 51 051-ray-live-benchmark | X_eTaL `bcdd3530` 215 behind<br>X_eTaL-extensions `ee082313` 273 behind<br>X_eTaL-libraries `8bd438d2` 35 behind<br>X_eTaL-ML `c0327680` 229 behind |
-| [X_eTaL-graphics](https://github.com/softwarewrighter/X_eTaL-graphics) | extension | 8958d57 2026-12-12 chore: agentrail: Saga 5 step 8 (shadows… | 15 | 2026-12-12 | realistic · step 9 009-hdr | X_eTaL-extensions `a94d3824` 8 behind<br>X_eTaL `c8b09e7a` 22 behind |
-| [X_eTaL-fpga](https://github.com/hardwarewrighter/X_eTaL-fpga) | extension | 4be77d8 2026-12-05 plan: X_eTaL-ML answered Saga 7's five n… | 59 | 2026-12-05 | board-fpga-board · step 6 006-board-nano1k-smoke | X_eTaL `bcdd3530` 215 behind<br>X_eTaL-extensions `0917dfae` 269 behind<br>X_eTaL-libraries `69bb3698` 182 behind |
-| [X_eTaL-ML](https://github.com/softwarewrighter/X_eTaL-ML) | domain | a660a4b 2026-12-13 chore: agentrail complete step 17 (fix-n… | 190 | 2026-12-13 | muon-adamw-gated · step 18 018-rm-norm-sample | X_eTaL `b43a5346` 3 behind<br>X_eTaL-libraries `891e78ba` 4 behind |
-| [X_eTaL-FBP](https://github.com/softwarewrighter/X_eTaL-FBP) | domain | 62795a7 2026-12-06 chore: complete Saga 2 step 5 (records);… | 82 | 2026-12-06 | fbp-structure · step 6 006-pipes | X_eTaL-libraries `c7e812e5` 24 behind<br>X_eTaL `bcdd3530` 215 behind |
-| [X_eTaL-fine-tuning](https://github.com/softwarewrighter/X_eTaL-fine-tuning) | domain | 7148801 2026-12-10 chore: saga step dynamic-training closed… | 20 | 2026-12-10 | mhc · step 8 008-xetal-bump-bcdd353 | X_eTaL-libraries `bf9e200b` 64 behind<br>X_eTaL-ML `39f9ebe6` 85 behind |
-| [X_eTaL-manifolds](https://github.com/softwarewrighter/X_eTaL-manifolds) | domain | a1e76c8 2026-12-13 chore: saga step weight-shared closed | 41 | 2026-12-13 | topology-and-subspaces · step 11 011-topology-review | X_eTaL-libraries `3465af30` 51 behind<br>X_eTaL-ML `39f9ebe6` 85 behind |
-| [X_eTaL-demos](https://github.com/softwarewrighter/X_eTaL-demos) | app | aa7c166 2026-12-03 build: pin Rust in rust-toolchain.toml;… | 27 | missing | tuples-retrofit · step 8 008-d19-args-landed | X_eTaL-libraries `1973e9b2` 19 behind<br>X_eTaL `bcdd3530` 215 behind |
-| [X_eTaL-games](https://github.com/softwarewrighter/X_eTaL-games) | app | c3df064 2026-12-03 build: pin Rust in rust-toolchain.toml;… | 72 | 2026-12-02 | launch · step 46 046-xetal-bump-bcdd353 | X_eTaL `bcdd3530` 215 behind |
-| [X_eTaL-video](https://github.com/softwarewrighter/X_eTaL-video) | app | fff0c5f 2026-12-12 saga: al-14b-script done, al-14c-script… | 22 | 2026-12-12 | al-05-idioms · step 24 024-al-14c-script | X_eTaL `dec771ee` 89 behind |
-| [X_eTaL-microservices](https://github.com/softwarewrighter/X_eTaL-microservices) | app | 4f95443 2026-12-07 chore: saga step studio-grid complete; s… | 28 | 2026-12-07 | reliability · step 4 004-studio-edit-test | X_eTaL `0e0787a1` 85 behind<br>X_eTaL-FBP `a0ab7ab9` 14 behind<br>X_eTaL-libraries `1973e9b2` 19 behind |
-| [X_eTaL-RSI](https://github.com/softwarewrighter/X_eTaL-RSI) | app | 4e10750 2026-12-12 saga: complete compile step 2 (learning… | 57 | 2026-12-12 | compile · step 3 003-compile | X_eTaL `bcdd3530` 215 behind<br>X_eTaL-libraries `c7e812e5` 24 behind |
-| [X_eTaL-RET](https://github.com/softwarewrighter/X_eTaL-RET) | app | 96a1c7e 2026-12-13 chore: complete Saga 7 step 3 (qwen-forw… | 115 | 2026-12-13 | behavior · step 4 004-supervision | X_eTaL-libraries `1f4cb9d7` 8 behind<br>X_eTaL-tensors `fb30f104` 6 behind<br>X_eTaL `8e3dd816` 15 behind |
-| [X_eTaL-WSP](https://github.com/softwarewrighter/X_eTaL-WSP) | app | b9ac5ee 2026-12-13 chore: complete Saga 1 step 4 (faults) | 17 | 2026-12-13 | repair · step 5 005-o1 | X_eTaL-ML `d9a78292` 6 behind |
-| [X_eTaL-WSL](https://github.com/softwarewrighter/X_eTaL-WSL) | app | 0df99de 2026-12-13 1st | 0 | missing | none |  |
-| [X_eTaL-circuits](https://github.com/softwarewrighter/X_eTaL-circuits) | app | 2136d3a 2026-12-04 chore: archive Saga 3 (circuit-discovery) | 9 | 2026-12-04 | none | X_eTaL `bcdd3530` 215 behind<br>X_eTaL-ML `39f9ebe6` 85 behind |
-| [X_eTaL-idiom-finder](https://github.com/softwarewrighter/X_eTaL-idiom-finder) | app | a7af614 2026-12-07 step site: complete; publish begun | 0 | 2026-12-07 | idiom-finder-foundations · step 10 010-publish | X_eTaL-libraries `1f4cb9d7` 8 behind<br>X_eTaL `915a0756` 56 behind |
-| [evolving-game](https://github.com/sw-fun/evolving-game) | app | a71b03d 2026-12-13 saga: maintenance 079 complete (publishe… | 111 | missing | defend-the-bridge · step 17 017-sides-everywhere | X_eTaL-extensions `b7f82eee` 176 behind<br>X_eTaL-games `8f5b9d39` 10 behind<br>X_eTaL-libraries `c7e812e5` 24 behind<br>X_eTaL `8c49bd80` 314 behind |
-| [try-forma](https://github.com/softwarewrighter/try-forma) | app | 3d0c8b7 2026-12-12 step check-live: complete | 77 | missing | xetal-to-forma · step 24 024-check-live | X_eTaL-extensions `ecf574e4` 16 behind<br>X_eTaL-libraries `98e174e6` 9 behind<br>X_eTaL-tensors `711c32f2` 11 behind |
+| [X_eTaL](https://github.com/softwarewrighter/X_eTaL) | core | d02110b8 2026-12-14 Merge pull request #224 from softwarewr… | 319 | 2026-12-14 | web-playground · step 113 113-editors-expanded-view |  |
+| [X_eTaL-libraries](https://github.com/softwarewrighter/X_eTaL-libraries) | library | 71a1b81 2026-12-12 chore: close step 024 numbers-gcd-arrays | 553 | 2026-12-12 | matrix-subspaces · step 19 019-legacy-glass-sampling | X_eTaL `b43a5346` 22 behind |
+| [X_eTaL-data-structures](https://github.com/softwarewrighter/X_eTaL-data-structures) | library | d3e88b1 2026-12-13 saga: complete core step 3 (xl1-landed) | 85 | 2026-12-13 | core · step 4 004-fenwick | X_eTaL-libraries `ce4d2084` 1 behind<br>X_eTaL `b43a5346` 22 behind |
+| [X_eTaL-algorithms](https://github.com/softwarewrighter/X_eTaL-algorithms) | library | 846f907 2026-12-05 vendor: pin X_eTaL-data-structures at a7… | 53 | 2026-12-05 | algorithms-dp-strings · step 1 001-pins | X_eTaL-data-structures `a71bd796` 8 behind<br>X_eTaL-libraries `98e174e6` 9 behind<br>X_eTaL `7d726a48` 100 behind |
+| [X_eTaL-tensors](https://github.com/softwarewrighter/X_eTaL-tensors) | library | 4cb4bdb 2026-12-14 chore: complete Saga 3 (live-site) | 115 | 2026-12-14 | live-site · step 11 011-live-retro | X_eTaL-libraries `c7e812e5` 24 behind<br>X_eTaL `63421ce2` 37 behind |
+| [X_eTaL-extensions](https://github.com/softwarewrighter/X_eTaL-extensions) | extension | 873dedaa 2026-12-13 plan: step 050 covers Linux machines an… | 186 | 2026-12-13 | blender · step 44 044-gpu-run-m1 | X_eTaL-fpga `8eeedf3d` 9 behind<br>X_eTaL-gpu `3910b5e2` 84 behind<br>hex1000 `b7148fea` 0 behind<br>X_eTaL-libraries `9132a1c4` 26 behind<br>X_eTaL `c8b09e7a` 41 behind |
+| [X_eTaL-gpu](https://github.com/softwarewrighter/X_eTaL-gpu) | extension | 9766314 2026-12-03 build: pin Rust in rust-toolchain.toml;… | 51 | 2026-12-02 | gpu-models · step 51 051-ray-live-benchmark | X_eTaL `bcdd3530` 234 behind<br>X_eTaL-extensions `ee082313` 273 behind<br>X_eTaL-libraries `8bd438d2` 35 behind<br>X_eTaL-ML `c0327680` 235 behind |
+| [X_eTaL-graphics](https://github.com/softwarewrighter/X_eTaL-graphics) | extension | e6f6702 2026-12-14 chore: agentrail: Saga 5 step 10 (live-p… | 16 | 2026-12-14 | realistic · step 11 011-textures | X_eTaL-extensions `a94d3824` 8 behind<br>X_eTaL `c8b09e7a` 41 behind |
+| [X_eTaL-shaders](https://github.com/softwarewrighter/X_eTaL-shaders) | extension | 7276c7a 2026-12-15 plan: shaders as a checked profile of X_… | 0 | 2026-12-15 | proof · step 1 001-scaffold |  |
+| [X_eTaL-fpga](https://github.com/hardwarewrighter/X_eTaL-fpga) | extension | 4be77d8 2026-12-05 plan: X_eTaL-ML answered Saga 7's five n… | 59 | 2026-12-05 | board-fpga-board · step 6 006-board-nano1k-smoke | X_eTaL `bcdd3530` 234 behind<br>X_eTaL-extensions `0917dfae` 269 behind<br>X_eTaL-libraries `69bb3698` 182 behind |
+| [X_eTaL-ML](https://github.com/softwarewrighter/X_eTaL-ML) | domain | c88c22b 2026-12-14 chore: agentrail complete step 19 (rm-kl) | 191 | 2026-12-14 | muon-adamw-gated · step 20 020-rm-attention | X_eTaL `b43a5346` 22 behind<br>X_eTaL-libraries `891e78ba` 4 behind |
+| [X_eTaL-FBP](https://github.com/softwarewrighter/X_eTaL-FBP) | domain | 62795a7 2026-12-06 chore: complete Saga 2 step 5 (records);… | 82 | 2026-12-06 | fbp-structure · step 6 006-pipes | X_eTaL-libraries `c7e812e5` 24 behind<br>X_eTaL `bcdd3530` 234 behind |
+| [X_eTaL-fine-tuning](https://github.com/softwarewrighter/X_eTaL-fine-tuning) | domain | 7148801 2026-12-10 chore: saga step dynamic-training closed… | 20 | 2026-12-10 | mhc · step 8 008-xetal-bump-bcdd353 | X_eTaL-libraries `bf9e200b` 64 behind<br>X_eTaL-ML `39f9ebe6` 91 behind |
+| [X_eTaL-manifolds](https://github.com/softwarewrighter/X_eTaL-manifolds) | domain | f373315 2026-12-13 chore: saga topology-and-subspaces archi… | 41 | 2026-12-13 | adaptive-geometry · step 1 001-adaptive-planning | X_eTaL-libraries `3465af30` 51 behind<br>X_eTaL-ML `39f9ebe6` 91 behind |
+| [X_eTaL-demos](https://github.com/softwarewrighter/X_eTaL-demos) | app | aa7c166 2026-12-03 build: pin Rust in rust-toolchain.toml;… | 27 | missing | tuples-retrofit · step 8 008-d19-args-landed | X_eTaL-libraries `1973e9b2` 19 behind<br>X_eTaL `bcdd3530` 234 behind |
+| [X_eTaL-games](https://github.com/softwarewrighter/X_eTaL-games) | app | c3df064 2026-12-03 build: pin Rust in rust-toolchain.toml;… | 72 | 2026-12-02 | launch · step 46 046-xetal-bump-bcdd353 | X_eTaL `bcdd3530` 234 behind |
+| [X_eTaL-video](https://github.com/softwarewrighter/X_eTaL-video) | app | 8a4ddd4 2026-12-14 saga: al-14d-script done, al-14e-script… | 22 | 2026-12-14 | al-05-idioms · step 26 026-al-14e-script | X_eTaL `dec771ee` 108 behind |
+| [X_eTaL-microservices](https://github.com/softwarewrighter/X_eTaL-microservices) | app | 4f95443 2026-12-07 chore: saga step studio-grid complete; s… | 28 | 2026-12-07 | reliability · step 4 004-studio-edit-test | X_eTaL `0e0787a1` 104 behind<br>X_eTaL-FBP `a0ab7ab9` 14 behind<br>X_eTaL-libraries `1973e9b2` 19 behind |
+| [X_eTaL-RSI](https://github.com/softwarewrighter/X_eTaL-RSI) | app | 5ad135b 2026-12-14 saga: complete compile step 5 (hybrid) | 60 | 2026-12-14 | compile · step 6 006-xetal-coding | X_eTaL `bcdd3530` 234 behind<br>X_eTaL-libraries `c7e812e5` 24 behind |
+| [X_eTaL-RET](https://github.com/softwarewrighter/X_eTaL-RET) | app | 5aa1e0f 2026-12-15 chore: complete Saga 7 step 7 (coding-ou… | 198 | 2026-12-15 | behavior · step 8 008-behavior-retro | X_eTaL-libraries `1f4cb9d7` 8 behind<br>X_eTaL-tensors `fb30f104` 10 behind<br>X_eTaL `8e3dd816` 34 behind |
+| [X_eTaL-WSP](https://github.com/softwarewrighter/X_eTaL-WSP) | app | 3a6fc00 2026-12-14 chore: complete Saga 1 step 6 (verify) | 30 | 2026-12-14 | repair · step 7 007-model-50k | X_eTaL-ML `d9a78292` 12 behind |
+| [X_eTaL-WSL](https://github.com/softwarewrighter/X_eTaL-WSL) | app | 98a7023 2026-12-13 plan: weight-space learning in X_eTaL, C… | 0 | 2026-12-13 | foundations · step 1 001-scaffold |  |
+| [X_eTaL-circuits](https://github.com/softwarewrighter/X_eTaL-circuits) | app | 2136d3a 2026-12-04 chore: archive Saga 3 (circuit-discovery) | 9 | 2026-12-04 | none | X_eTaL `bcdd3530` 234 behind<br>X_eTaL-ML `39f9ebe6` 91 behind |
+| [X_eTaL-idiom-finder](https://github.com/softwarewrighter/X_eTaL-idiom-finder) | app | a7af614 2026-12-07 step site: complete; publish begun | 0 | 2026-12-07 | idiom-finder-foundations · step 10 010-publish | X_eTaL-libraries `1f4cb9d7` 8 behind<br>X_eTaL `915a0756` 75 behind |
+| [reasoning-from-scratch](https://github.com/sw-ml-study/reasoning-from-scratch) | app | d414655 2026-12-15 step xetal-eval-harness: record completi… | 38 | missing | model-and-generation · step 3 003-safetensors-header | X_eTaL `d1ba8a22` 47 behind<br>X_eTaL-data-structures `fe4e9463` 6 behind<br>X_eTaL-libraries `c7e812e5` 24 behind<br>X_eTaL-ML `b04bf347` 17 behind |
+| [train-xetal](https://github.com/sw-ml-study/train-xetal) | app | d60cc90 2026-11-17 Match README title to train-xetal reposi… | 0 | missing | audit-and-baseline · step 2 002-runtime-and-model-screen |  |
+| modular-fork | app | not mirrored |  |  |  |  |
+| [evolving-game](https://github.com/sw-fun/evolving-game) | app | 7f3e55a 2026-12-15 saga: maintenance 083 complete | 114 | missing | defend-the-bridge · step 17 017-sides-everywhere | X_eTaL-extensions `b7f82eee` 176 behind<br>X_eTaL-games `8f5b9d39` 10 behind<br>X_eTaL-libraries `c7e812e5` 24 behind<br>X_eTaL `8c49bd80` 333 behind |
+| [try-forma](https://github.com/softwarewrighter/try-forma) | app | 2dc2024 2026-12-15 step sculta-rename: complete | 77 | missing | xetal-to-forma · step 25 025-sculta-rename | X_eTaL-extensions `ecf574e4` 16 behind<br>X_eTaL-libraries `98e174e6` 9 behind<br>X_eTaL-tensors `711c32f2` 15 behind |
 | [snowflow_demo-fork](https://github.com/softwarewrighter/snowflow_demo-fork) | app | 6745f49 2026-11-14 saga: complete fine deformable snow laye… | 33 | missing | snowy-world-foundations · step 15 015-snow-compaction-conta… |  |
-| [console-3D](https://github.com/softwarewrighter/console-3D) | app | a312163 2026-11-14 Show all nine equipment studies and rend… | 18 | missing | none | X_eTaL-extensions `0f93e069` 260 behind |
+| [console-3D](https://github.com/softwarewrighter/console-3D) | app | 0654a09 2026-12-15 README: all nine models from the live de… | 18 | missing | none | X_eTaL-extensions `0f93e069` 260 behind |
 | [s1130-3D](https://github.com/softwarewrighter/s1130-3D) | app | f6301d7 2026-10-31 Set each data switch state explicitly | 8 | missing | none |  |
-| [s5100-3D](https://github.com/softwarewrighter/s5100-3D) | app | 0189c70 2026-11-12 Rebuild IBM 5100 from photo references a… | 3 | missing | none |  |
-| [hex1000](https://github.com/hardwarewrighter/hex1000) | app | b7148fe 2026-10-19 Fix Nano 1K keypad output-enable polarit… | 26 | 2026-10-19 | none | X_eTaL `d284a8cb` 597 behind<br>X_eTaL-libraries `69bb3698` 182 behind |
+| [s5100-3D](https://github.com/softwarewrighter/s5100-3D) | app | 50ab29c 2026-12-14 Publish the clean 5100 GLB built from e7… | 3 | missing | none |  |
+| [hex1000](https://github.com/hardwarewrighter/hex1000) | app | b7148fe 2026-10-19 Fix Nano 1K keypad output-enable polarit… | 26 | 2026-10-19 | none | X_eTaL `d284a8cb` 616 behind<br>X_eTaL-libraries `69bb3698` 182 behind |
 | [sw-ga144](https://github.com/sw-embed/sw-ga144) | app | 502eaff 2026-12-02 Record torus verification and changelog | 2 | 2026-12-02 | sw-ga144 · step 8 008-wasm-demo |  |
 | [X_eTaL-skills](https://github.com/softwarewrighter/X_eTaL-skills) | tool | 9a94800 2026-12-08 1st | 0 | missing | none |  |
 | agentrail-rs | tool | not mirrored |  |  |  |  |

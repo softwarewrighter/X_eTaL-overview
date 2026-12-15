@@ -5,7 +5,7 @@
 
 Still listed in an asker's file. Once a completed ask's workaround is gone at the asker's pin, the asker may move it to a history section; a declined one keeps its reason.
 
-## 🔵 Declined (16)
+## 🔵 Declined (18)
 
 |  | Asker | Asked of | Id | Kind | Ask | Status | First seen | Check |
 |  | ----- | -------- | -- | ---- | --- | ------ | ---------- | ----- |
@@ -15,6 +15,7 @@ Still listed in an asker's file. Once a completed ask's workaround is gone at th
 | 🔵 | X_eTaL-data-structures | X_eTaL | `DS1` | feature | Recursive types, so a SICP cons list of nested pairs could be built to any depth | dropped (2026-11-28, by the policy above) | 2026-11-28 |  |
 | 🔵 | X_eTaL-games | X_eTaL | `#6` | feature | Named dyadic trains (still so at f823212): `u:s_ign := [> - <]` is monadic only, so a dyadic fork must be written inline in a lambda (`{ t g -> t [< - >] g }`)… | dropped | 2026-10-04 |  |
 | 🔵 | X_eTaL-gpu | X_eTaL | `G3` | feature | **Shapes known statically** (X_eTaL-ML's M12 asked the same for shape-correctness): the lowering needs each array's shape at compile time, at least for a funct… | declined by X_eTaL (GPU3: T7, array types are rank-erased and shapes are checked at run t… | 2026-10-06 |  |
+| 🔵 | X_eTaL-tensors | X_eTaL | `T1` | question | A comparison's result has an open numeric type (`(Num b, Truthy b)`), so a shape computed with one infers a result type the caller must fix: `p + (p = 1) * q -… | dropped: declined upstream (2026-12-11, X_eTaL step 274's note: the `m_ax`/`m_in` form st… | 2026-11-28 |  |
 | 🔵 | X_eTaL-microservices | X_eTaL-FBP | `#8` | interface | Typed outcomes on a connection to a remote process: a send can end ok, rejected, transport failure, timeout or unknown (docs/architecture.md, "Failure semantic… | dropped | 2026-11-25 |  |
 | 🔵 | X_eTaL-fine-tuning | X_eTaL-ML | `FM10` | feature | Shared-basis adapters (`docs/research4.txt`), in LoRA or a library of its own: an adapter in a fixed shared basis, `(W, U, C, V) f_orward x` giving `W x + U (C… | not planned | 2026-11-05 |  |
 | 🔵 | X_eTaL-fine-tuning | X_eTaL-ML | `FM12` | build | Move X_eTaL-ML's pin of X_eTaL-libraries (`XETAL_LIBRARIES_COMMIT`, now 6b09aad) once that repository's Sagas 26 and 27 have landed (`e:t_exSymbols<`; Matrix's… | withdrawn | 2026-11-05 |  |
@@ -25,8 +26,9 @@ Still listed in an asker's file. Once a completed ask's workaround is gone at th
 | 🔵 | X_eTaL-ML | X_eTaL-fine-tuning | `FM7` |  |  | not planned | 2026-11-05 |  |
 | 🔵 | X_eTaL-ML | X_eTaL-fine-tuning | `FM8` |  |  | not planned | 2026-11-05 |  |
 | 🔵 | X_eTaL-ML | X_eTaL-fine-tuning | `FM9` |  |  | not planned | 2026-11-05 |  |
+| 🔵 | reasoning-from-scratch | X_eTaL-libraries | `X6` | feature | Big integers or exact rationals (filed by X_eTaL-libraries with X_eTaL; declined for now, wish list after launch) | declined | 2026-12-11 |  |
 
-## 🟢 Completed (137)
+## 🟢 Completed (141)
 
 |  | Asker | Asked of | Id | Kind | Ask | Status | First seen | Check |
 |  | ----- | -------- | -- | ---- | --- | ------ | ---------- | ----- |
@@ -153,8 +155,8 @@ Still listed in an asker's file. Once a completed ask's workaround is gone at th
 | 🟢 | X_eTaL-ML | X_eTaL-gpu | `GA3` |  | The convolution's windows in its IR: `reshape` and rotation along an axis, or one windows operation (im2col) | landed 2026-10-12 (its step windows: rotate, drop along an axis and reshape in the IR; Co… | 2026-10-12 |  |
 | 🟢 | X_eTaL-ML | X_eTaL-gpu | `GA7` |  | In the lowering's subset: `c_at` and `c_at_2` of arrays (it has `c_at` on shapes), the outer product of any comparison (`'= t_able`, NN's `o_neHot`), and `^` w… | landed there (2026-10-16, its main 0fbf5f2: `c_at` of arrays, `'= t_able` and `^` in the… | 2026-10-13 |  |
 | 🟢 | try-forma | X_eTaL-graphics | `T1` |  | instance rows with a full transform | done, Saga 3 step 6b: `gx:t_ransforms!` | 2026-12-07 |  |
-| 🟢 | try-forma | X_eTaL-graphics | `T2` |  | node trees for rigid rigs | done, Saga 5 step 1 (45d0dcf): `gx:t_ree!`, `gx:p_ose!`; try-forma's robot arm is its gol… | 2026-12-07 |  |
-| 🟢 | try-forma | X_eTaL-graphics | `T3` |  | glTF import with the node tree | done, Saga 5 step 2 (3434ba6): `gx:g_ltf!`, `gx:n_ode!`, `gx:r_est!`; try-forma's arm, go… | 2026-12-07 |  |
+| 🟢 | try-forma | X_eTaL-graphics | `T2` |  | node trees for rigid rigs | done, Saga 5 step 1 (45d0dcf): `gx:t_ree!`, `gx:p_ose!`; try-sculta's robot arm is its go… | 2026-12-07 |  |
+| 🟢 | try-forma | X_eTaL-graphics | `T3` |  | glTF import with the node tree | done, Saga 5 step 2 (3434ba6): `gx:g_ltf!`, `gx:n_ode!`, `gx:r_est!`; try-sculta's arm, g… | 2026-12-07 |  |
 | 🟢 | try-forma | X_eTaL-graphics | `T5` |  | meshes over 65,536 vertices | done, Saga 3 step 6a: 32-bit indices | 2026-12-07 |  |
 | 🟢 | try-forma | X_eTaL-graphics | `T6` |  | metallic, roughness, alpha | done, Saga 5 step 3 (5c3d604): GLB metal-roughness and alpha, `gx:m_aterial!`; textures m… | 2026-12-07 |  |
 | 🟢 | try-forma | X_eTaL-graphics | `T7` |  | pins with `d_ata<` and `[]ARGS` | done, Saga 5 step 6 (57465fc): X_eTaL c8b09e7a, ahead of X_eTaL-extensions' pin; `xetal-x… | 2026-12-09 |  |
@@ -164,9 +166,13 @@ Still listed in an asker's file. Once a completed ask's workaround is gone at th
 | 🟢 | X_eTaL-ML | X_eTaL-libraries | `E2` | feature | A recurrence word: a sum whose term uses the one before (the sampler's sum from T down to 1, a scan) cannot be a `sum`, whose references are all to the caller'… | landed | 2026-10-23 |  |
 | 🟢 | X_eTaL-ML | X_eTaL-libraries | `E3` | feature | The caller's functions by name: `D(z[k])` and `eps_theta(z[k], t, c)` are refused (`d_ecode is not a function of an equation (exp, log, sqrt, abs, max, min)`).… | landed | 2026-10-23 |  |
 | 🟢 | X_eTaL-WSP | X_eTaL-libraries | `L1` | speed | Random: `r:s_amples` (the counter API, order-free) at about 0.2 ms a draw; 4,000 draws take 0.8 s, a task of a quarter of a million draws close to a minute | landed (X_eTaL-libraries 891e78b, pinned 2026-12-12 via X_eTaL-ML d9a7829) | 2026-12-12 |  |
+| 🟢 | X_eTaL-data-structures | X_eTaL-libraries | `XL1` | speed | Numbers' `g_cd` (and `l_cm`, which calls it) on whole arrays: Euclid's algorithm on every pair at once, not one pair at a time through `e_ach` | landed (ce4d208) | 2026-12-05 |  |
 | 🟢 | X_eTaL-microservices | X_eTaL-libraries | `L2` | bug | L2. Strings' `p_adRight` (and `p_adLeft`) on an empty text: at c7e812e `3 t:p_adRight ""` stops with error[empty] (`(n m_ax t_ally t) t_ake t` takes from an em… | landed | 2026-11-28 |  |
 | 🟢 | X_eTaL-ML | X_eTaL-manifolds | `GM1` |  |  | landed (step manifolds-asks) | 2026-11-06 |  |
 | 🟢 | X_eTaL-ML | X_eTaL-manifolds | `GM3` |  |  | landed (step manifolds-asks) | 2026-11-06 |  |
+| 🟢 | X_eTaL-ML | reasoning | `RM4` |  |  | landed (step rm-norm-sample, 2026-12-14) | 2026-12-14 |  |
+| 🟢 | X_eTaL-ML | reasoning | `RM5` |  |  | landed (step rm-kl, 2026-12-14) | 2026-12-14 |  |
+| 🟢 | X_eTaL-ML | reasoning | `RM6` |  |  | landed (step rm-norm-sample, 2026-12-14) | 2026-12-14 |  |
 
 ## 🔵 Declined in X_eTaL's ledger (11), with its reason
 

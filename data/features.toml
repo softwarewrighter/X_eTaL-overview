@@ -5,6 +5,19 @@
 # Order matters: specific features first.
 
 [[feature]]
+name = "Shaders: X_eTaL to WGSL"
+rung = "extension (X_eTaL-shaders, on X_eTaL-gpu's lowering and X_eTaL-graphics' pipelines)"
+asks = [
+  "X_eTaL-shaders→X_eTaL:X1", "X_eTaL-shaders→X_eTaL-libraries:L1",
+  "X_eTaL-shaders→X_eTaL-graphics:GR1", "X_eTaL-shaders→X_eTaL-graphics:GR2",
+  "X_eTaL-shaders→X_eTaL-graphics:GR3", "X_eTaL-shaders→X_eTaL-graphics:GR4",
+  "X_eTaL-shaders→X_eTaL-gpu:GP1", "X_eTaL-shaders→X_eTaL-gpu:GP2", "X_eTaL-shaders→X_eTaL-gpu:GP3",
+  "X_eTaL-shaders→X_eTaL-gpu:GP4", "X_eTaL-shaders→X_eTaL-gpu:GP5", "X_eTaL-shaders→X_eTaL-gpu:GP6",
+  "X_eTaL-shaders→X_eTaL-gpu:GP7",
+]
+note = "Asked by X_eTaL-shaders, planned 2026-12-15. X1 and GP2 repeat X_eTaL-gpu's own asks G11 and G9 of X_eTaL."
+
+[[feature]]
 name = "Speed: kernels, matrix product, scans"
 rung = "X_eTaL runtime (no language change)"
 match = ["i_nner", "multiply-add", "kernel", "quadratic", "O\\(n\\^2\\)", "faster", "slow", "regression", "Fast paths", "storage when nothing else", "Reading one item costs"]
@@ -75,7 +88,7 @@ match = ["Random", "Strings", "g_raph<", "Check's", "Plot", "presets", "array wo
 [[feature]]
 name = "ML libraries and studies"
 rung = "domain library (X_eTaL-ML)"
-match = ["QLoRA", "mixture-of-experts", "MoE", "transformer", "Attention", "in-context", "Flow's mathematics", "scripts, shared", "Pin X_eTaL-ML", "newer X_eTaL inside"]
+match = ["Rotary position", "grouped-query", "key and value cache", "Nucleus", "KL divergence", "RMSNorm", "QLoRA", "mixture-of-experts", "MoE", "transformer", "Attention", "in-context", "Flow's mathematics", "scripts, shared", "Pin X_eTaL-ML", "newer X_eTaL inside"]
 
 [[feature]]
 name = "Flow-based programming contracts"

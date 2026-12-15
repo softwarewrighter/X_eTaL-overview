@@ -10,12 +10,12 @@ Rust extensions (web, values, array files, boards, ...); queues inbound work und
 - **Re-pin X_eTaL-fpga** (`FPGA_COMMIT` is 9 commits behind, pinned 2026-10-27); then re-run the gates and drop the workarounds.
 - **Re-pin X_eTaL-gpu** (`GPU_COMMIT` is 84 commits behind, pinned 2026-10-14); then re-run the gates and drop the workarounds.
 - **Re-pin X_eTaL-libraries** (`LIBRARIES_COMMIT` is 26 commits behind, pinned 2026-11-07); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL** (`XETAL_COMMIT` is 22 commits behind, pinned 2026-12-11): unblocks E14; then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL** (`XETAL_COMMIT` is 41 commits behind, pinned 2026-12-11): unblocks E14; then re-run the gates and drop the workarounds.
 - `E5` (X_eTaL): upstream ledger says planned: ledger stale?. Ask: an error raised inside a library function also names the program line that called it (a call trace)
 - `E8` (X_eTaL): upstream ledger says new: ledger stale?. Ask: a program `quakes.xtl` importing a library `Quakes` (`"q:" u_se< "Quakes"`) on a case-insensitive file system (macOS) f…
 - `E14` (X_eTaL): landed upstream: re-pin, re-run gates, close the ask.
 
-## Asked of X_eTaL-extensions: 18 open
+## Asked of X_eTaL-extensions: 24 open
 
 No inbound ledger here: take each ask into docs/plan.md (or a queued saga), then the asker marks it taken.
 
@@ -29,13 +29,19 @@ No inbound ledger here: take each ask into docs/plan.md (or a queued saga), then
 | ⚪ | X_eTaL-graphics | `G7` |  | a helper in xetal-ext-loader (or the template's test) that finds a package's freshly built library under cargo's per-unit build directories. |  | 2026-12-02 |
 | ⚪ | X_eTaL-graphics | `G8` |  | add `[lints] workspace = true` to crates/xetal-x/Cargo.toml (and any other member the lint names). |  | 2026-12-02 |
 | ⚪ | X_eTaL-microservices | `#1` | - | none yet | - | 2026-11-25 |
+| 🔴 | X_eTaL-WSL | `E1` | speed | X_eTaL-extensions Saga 20 (`tensors`): its kernels, and later a threaded matrix product, for training a weight autoencoder | not yet taken; to be measured | 2026-12-13 |
+| 🔴 | X_eTaL-WSL | `E2` | feature | X_eTaL-extensions Saga 19's array files (XTLARR01, safetensors) readable from X_eTaL, for zoos past what text weights allow | not yet taken | 2026-12-13 |
 | 🔴 | X_eTaL-circuits | `X1` | extension | An extension that reads array files into X_eTaL: XTLARR01 and safetensors (spec below) | not yet taken | 2026-11-18 |
 | 🔴 | X_eTaL-circuits | `X2` | shared crate | `crates/xetal-arrayfile`: the XTLARR01 and safetensors reading and writing, with no ABI or device dependency, for X1 and for X_eTaL-gpu (spec below) | not yet taken | 2026-11-18 |
+| 🔴 | reasoning-from-scratch | `RE1` | feature | A safetensors reader: header text, tensor directory, and a named tensor (or a row range of it) decoded from bf16, f16, or f32 to Floats, within ABI v1's 64 Mi… | not yet taken | 2026-12-11 |
+| 🔴 | reasoning-from-scratch | `RE2` | feature | A byte-level BPE tokenizer from a Hugging Face `tokenizer.json`, including its NFC normalizer and added control tokens: Text to Int ids, ids to Text | not yet taken | 2026-12-11 |
+| 🔴 | reasoning-from-scratch | `RE3` | speed | Generic dense kernels: matrix product and matrix-vector product in f32 accumulation, portable (Accelerate on macOS, a portable or OpenBLAS path on Linux, selec… | not yet taken | 2026-12-11 |
+| 🔴 | reasoning-from-scratch | `RE4` | feature | Resident tensors: handles to native arrays (ABI v1 reserves handle tags) so weights and the KV cache load once and RE3's kernels take handles instead of copyin… | not yet taken | 2026-12-11 |
 | 🔴 | evolving-game | `#3` | feature | A piece's own name: the board player matches a scene's pieces to the last scene's by model and order (the second `runner` is the second `runner` before), so wh… | open | 2026-11-16 |
 | 🔴 | evolving-game | `#4` | feature | Weather that falls: the board player's particles are emitters at a place (smoke, dust, splash, fire, embers); snow and rain fall everywhere you look. Wanted: k… | open | 2026-11-16 |
 | 🔴 | evolving-game | `#5` | bug | A scene with a call the board player does not know is not drawn at all: each line is run as code with only the known names (`new Function(...names, line)`), so… | open | 2026-11-16 |
 | 🔴 | evolving-game | `#14` | feature | A light at a place: the board player's lights are the sun and the sky (`sun`, `sky`, `fog`), the same everywhere, so a lantern carried in the dark (`games/walk… | open | 2026-11-22 |
 | 🔴 | evolving-game | `#15` | feature | Sounds that are events, not music: the page plays a plan of looping music phrases and nothing else, so a find taken in the gate maze (feedback F53: coins, a he… | open | 2026-12-09 |
 | 🔴 | evolving-game | `#16` | feature | Music in the browser: the `audio` extension plays files natively (symphonia and cpal); a page has no counterpart. Wanted: a web side for it (a small module bes… | open | 2026-12-09 |
-| 🔴 | try-forma | `E1` |  | a `forma` extension: run Forma on a script, return its report | not filed | 2026-12-09 |
+| 🔴 | try-forma | `E1` |  | a `sculta` extension: run Sculta on a script, return its report | not filed | 2026-12-09 |
 | 🔴 | try-forma | `E2` |  | move the X_eTaL pin past `d_ata<` | not filed (X_eTaL-graphics moved its own past it: T7, 57465fc) | 2026-12-09 |

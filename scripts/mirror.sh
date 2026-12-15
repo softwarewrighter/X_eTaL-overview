@@ -13,19 +13,21 @@ want=("$@")
 import tomllib
 for r in tomllib.load(open("repos.toml", "rb"))["repo"]:
     if r.get("fetch", True):
-        print(f'{r["name"]}\t{r["gh"]}')
+        print(f'{r["name"]}\t{r["gh"]}\t{r.get("branch", "")}')
 PY
 fetch_one() {
-    local name=$1 gh=$2 dir=.cache/mirrors/$1.git
+    local name=$1 gh=$2 branch=$3 dir=.cache/mirrors/$1.git
     if [ -d "$dir" ]; then
         git -C "$dir" fetch -q --prune origin '+refs/heads/*:refs/heads/*' || echo "WARN fetch failed: $name" >&2
     else
         git clone -q --bare --filter=blob:limit=1m "git@github.com:$gh.git" "$dir" || echo "WARN clone failed: $name" >&2
     fi
+    # the collector reads HEAD: point it at the branch repos.toml names
+    if [ -n "$branch" ] && [ -d "$dir" ]; then git -C "$dir" symbolic-ref HEAD "refs/heads/$branch"; fi
 }
-while IFS=$'\t' read -r name gh; do
+while IFS=$'\t' read -r name gh branch; do
     if [ ${#want[@]} -gt 0 ] && [[ ! " ${want[*]} " =~ " $name " ]]; then continue; fi
-    fetch_one "$name" "$gh" &
+    fetch_one "$name" "$gh" "$branch" &
     while [ "$(jobs -r | wc -l)" -ge 6 ]; do sleep 0.2; done
 done < .cache/repos.tsv
 wait

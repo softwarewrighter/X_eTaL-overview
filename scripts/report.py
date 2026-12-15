@@ -117,7 +117,7 @@ def ask_rows(asks, seen, with_target=True, with_verdict=True):
 def status_page(snap, seen):
     asks = snap["asks"]
     out = ["# Status: every ask across the X_eTaL family\n", GEN,
-           f'Mirrors read {snap["mirrored_at"]} (GitHub default branches, not local clones).\n',
+           f'Mirrors read {snap["mirrored_at"]} (GitHub, the default branch unless repos.toml names another; not local clones).\n',
            "Legend: 🔴 blocked or not yet taken upstream · 🟡 in progress (taken, planned, partly landed) · "
            "🟢 completed · 🔵 declined · ⚪ no status stated · 🎁 an offer upstream. "
            "Completed and declined asks are listed in [finished.md](finished.md); "

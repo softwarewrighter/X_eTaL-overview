@@ -7,6 +7,6 @@ circuit (interpretability) studies. Head: 2136d3a 2026-12-04 chore: archive Saga
 
 ## As an asker
 
-- **Re-pin X_eTaL** (`XETAL_COMMIT` is 215 commits behind, pinned 2026-11-29); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL-ML** (`XETAL_ML_COMMIT` is 85 commits behind, pinned 2026-11-29); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL** (`XETAL_COMMIT` is 234 commits behind, pinned 2026-11-29); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL-ML** (`XETAL_ML_COMMIT` is 91 commits behind, pinned 2026-11-29); then re-run the gates and drop the workarounds.
 - `docs/xetal-libraries-asks.md`: no asks table read; use the common format (docs/process.md) or delete the file if nothing is asked.

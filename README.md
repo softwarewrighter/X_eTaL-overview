@@ -25,7 +25,9 @@ next. It also queues the decisions only the user can make.
 ## Refreshing
 
 ```bash
-uv venv && scripts/mirror.sh      # bare mirrors of every repo, from GitHub
+uv venv
+.venv/bin/python scripts/discover.py  # repositories missing from repos.toml
+scripts/mirror.sh      # bare mirrors of every repo, from GitHub
 .venv/bin/python scripts/collect.py   # data/snapshot.json, data/history.json
 .venv/bin/python scripts/report.py    # docs/
 ```

@@ -7,9 +7,9 @@ What each repository's agent should do at its next session: re-pins, asks files 
 
 | Repository | To do as an asker | Open asks of it |
 | ---------- | ----------------- | --------------- |
-| [X_eTaL](X_eTaL.md) | 0 | 78 |
+| [X_eTaL](X_eTaL.md) | 0 | 85 |
 | [X_eTaL-FBP](X_eTaL-FBP.md) | 4 | 4 |
-| [X_eTaL-ML](X_eTaL-ML.md) | 2 | 8 |
+| [X_eTaL-ML](X_eTaL-ML.md) | 2 | 14 |
 | [X_eTaL-RET](X_eTaL-RET.md) | 6 | 0 |
 | [X_eTaL-RSI](X_eTaL-RSI.md) | 3 | 0 |
 | [X_eTaL-WSL](X_eTaL-WSL.md) | 1 | 0 |
@@ -18,24 +18,27 @@ What each repository's agent should do at its next session: re-pins, asks files 
 | [X_eTaL-circuits](X_eTaL-circuits.md) | 3 | 0 |
 | [X_eTaL-data-structures](X_eTaL-data-structures.md) | 6 | 1 |
 | [X_eTaL-demos](X_eTaL-demos.md) | 9 | 0 |
-| [X_eTaL-extensions](X_eTaL-extensions.md) | 7 | 18 |
+| [X_eTaL-extensions](X_eTaL-extensions.md) | 7 | 24 |
 | [X_eTaL-fine-tuning](X_eTaL-fine-tuning.md) | 3 | 1 |
 | [X_eTaL-fpga](X_eTaL-fpga.md) | 10 | 0 |
 | [X_eTaL-games](X_eTaL-games.md) | 6 | 0 |
-| [X_eTaL-gpu](X_eTaL-gpu.md) | 8 | 6 |
-| [X_eTaL-graphics](X_eTaL-graphics.md) | 11 | 10 |
+| [X_eTaL-gpu](X_eTaL-gpu.md) | 8 | 13 |
+| [X_eTaL-graphics](X_eTaL-graphics.md) | 11 | 14 |
 | [X_eTaL-idiom-finder](X_eTaL-idiom-finder.md) | 3 | 0 |
-| [X_eTaL-libraries](X_eTaL-libraries.md) | 8 | 37 |
+| [X_eTaL-libraries](X_eTaL-libraries.md) | 8 | 38 |
 | [X_eTaL-manifolds](X_eTaL-manifolds.md) | 2 | 1 |
 | [X_eTaL-microservices](X_eTaL-microservices.md) | 5 | 0 |
+| [X_eTaL-shaders](X_eTaL-shaders.md) | 1 | 0 |
 | [X_eTaL-skills](X_eTaL-skills.md) | 1 | 0 |
-| [X_eTaL-tensors](X_eTaL-tensors.md) | 5 | 1 |
+| [X_eTaL-tensors](X_eTaL-tensors.md) | 4 | 1 |
 | [X_eTaL-video](X_eTaL-video.md) | 3 | 0 |
 | [console-3D](console-3D.md) | 2 | 0 |
 | [evolving-game](evolving-game.md) | 8 | 0 |
 | [hex1000](hex1000.md) | 2 | 0 |
+| [reasoning-from-scratch](reasoning-from-scratch.md) | 8 | 0 |
 | [s1130-3D](s1130-3D.md) | 1 | 0 |
 | [s5100-3D](s5100-3D.md) | 1 | 0 |
 | [snowflow_demo-fork](snowflow_demo-fork.md) | 2 | 0 |
 | [sw-ga144](sw-ga144.md) | 0 | 0 |
+| [train-xetal](train-xetal.md) | 1 | 0 |
 | [try-forma](try-forma.md) | 5 | 0 |

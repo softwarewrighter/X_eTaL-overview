@@ -1,4 +1,4 @@
-number = 4
+number = 5
 slug = "features-curation"
 status = "pending"
 description = "Empty the Unsorted feature group in data/features.toml; one feature per capab..."

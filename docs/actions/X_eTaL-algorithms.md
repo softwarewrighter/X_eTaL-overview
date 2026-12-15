@@ -7,9 +7,9 @@ algorithm libraries over the data structures. Head: 846f907 2026-12-05 vendor: p
 
 ## As an asker
 
-- **Re-pin X_eTaL-data-structures** (`DATA_STRUCTURES_COMMIT` is 2 commits behind, pinned 2026-12-05); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL-data-structures** (`DATA_STRUCTURES_COMMIT` is 8 commits behind, pinned 2026-12-05); then re-run the gates and drop the workarounds.
 - **Re-pin X_eTaL-libraries** (`LIBRARIES_COMMIT` is 9 commits behind, pinned 2026-12-03); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL** (`XETAL_COMMIT` is 81 commits behind, pinned 2026-12-05); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL** (`XETAL_COMMIT` is 100 commits behind, pinned 2026-12-05); then re-run the gates and drop the workarounds.
 - `X2` (X_eTaL): not in X_eTaL's ledger. Ask: Self-calls in tail position in constant stack (a runtime change to how calls execute, no new syntax or type): a loop is…
 - `X3` (X_eTaL): upstream says new. Ask: A tuple pattern rebinds an immutable name: `x := 5` then `x := 6` is `error[rebind]`, but `a := 1` then `(a, c) := (3,…
 

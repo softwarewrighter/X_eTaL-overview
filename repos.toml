@@ -17,6 +17,10 @@
 #   here only when the default is wrong. "@prefix" means the file mixes
 #   targets and the id prefix decides (see id_prefixes).
 #
+# branch: the branch to read when the X_eTaL work is not on the default one.
+# fetch = false: listed, but not mirrored (say why in `about`).
+#
+# scripts/discover.py finds repositories missing here, on every branch.
 # Found 2026-12-13 by listing every repository pushed since 2026-07 in
 # softwarewrighter and the sw-* / hardwarewrighter orgs and looking for
 # .xtl/.xtlm files and docs/*asks*.md.
@@ -72,6 +76,12 @@ name = "X_eTaL-graphics"
 gh = "softwarewrighter/X_eTaL-graphics"
 tier = "extension"
 about = "graphics host and operations"
+
+[[repo]]
+name = "X_eTaL-shaders"
+gh = "softwarewrighter/X_eTaL-shaders"
+tier = "extension"
+about = "shaders written in X_eTaL, compiled to WGSL (new 2026-12-15; planned, nothing built yet)"
 
 [[repo]]
 name = "X_eTaL-fpga"
@@ -169,6 +179,27 @@ name = "X_eTaL-idiom-finder"
 gh = "softwarewrighter/X_eTaL-idiom-finder"
 tier = "app"
 about = "idiom mining over the family's code"
+
+[[repo]]
+name = "reasoning-from-scratch"
+gh = "sw-ml-study/reasoning-from-scratch"
+branch = "feat/xetal"
+tier = "app"
+about = "Build a Reasoning Model (from Scratch) in X_eTaL; the X_eTaL work is on feat/xetal, not main"
+
+[[repo]]
+name = "train-xetal"
+gh = "sw-ml-study/train-xetal"
+tier = "app"
+about = "training LLMs to write X_eTaL (no .xtl files or asks yet)"
+
+[[repo]]
+name = "modular-fork"
+gh = "softwarewrighter/modular-fork"
+branch = "research-qualcomm-adreno-702-gpu"
+tier = "app"
+about = "Adreno GPU research; 10 .xtl files kept as evidence, no asks or pins (a very large fork, so not mirrored)"
+fetch = false
 
 [[repo]]
 name = "evolving-game"

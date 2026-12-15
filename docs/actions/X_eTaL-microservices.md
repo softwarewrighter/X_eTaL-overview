@@ -7,7 +7,7 @@ microservices on FBP. Head: 4f95443 2026-12-07 chore: saga step studio-grid comp
 
 ## As an asker
 
-- **Re-pin X_eTaL** (`XETAL_COMMIT` is 85 commits behind, pinned 2026-12-05); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL** (`XETAL_COMMIT` is 104 commits behind, pinned 2026-12-05); then re-run the gates and drop the workarounds.
 - **Re-pin X_eTaL-FBP** (`XETAL_FBP_COMMIT` is 14 commits behind, pinned 2026-12-01); then re-run the gates and drop the workarounds.
 - **Re-pin X_eTaL-libraries** (`XETAL_LIBRARIES_COMMIT` is 19 commits behind, pinned 2026-11-29); then re-run the gates and drop the workarounds.
 - `X1` (X_eTaL): not in X_eTaL's ledger. Ask: X1. Say why a name cannot be applied. At 0e0787a, `f := { m -> m + 1 }` then `r := { m -> f m }` stops at `f m` with er…

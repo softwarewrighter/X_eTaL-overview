@@ -88,6 +88,8 @@ records the answer where it governs.
 
 ## 6. What this repository does
 
+- `scripts/discover.py` finds repositories that belong in `repos.toml`
+  and are missing, looking at every branch on GitHub.
 - `scripts/mirror.sh` mirrors every repository in `repos.toml` from
   GitHub (local clones on any one machine may be stale).
 - `scripts/collect.py` reads every asks file, pin, saga and CHANGES.md,

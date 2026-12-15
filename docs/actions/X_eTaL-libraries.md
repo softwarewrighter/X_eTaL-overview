@@ -7,7 +7,7 @@ general libraries (Strings, Format, Random, Bits, Matrix, Equations, ...). Head:
 
 ## As an asker
 
-- **Re-pin X_eTaL** (`XETAL_COMMIT` is 3 commits behind, pinned 2026-12-12): unblocks X16, X23; then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL** (`XETAL_COMMIT` is 22 commits behind, pinned 2026-12-12): unblocks X16, X23; then re-run the gates and drop the workarounds.
 - `X3` (X_eTaL): upstream ledger says partly landed: ledger stale?. Ask: Stopping with an error of one's own (an `a_ssert`, or a `[]S_IGNAL`-like raise) and catching errors (`t_ry`)
 - `X6` (X_eTaL): declined upstream: record it, redirect, or argue again. Ask: Big whole numbers (or exact rationals): Ints overflow at 64 bits (`-1 t_ake n:f_ib 93` is `error[integer-overflow]`); o…
 - `X7` (X_eTaL): declined upstream: record it, redirect, or argue again. Ask: Matrix divide (APL's domino); transpose landed (`o_\`, vendored 8eb3de2)
@@ -16,17 +16,18 @@ general libraries (Strings, Format, Random, Bits, Matrix, Equations, ...). Head:
 - `X16` (X_eTaL): landed upstream: re-pin, re-run gates, close the ask.
 - `X23` (X_eTaL): landed upstream: re-pin, re-run gates, close the ask.
 
-## Asked of X_eTaL-libraries: 37 open
+## Asked of X_eTaL-libraries: 38 open
 
 No inbound ledger here: take each ask into docs/plan.md (or a queued saga), then the asker marks it taken.
 
 |  | Asker | Id | Kind | Ask | Status | First seen |
 |  | ----- | -- | ---- | --- | ------ | ---------- |
-| 🔴 | X_eTaL-data-structures | `XL1` | speed | Numbers' `g_cd` (and `l_cm`, which calls it) on whole arrays: Euclid's algorithm on every pair at once, not one pair at a time through `e_ach` | open | 2026-12-05 |
+| 🔴 | X_eTaL-data-structures | `XL2` | speed | Numbers' `g_cd` on a single pair: Euclid's plain recursion, as before XL1, when the arguments hold one pair | open | 2026-12-13 |
 | 🔴 | X_eTaL-tensors | `L1` | fix | Check's `ch:i_s` (and `ch:n_ear`, `ch:t_est` around them) on tuples: `(1 2, 3.5) ch:i_s (1 2, 3.5)` is `error[type-mismatch]: expected an array, found a tuple`… | open | 2026-11-29 |
 | 🔴 | X_eTaL-tensors | `L2` | offer | Tensor (`tn:`), settled: rank, size, creation, shape transformations and explicit broadcasting, with errors naming the shapes; every other library here builds… | open | 2026-11-29 |
 | 🔴 | X_eTaL-tensors | `L3` | offer | Contract (`ct:`), settled: products, reductions over axes, tensordot, and einsum with its spec checked by a macro (docs/plan.md T13); a candidate for X_eTaL-li… | open | 2026-11-29 |
 | 🔴 | X_eTaL-tensors | `L4` | offer (later) | Neural, Conv and Quantize: complete for the forward pass and int8, offered once a training or ML repository uses them and their APIs have met real programs; La… | open | 2026-11-29 |
+| 🔴 | X_eTaL-shaders | `L1` | refactor | Vector3's arithmetic apart from its checks, so that one definition serves the CPU and a shader. Today `l:d_ot` checks shapes (which fold away) and that its arg… | not yet taken | 2026-12-15 |
 | 🔴 | X_eTaL-ML | `E13` | feature | A scan seeded per element: `"Z0[n,k] \| N K" e:e_q< "scan t:=T..1 by zT[n,k] \| a[t-1] * prev + b[t-1] * e_psTheta(prev, t) + ..."` is refused (`a bound or ext… | not yet taken | 2026-10-30 |
 | 🟡 | X_eTaL-ML | `E4` | feature | A Trig library (`tr:`): what X_eTaL's builtins (`s_in`, `c_os`, `a_tan`, `e_xp`, `l_og`, `p_i @`) leave out and a library can write in closed form: `t_an`, `a_… | planned | 2026-10-23 |
 | 🟡 | X_eTaL-ML | `E5` | feature | A Special library (`sp:`) of the functions without a closed form: `e_rf`, `e_rfc` (a rational approximation, Abramowitz and Stegun 7.1.26 at 1.5e-7, or better)… | planned | 2026-10-23 |

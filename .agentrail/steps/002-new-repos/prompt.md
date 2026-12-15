@@ -1,0 +1,1 @@
+The user asked (2026-12-15) for new repositories to be found and added: scan GitHub (every branch) and pjmai's projects, register what is missing, refresh the pages.

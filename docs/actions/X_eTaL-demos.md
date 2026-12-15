@@ -8,7 +8,7 @@ demonstration programs. Head: aa7c166 2026-12-03 build: pin Rust in rust-toolcha
 ## As an asker
 
 - **Re-pin X_eTaL-libraries** (`LIBRARIES_COMMIT` is 19 commits behind, pinned 2026-11-29); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL** (`XETAL_COMMIT` is 215 commits behind, pinned 2026-11-29); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL** (`XETAL_COMMIT` is 234 commits behind, pinned 2026-11-29); then re-run the gates and drop the workarounds.
 - `#1` (X_eTaL): not in X_eTaL's ledger. Ask: `just bench-check` at the bcdd353 pin, against docs/bench.json (recorded at 1998414): `1 o_-_2 x` on a 512 x 512 Float…
 - `#8` (X_eTaL): upstream says planned. Ask: `xetal-play`: pass arrays into a program and read them back without text, or keep a session between runs
 - `#10` (X_eTaL): upstream says planned. Ask: Complex numbers (planned upstream)

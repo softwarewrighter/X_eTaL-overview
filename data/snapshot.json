@@ -1,12 +1,12 @@
 {
- "mirrored_at": "2026-12-14T00:05:56Z",
+ "mirrored_at": "2026-12-15T22:06:23Z",
  "repos": {
   "X_eTaL": {
    "tier": "core",
    "about": "the language: lexer, parser, types, evaluator, CLI, live demo; keeps the inbound asks ledger docs/asks.toml",
    "gh": "softwarewrighter/X_eTaL",
    "mirrored": true,
-   "head": "c0710ce2 2026-12-13 Merge pull request #218 from softwarewrighter/pr/byte-type",
+   "head": "d02110b8 2026-12-14 Merge pull request #224 from softwarewrighter/pr/seeded-upgrade",
    "pins": {},
    "asks_files": [],
    "saga": {
@@ -14,10 +14,10 @@
     "status": "active",
     "current_step": 113,
     "current_slug": "113-editors-expanded-view",
-    "steps": 280
+    "steps": 283
    },
-   "changes": "2026-12-13",
-   "xtl_files": 313
+   "changes": "2026-12-14",
+   "xtl_files": 319
   },
   "X_eTaL-libraries": {
    "tier": "library",
@@ -31,7 +31,7 @@
      "commit": "b43a5346a1fa5f433c9c2943c5cf2e960109ecac",
      "lag": {
       "known": true,
-      "behind": 3,
+      "behind": 22,
       "date": "2026-12-12"
      }
     }
@@ -54,24 +54,24 @@
    "about": "data-structure libraries",
    "gh": "softwarewrighter/X_eTaL-data-structures",
    "mirrored": true,
-   "head": "fe4e946 2026-12-05 saga: complete core step 2 (prefix)",
+   "head": "d3e88b1 2026-12-13 saga: complete core step 3 (xl1-landed)",
    "pins": {
     "LIBRARIES_COMMIT": {
      "target": "X_eTaL-libraries",
-     "commit": "c7e812e5002c936f3cecdea1fa65dff772ea7119",
+     "commit": "ce4d20849a3a47ec72e5f625e45a596f8695bbb0",
      "lag": {
       "known": true,
-      "behind": 24,
-      "date": "2026-11-15"
+      "behind": 1,
+      "date": "2026-12-12"
      }
     },
     "XETAL_COMMIT": {
      "target": "X_eTaL",
-     "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
+     "commit": "b43a5346a1fa5f433c9c2943c5cf2e960109ecac",
      "lag": {
       "known": true,
-      "behind": 215,
-      "date": "2026-11-29"
+      "behind": 22,
+      "date": "2026-12-12"
      }
     }
    },
@@ -83,11 +83,11 @@
    "saga": {
     "name": "core",
     "status": "active",
-    "current_step": 3,
-    "current_slug": "003-fenwick",
-    "steps": 6
+    "current_step": 4,
+    "current_slug": "004-fenwick",
+    "steps": 7
    },
-   "changes": "2026-12-05",
+   "changes": "2026-12-13",
    "xtl_files": 85
   },
   "X_eTaL-algorithms": {
@@ -102,7 +102,7 @@
      "commit": "a71bd796cb8f980e3f3fde5f1aef3b994ffe1dd3",
      "lag": {
       "known": true,
-      "behind": 2,
+      "behind": 8,
       "date": "2026-12-05"
      }
     },
@@ -120,7 +120,7 @@
      "commit": "7d726a48a1cf73bcc2b8acb8aad50d3eec0e8271",
      "lag": {
       "known": true,
-      "behind": 81,
+      "behind": 100,
       "date": "2026-12-05"
      }
     }
@@ -144,7 +144,7 @@
    "about": "tensor libraries and notebooks",
    "gh": "softwarewrighter/X_eTaL-tensors",
    "mirrored": true,
-   "head": "b58f735 2026-12-12 chore: complete Saga 3 step 9 (explorers)",
+   "head": "4cb4bdb 2026-12-14 chore: complete Saga 3 (live-site)",
    "pins": {
     "LIBRARIES_COMMIT": {
      "target": "X_eTaL-libraries",
@@ -160,7 +160,7 @@
      "commit": "63421ce2921265492a3a43d01652fa5ae61bfc5e",
      "lag": {
       "known": true,
-      "behind": 18,
+      "behind": 37,
       "date": "2026-12-11"
      }
     }
@@ -171,12 +171,12 @@
    ],
    "saga": {
     "name": "live-site",
-    "status": "active",
-    "current_step": 10,
-    "current_slug": "010-networks",
+    "status": "completed",
+    "current_step": 11,
+    "current_slug": "011-live-retro",
     "steps": 11
    },
-   "changes": "2026-12-12",
+   "changes": "2026-12-14",
    "xtl_files": 115
   },
   "X_eTaL-extensions": {
@@ -227,7 +227,7 @@
      "commit": "c8b09e7aa79a8cf7b58fdd257e3568a559cba6d0",
      "lag": {
       "known": true,
-      "behind": 22,
+      "behind": 41,
       "date": "2026-12-11"
      }
     }
@@ -257,7 +257,7 @@
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 215,
+      "behind": 234,
       "date": "2026-11-29"
      }
     },
@@ -284,7 +284,7 @@
      "commit": "c0327680e5d642a89a4066904f0ed6b4fb1a8ee0",
      "lag": {
       "known": true,
-      "behind": 229,
+      "behind": 235,
       "date": "2026-10-13"
      }
     }
@@ -307,7 +307,7 @@
    "about": "graphics host and operations",
    "gh": "softwarewrighter/X_eTaL-graphics",
    "mirrored": true,
-   "head": "8958d57 2026-12-12 chore: agentrail: Saga 5 step 8 (shadows) complete",
+   "head": "e6f6702 2026-12-14 chore: agentrail: Saga 5 step 10 (live-page) complete",
    "pins": {
     "EXTENSIONS_COMMIT": {
      "target": "X_eTaL-extensions",
@@ -323,7 +323,7 @@
      "commit": "c8b09e7aa79a8cf7b58fdd257e3568a559cba6d0",
      "lag": {
       "known": true,
-      "behind": 22,
+      "behind": 41,
       "date": "2026-12-11"
      }
     }
@@ -334,12 +334,35 @@
    "saga": {
     "name": "realistic",
     "status": "active",
-    "current_step": 9,
-    "current_slug": "009-hdr",
-    "steps": 15
+    "current_step": 11,
+    "current_slug": "011-textures",
+    "steps": 16
    },
-   "changes": "2026-12-12",
-   "xtl_files": 15
+   "changes": "2026-12-14",
+   "xtl_files": 16
+  },
+  "X_eTaL-shaders": {
+   "tier": "extension",
+   "about": "shaders written in X_eTaL, compiled to WGSL (new 2026-12-15; planned, nothing built yet)",
+   "gh": "softwarewrighter/X_eTaL-shaders",
+   "mirrored": true,
+   "head": "7276c7a 2026-12-15 plan: shaders as a checked profile of X_eTaL, compiled to WGSL; nine sagas; agentrail saga 1 (proof), seven steps",
+   "pins": {},
+   "asks_files": [
+    "docs/xetal-asks.md",
+    "docs/xetal-gpu-asks.md",
+    "docs/xetal-graphics-asks.md",
+    "docs/xetal-libraries-asks.md"
+   ],
+   "saga": {
+    "name": "proof",
+    "status": "active",
+    "current_step": 1,
+    "current_slug": "001-scaffold",
+    "steps": 7
+   },
+   "changes": "2026-12-15",
+   "xtl_files": 0
   },
   "X_eTaL-fpga": {
    "tier": "extension",
@@ -353,7 +376,7 @@
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 215,
+      "behind": 234,
       "date": "2026-11-29"
      }
     },
@@ -394,14 +417,14 @@
    "about": "machine-learning libraries and demos",
    "gh": "softwarewrighter/X_eTaL-ML",
    "mirrored": true,
-   "head": "a660a4b 2026-12-13 chore: agentrail complete step 17 (fix-nightly-9d83cdc)",
+   "head": "c88c22b 2026-12-14 chore: agentrail complete step 19 (rm-kl)",
    "pins": {
     "XETAL_COMMIT": {
      "target": "X_eTaL",
      "commit": "b43a5346a1fa5f433c9c2943c5cf2e960109ecac",
      "lag": {
       "known": true,
-      "behind": 3,
+      "behind": 22,
       "date": "2026-12-12"
      }
     },
@@ -419,18 +442,19 @@
     "docs/fine-tuning-asks.md",
     "docs/gpu-asks.md",
     "docs/manifolds-asks.md",
+    "docs/reasoning-asks.md",
     "docs/xetal-asks.md",
     "docs/xetal-libraries-asks.md"
    ],
    "saga": {
     "name": "muon-adamw-gated",
     "status": "active",
-    "current_step": 18,
-    "current_slug": "018-rm-norm-sample",
+    "current_step": 20,
+    "current_slug": "020-rm-attention",
     "steps": 27
    },
-   "changes": "2026-12-13",
-   "xtl_files": 190
+   "changes": "2026-12-14",
+   "xtl_files": 191
   },
   "X_eTaL-FBP": {
    "tier": "domain",
@@ -453,7 +477,7 @@
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 215,
+      "behind": 234,
       "date": "2026-11-29"
      }
     }
@@ -492,7 +516,7 @@
      "commit": "39f9ebe667686cbdb63e54f3d31808c77c6aa41b",
      "lag": {
       "known": true,
-      "behind": 85,
+      "behind": 91,
       "date": "2026-11-29"
      }
     }
@@ -517,7 +541,7 @@
    "about": "manifold studies on X_eTaL-ML",
    "gh": "softwarewrighter/X_eTaL-manifolds",
    "mirrored": true,
-   "head": "a1e76c8 2026-12-13 chore: saga step weight-shared closed",
+   "head": "f373315 2026-12-13 chore: saga topology-and-subspaces archived; saga adaptive-geometry created, its planning step first",
    "pins": {
     "XETAL_LIBRARIES_COMMIT": {
      "target": "X_eTaL-libraries",
@@ -533,7 +557,7 @@
      "commit": "39f9ebe667686cbdb63e54f3d31808c77c6aa41b",
      "lag": {
       "known": true,
-      "behind": 85,
+      "behind": 91,
       "date": "2026-11-29"
      }
     }
@@ -544,11 +568,11 @@
     "docs/xetal-libraries-asks.md"
    ],
    "saga": {
-    "name": "topology-and-subspaces",
+    "name": "adaptive-geometry",
     "status": "active",
-    "current_step": 11,
-    "current_slug": "011-topology-review",
-    "steps": 11
+    "current_step": 1,
+    "current_slug": "001-adaptive-planning",
+    "steps": 1
    },
    "changes": "2026-12-13",
    "xtl_files": 41
@@ -574,7 +598,7 @@
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 215,
+      "behind": 234,
       "date": "2026-11-29"
      }
     }
@@ -605,7 +629,7 @@
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 215,
+      "behind": 234,
       "date": "2026-11-29"
      }
     }
@@ -628,14 +652,14 @@
    "about": "video production in X_eTaL",
    "gh": "softwarewrighter/X_eTaL-video",
    "mirrored": true,
-   "head": "fff0c5f 2026-12-12 saga: al-14b-script done, al-14c-script next",
+   "head": "8a4ddd4 2026-12-14 saga: al-14d-script done, al-14e-script next",
    "pins": {
     "XETAL_COMMIT": {
      "target": "X_eTaL",
      "commit": "dec771eec1fea52a91c41298b3ee0b838b34377a",
      "lag": {
       "known": true,
-      "behind": 89,
+      "behind": 108,
       "date": "2026-12-04"
      }
     }
@@ -646,11 +670,11 @@
    "saga": {
     "name": "al-05-idioms",
     "status": "active",
-    "current_step": 24,
-    "current_slug": "024-al-14c-script",
-    "steps": 24
+    "current_step": 26,
+    "current_slug": "026-al-14e-script",
+    "steps": 26
    },
-   "changes": "2026-12-12",
+   "changes": "2026-12-14",
    "xtl_files": 22
   },
   "X_eTaL-microservices": {
@@ -665,7 +689,7 @@
      "commit": "0e0787a1a090807da1a77f1c9f6d59fbbd154547",
      "lag": {
       "known": true,
-      "behind": 85,
+      "behind": 104,
       "date": "2026-12-05"
      }
     },
@@ -709,14 +733,14 @@
    "about": "RSI study",
    "gh": "softwarewrighter/X_eTaL-RSI",
    "mirrored": true,
-   "head": "4e10750 2026-12-12 saga: complete compile step 2 (learning to learn)",
+   "head": "5ad135b 2026-12-14 saga: complete compile step 5 (hybrid)",
    "pins": {
     "XETAL_COMMIT": {
      "target": "X_eTaL",
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 215,
+      "behind": 234,
       "date": "2026-11-29"
      }
     },
@@ -736,19 +760,19 @@
    "saga": {
     "name": "compile",
     "status": "active",
-    "current_step": 3,
-    "current_slug": "003-compile",
-    "steps": 6
+    "current_step": 6,
+    "current_slug": "006-xetal-coding",
+    "steps": 7
    },
-   "changes": "2026-12-12",
-   "xtl_files": 57
+   "changes": "2026-12-14",
+   "xtl_files": 60
   },
   "X_eTaL-RET": {
    "tier": "app",
    "about": "RET study (on tensors)",
    "gh": "softwarewrighter/X_eTaL-RET",
    "mirrored": true,
-   "head": "96a1c7e 2026-12-13 chore: complete Saga 7 step 3 (qwen-forward)",
+   "head": "5aa1e0f 2026-12-15 chore: complete Saga 7 step 7 (coding-outcomes)",
    "pins": {
     "LIBRARIES_COMMIT": {
      "target": "X_eTaL-libraries",
@@ -764,7 +788,7 @@
      "commit": "fb30f104de79bc8285ec4594c060383050a77e59",
      "lag": {
       "known": true,
-      "behind": 6,
+      "behind": 10,
       "date": "2026-12-11"
      }
     },
@@ -773,7 +797,7 @@
      "commit": "8e3dd8165b412972af7eb2ac165afcfda3892ea9",
      "lag": {
       "known": true,
-      "behind": 15,
+      "behind": 34,
       "date": "2026-12-11"
      }
     }
@@ -787,26 +811,26 @@
    "saga": {
     "name": "behavior",
     "status": "active",
-    "current_step": 4,
-    "current_slug": "004-supervision",
+    "current_step": 8,
+    "current_slug": "008-behavior-retro",
     "steps": 8
    },
-   "changes": "2026-12-13",
-   "xtl_files": 115
+   "changes": "2026-12-15",
+   "xtl_files": 198
   },
   "X_eTaL-WSP": {
    "tier": "app",
    "about": "WSP study (on X_eTaL-ML)",
    "gh": "softwarewrighter/X_eTaL-WSP",
    "mirrored": true,
-   "head": "b9ac5ee 2026-12-13 chore: complete Saga 1 step 4 (faults)",
+   "head": "3a6fc00 2026-12-14 chore: complete Saga 1 step 6 (verify)",
    "pins": {
     "XETAL_ML_COMMIT": {
      "target": "X_eTaL-ML",
      "commit": "d9a78292dbd3f8a8d702a090aff0c86b2807ddc1",
      "lag": {
       "known": true,
-      "behind": 6,
+      "behind": 12,
       "date": "2026-12-12"
      }
     }
@@ -817,23 +841,31 @@
    "saga": {
     "name": "repair",
     "status": "active",
-    "current_step": 5,
-    "current_slug": "005-o1",
+    "current_step": 7,
+    "current_slug": "007-model-50k",
     "steps": 7
    },
-   "changes": "2026-12-13",
-   "xtl_files": 17
+   "changes": "2026-12-14",
+   "xtl_files": 30
   },
   "X_eTaL-WSL": {
    "tier": "app",
    "about": "weight-space learning: populations of trained networks as data (new 2026-12-13)",
    "gh": "softwarewrighter/X_eTaL-WSL",
    "mirrored": true,
-   "head": "0df99de 2026-12-13 1st",
+   "head": "98a7023 2026-12-13 plan: weight-space learning in X_eTaL, CPU only; nine sagas; agentrail saga 1 (foundations), six steps",
    "pins": {},
-   "asks_files": [],
-   "saga": null,
-   "changes": null,
+   "asks_files": [
+    "docs/asks.md"
+   ],
+   "saga": {
+    "name": "foundations",
+    "status": "active",
+    "current_step": 1,
+    "current_slug": "001-scaffold",
+    "steps": 6
+   },
+   "changes": "2026-12-13",
    "xtl_files": 0
   },
   "X_eTaL-circuits": {
@@ -848,7 +880,7 @@
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 215,
+      "behind": 234,
       "date": "2026-11-29"
      }
     },
@@ -857,7 +889,7 @@
      "commit": "39f9ebe667686cbdb63e54f3d31808c77c6aa41b",
      "lag": {
       "known": true,
-      "behind": 85,
+      "behind": 91,
       "date": "2026-11-29"
      }
     }
@@ -893,7 +925,7 @@
      "commit": "915a0756a8f73e6710aca4efad9ab521f8048178",
      "lag": {
       "known": true,
-      "behind": 56,
+      "behind": 75,
       "date": "2026-12-06"
      }
     }
@@ -911,12 +943,96 @@
    "changes": "2026-12-07",
    "xtl_files": 0
   },
+  "reasoning-from-scratch": {
+   "tier": "app",
+   "about": "Build a Reasoning Model (from Scratch) in X_eTaL; the X_eTaL work is on feat/xetal, not main",
+   "gh": "sw-ml-study/reasoning-from-scratch",
+   "mirrored": true,
+   "head": "d414655 2026-12-15 step xetal-eval-harness: record completion metadata",
+   "pins": {
+    "XETAL_COMMIT": {
+     "target": "X_eTaL",
+     "commit": "d1ba8a22a06ebe1493bd0c4f636c7d540e200805",
+     "lag": {
+      "known": true,
+      "behind": 47,
+      "date": "2026-12-08"
+     }
+    },
+    "XETAL_DATA_STRUCTURES_COMMIT": {
+     "target": "X_eTaL-data-structures",
+     "commit": "fe4e94633c3ec726702c8036127c7f4ab697e891",
+     "lag": {
+      "known": true,
+      "behind": 6,
+      "date": "2026-12-05"
+     }
+    },
+    "XETAL_LIBRARIES_COMMIT": {
+     "target": "X_eTaL-libraries",
+     "commit": "c7e812e5002c936f3cecdea1fa65dff772ea7119",
+     "lag": {
+      "known": true,
+      "behind": 24,
+      "date": "2026-11-15"
+     }
+    },
+    "XETAL_ML_COMMIT": {
+     "target": "X_eTaL-ML",
+     "commit": "b04bf347d605d8a960a7d7597374eebba4de653f",
+     "lag": {
+      "known": true,
+      "behind": 17,
+      "date": "2026-12-11"
+     }
+    }
+   },
+   "asks_files": [
+    "docs/xetal-ML-asks.md",
+    "docs/xetal-asks.md",
+    "docs/xetal-extensions-asks.md",
+    "docs/xetal-libraries-asks.md"
+   ],
+   "saga": {
+    "name": "model-and-generation",
+    "status": "active",
+    "current_step": 3,
+    "current_slug": "003-safetensors-header",
+    "steps": 3
+   },
+   "changes": null,
+   "xtl_files": 38
+  },
+  "train-xetal": {
+   "tier": "app",
+   "about": "training LLMs to write X_eTaL (no .xtl files or asks yet)",
+   "gh": "sw-ml-study/train-xetal",
+   "mirrored": true,
+   "head": "d60cc90 2026-11-17 Match README title to train-xetal repository",
+   "pins": {},
+   "asks_files": [],
+   "saga": {
+    "name": "audit-and-baseline",
+    "status": "active",
+    "current_step": 2,
+    "current_slug": "002-runtime-and-model-screen",
+    "steps": 3
+   },
+   "changes": null,
+   "xtl_files": 0
+  },
+  "modular-fork": {
+   "tier": "app",
+   "about": "Adreno GPU research; 10 .xtl files kept as evidence, no asks or pins (a very large fork, so not mirrored)",
+   "gh": "softwarewrighter/modular-fork",
+   "mirrored": false
+  },
   "evolving-game": {
    "tier": "app",
    "about": "an evolving game (sw-fun; not cloned on every machine)",
    "gh": "sw-fun/evolving-game",
    "mirrored": true,
-   "head": "a71b03d 2026-12-13 saga: maintenance 079 complete (published later)",
+   "head": "7f3e55a 2026-12-15 saga: maintenance 083 complete",
    "pins": {
     "EXTENSIONS_COMMIT": {
      "target": "X_eTaL-extensions",
@@ -950,7 +1066,7 @@
      "commit": "8c49bd809ebeabd72658bf5a9091e5424c1e09e2",
      "lag": {
       "known": true,
-      "behind": 314,
+      "behind": 333,
       "date": "2026-11-15"
      }
     }
@@ -970,14 +1086,14 @@
     "steps": 29
    },
    "changes": null,
-   "xtl_files": 111
+   "xtl_files": 114
   },
   "try-forma": {
    "tier": "app",
    "about": "Forma experiments on X_eTaL-graphics",
    "gh": "softwarewrighter/try-forma",
    "mirrored": true,
-   "head": "3d0c8b7 2026-12-12 step check-live: complete",
+   "head": "2dc2024 2026-12-15 step sculta-rename: complete",
    "pins": {
     "EXTENSIONS_COMMIT": {
      "target": "X_eTaL-extensions",
@@ -1002,7 +1118,7 @@
      "commit": "711c32f2cdf2b265d8c09107acd64c90e8c1ef70",
      "lag": {
       "known": true,
-      "behind": 11,
+      "behind": 15,
       "date": "2026-11-30"
      }
     }
@@ -1015,9 +1131,9 @@
    "saga": {
     "name": "xetal-to-forma",
     "status": "active",
-    "current_step": 24,
-    "current_slug": "024-check-live",
-    "steps": 24
+    "current_step": 25,
+    "current_slug": "025-sculta-rename",
+    "steps": 25
    },
    "changes": null,
    "xtl_files": 77
@@ -1047,7 +1163,7 @@
    "about": "3D console models (some .xtl)",
    "gh": "softwarewrighter/console-3D",
    "mirrored": true,
-   "head": "a312163 2026-11-14 Show all nine equipment studies and renders in README",
+   "head": "0654a09 2026-12-15 README: all nine models from the live demo, with direct links",
    "pins": {
     "EXTENSIONS_COMMIT": {
      "target": "X_eTaL-extensions",
@@ -1081,7 +1197,7 @@
    "about": "IBM 5100 3D model (some .xtl)",
    "gh": "softwarewrighter/s5100-3D",
    "mirrored": true,
-   "head": "0189c70 2026-11-12 Rebuild IBM 5100 from photo references and refine keyboard and controls",
+   "head": "50ab29c 2026-12-14 Publish the clean 5100 GLB built from e77bd0a to docs/live/5100",
    "pins": {},
    "asks_files": [],
    "saga": null,
@@ -1100,7 +1216,7 @@
      "commit": "d284a8cb226a2681dc99adbf364c8444ad34c6a2",
      "lag": {
       "known": true,
-      "behind": 597,
+      "behind": 616,
       "date": "2026-10-08"
      }
     },
@@ -1699,13 +1815,28 @@
   },
   {
    "id": "XL1",
-   "status": "open",
-   "bucket": "blocked",
+   "status": "landed (ce4d208)",
+   "bucket": "landed",
    "flags": [],
    "kind": "speed",
    "ask": "Numbers' `g_cd` (and `l_cm`, which calls it) on whole arrays: Euclid's algorithm on every pair at once, not one pair at a time through `e_ach`",
    "needed_by": "Rational (lowest terms after every operation)",
-   "workaround": "a private copy in Rational (`h:g_cd`, `h:e_uclid`)",
+   "workaround": "none: Rational imports it again (its private `h:e_uclid` is gone)",
+   "theme": "The asks",
+   "positional": false,
+   "target": "X_eTaL-libraries",
+   "file": "docs/xetal-libraries-asks.md",
+   "repo": "X_eTaL-data-structures"
+  },
+  {
+   "id": "XL2",
+   "status": "open",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "speed",
+   "ask": "Numbers' `g_cd` on a single pair: Euclid's plain recursion, as before XL1, when the arguments hold one pair",
+   "needed_by": "Rational (one number at a time, as its demos work)",
+   "workaround": "a private shortcut in Rational (`h:g_cd` calls `h:p_air` for one pair, else `nu:g_cd`)",
    "theme": "The asks",
    "positional": false,
    "target": "X_eTaL-libraries",
@@ -1870,8 +2001,8 @@
   },
   {
    "id": "T1",
-   "status": "open (X_eTaL-libraries X17; upstream step 197 (T10, D204) answered part of it, a comparison's number in a function's result is Int, but at 0249529 and again at bcdd353 `{ p q -> (p = 1) * q }` is still `(Num a, Num b, Truthy b) => a -> b -> b`)",
-   "bucket": "blocked",
+   "status": "dropped: declined upstream (2026-12-11, X_eTaL step 274's note: the `m_ax`/`m_in` form stays; X_eTaL-libraries X17; upstream step 197 (T10, D204) answered part of it, a comparison's number in a function's result is Int, but at 0249529 and again at bcdd353 `{ p q -> (p = 1) * q }` is still `(Num a, Num b, Truthy b) => a -> b -> b`)",
+   "bucket": "declined",
    "flags": [],
    "kind": "question",
    "ask": "A comparison's result has an open numeric type (`(Num b, Truthy b)`), so a shape computed with one infers a result type the caller must fix: `p + (p = 1) * q - p` (the broadcast length) made `tn:b_roadcastShape` `(Num a, Truthy a) => a -> a -> a`",
@@ -1900,7 +2031,7 @@
   },
   {
    "id": "T3",
-   "status": "open (new at 0249529: the Never type, step 199, T11, D205; not at 8c49bd8, where `[]S_IGNAL` was `Any a => ... -> a`; still so at bcdd353)",
+   "status": "open (new at 0249529: the Never type, step 199, T11, D205; not at 8c49bd8, where `[]S_IGNAL` was `Any a => ... -> a`; still so at bcdd353 and 63421ce; planned upstream as X_eTaL step 275)",
    "bucket": "blocked",
    "flags": [],
    "kind": "bug",
@@ -1930,7 +2061,7 @@
   },
   {
    "id": "T5",
-   "status": "open (found at bcdd353)",
+   "status": "open (found at bcdd353; planned upstream as X_eTaL step 276)",
    "bucket": "blocked",
    "flags": [],
    "kind": "feature",
@@ -1964,7 +2095,7 @@
    "bucket": "blocked",
    "flags": [],
    "kind": "offer",
-   "ask": "Tensor (`tn:`), settled: rank, size, creation, shape transformations and explicit broadcasting, with errors naming the shapes; every other library here builds on it. Its `tn:r_ankOf` gives way to X_eTaL's planned built-in (docs/xetal-asks.md T2)",
+   "ask": "Tensor (`tn:`), settled: rank, size, creation, shape transformations and explicit broadcasting, with errors naming the shapes; every other library here builds on it. Rank is X_eTaL's built-in `r_ankOf` (docs/xetal-asks.md T2, landed at 63421ce), so Tensor no longer exports it",
    "needed_by": "Tensor",
    "workaround": "none: the library stays here until taken",
    "theme": "",
@@ -2550,6 +2681,201 @@
    "repo": "X_eTaL-graphics"
   },
   {
+   "id": "X1",
+   "status": "not yet taken (supports X_eTaL's ledger GPU11, new there)",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "a promised crate API from source to Core: parse a program, load its libraries, give each definition's Core and source span. At X_eTaL d02110b8 X_eTaL-gpu's lowering no longer builds, because `Machine::hooks` (`xetal-step`) gained an argument",
+   "needed_by": "the compiler, through X_eTaL-gpu's lowering",
+   "workaround": "pin X_eTaL at c8b09e7a, the newest commit tried that it builds on",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL",
+   "file": "docs/xetal-asks.md",
+   "repo": "X_eTaL-shaders"
+  },
+  {
+   "id": "GP1",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "refactor",
+   "ask": "`components/lower` and `components/xir` kept building on the X_eTaL that X_eTaL-graphics and X_eTaL-extensions pin (c8b09e7a today: it does), and their public functions treated as an API with a second user",
+   "needed_by": "Saga 1 on",
+   "workaround": "`GPU_COMMIT` moved only after a trial build",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-gpu",
+   "file": "docs/xetal-gpu-asks.md",
+   "repo": "X_eTaL-shaders"
+  },
+  {
+   "id": "GP2",
+   "status": "not yet taken (its own G9 asks X_eTaL the same)",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "a tuple result as several program outputs: `{ p c -> ((p c_at 0.0 1.0), c) }` is refused with \"the function gives a tuple, which the device cannot return\"",
+   "needed_by": "vertex stages (Saga 2 step 5)",
+   "workaround": "one lowering per component, through a wrapper `{ p c -> (a, b) := p f c` newline `a }`, which lowers; common work is then merged here",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-gpu",
+   "file": "docs/xetal-gpu-asks.md",
+   "repo": "X_eTaL-shaders"
+  },
+  {
+   "id": "GP3",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "map operations for `a_tan`, `t_anh`, `e_rf` and `c_eiling`: each refused as \"outside the subset the device runs\"",
+   "needed_by": "environment lookups, tone curves, patterns (Sagas 4 and 6)",
+   "workaround": "`c_eiling` as `n_eg f_loor n_eg x`; none for the others",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-gpu",
+   "file": "docs/xetal-gpu-asks.md",
+   "repo": "X_eTaL-shaders"
+  },
+  {
+   "id": "GP4",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "an opaque operation: a named function the caller registers, with its result type, kept in XIR as a call and given meaning by the backend (texture sampling, screen-space derivatives)",
+   "needed_by": "textures and derivatives (Saga 6)",
+   "workaround": "`surface-v1` receives the texture's color as an input, already sampled",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-gpu",
+   "file": "docs/xetal-gpu-asks.md",
+   "repo": "X_eTaL-shaders"
+  },
+  {
+   "id": "GP5",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "`lower_function_regions` without starting a thread (or with the caller choosing), so that it runs in a browser",
+   "needed_by": "Saga 5 step 3",
+   "workaround": "to be tried there: the 64 MB stack may not be needed for functions of a shader's size",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-gpu",
+   "file": "docs/xetal-gpu-asks.md",
+   "repo": "X_eTaL-shaders"
+  },
+  {
+   "id": "GP6",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "source lines from `lower_function`: every value it makes is recorded as \"the accelerated function\", and a refusal has no line",
+   "needed_by": "the source map and errors (Saga 1 step 5, Saga 2 step 7)",
+   "workaround": "the function's name only, until then",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-gpu",
+   "file": "docs/xetal-gpu-asks.md",
+   "repo": "X_eTaL-shaders"
+  },
+  {
+   "id": "GP7",
+   "status": "not yet taken (supports X_eTaL-extensions' E12)",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "a WGSL compute backend for XIR, on a wgpu device the caller gives",
+   "needed_by": "Saga 7",
+   "workaround": "none needed before it",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-gpu",
+   "file": "docs/xetal-gpu-asks.md",
+   "repo": "X_eTaL-shaders"
+  },
+  {
+   "id": "GR1",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "a pipeline made from WGSL given at run time, checked against its interface first, for the flat triangles (`Triangle::flat`) and then the lit meshes",
+   "needed_by": "Saga 4 step 5",
+   "workaround": "this repository's own offscreen harness, for tests only",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-graphics",
+   "file": "docs/xetal-graphics-asks.md",
+   "repo": "X_eTaL-shaders"
+  },
+  {
+   "id": "GR2",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "agree the interfaces `flat-v1`, `surface-v1`, `instanced-v1` and `post-v1` as versioned contracts (docs/plan.md S10): what each pipeline gives a shader and expects back",
+   "needed_by": "Sagas 1 and 4",
+   "workaround": "written here from the WGSL at `GRAPHICS_COMMIT`; may change when agreed",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-graphics",
+   "file": "docs/xetal-graphics-asks.md",
+   "repo": "X_eTaL-shaders"
+  },
+  {
+   "id": "GR3",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "a shader as a resource of the facade: load one from its artifacts, set it on a mesh, change its uniforms, release it (the research proposes `gx:s_haderLoad!`, `gx:s_haderSet!`, `gx:u_niforms!`)",
+   "needed_by": "X_eTaL programs drawing with their own shaders",
+   "workaround": "none",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-graphics",
+   "file": "docs/xetal-graphics-asks.md",
+   "repo": "X_eTaL-shaders"
+  },
+  {
+   "id": "GR4",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "docs",
+   "ask": "its plan's research track lists \"X_eTaL to WGSL shader generation\": point it here",
+   "needed_by": "one owner for the work",
+   "workaround": "none needed",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-graphics",
+   "file": "docs/xetal-graphics-asks.md",
+   "repo": "X_eTaL-shaders"
+  },
+  {
+   "id": "L1",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "refactor",
+   "ask": "Vector3's arithmetic apart from its checks, so that one definition serves the CPU and a shader. Today `l:d_ot` checks shapes (which fold away) and that its arguments and result are finite (which cannot: three run-time guards a call, and a shader has no way to stop)",
+   "needed_by": "any shader using Vector3",
+   "workaround": "`libs/Shader` has its own single-vector functions with no run-time guards",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-libraries",
+   "file": "docs/xetal-libraries-asks.md",
+   "repo": "X_eTaL-shaders"
+  },
+  {
    "id": "F1",
    "status": "open (blocker)",
    "bucket": "blocked",
@@ -3091,6 +3417,96 @@
    "positional": false,
    "target": "X_eTaL-manifolds",
    "file": "docs/manifolds-asks.md",
+   "repo": "X_eTaL-ML"
+  },
+  {
+   "id": "RM1",
+   "status": "planned (step rm-attention)",
+   "bucket": "progress",
+   "flags": [],
+   "kind": "",
+   "ask": "",
+   "needed_by": "rotary position embedding, the split-halves form, a base theta given, applied at given absolute positions; checked for the norm kept and relative-position invariance",
+   "workaround": "",
+   "theme": "",
+   "positional": false,
+   "target": "reasoning",
+   "file": "docs/reasoning-asks.md",
+   "repo": "X_eTaL-ML"
+  },
+  {
+   "id": "RM2",
+   "status": "planned (step rm-attention)",
+   "bucket": "progress",
+   "flags": [],
+   "kind": "",
+   "ask": "",
+   "needed_by": "grouped-query multi-head attention in Attention: query heads sharing key and value heads, an optional per-head norm of queries and keys, a causal mask with a position offset; the heads batched with array operations, no per-head loop",
+   "workaround": "",
+   "theme": "",
+   "positional": false,
+   "target": "reasoning",
+   "file": "docs/reasoning-asks.md",
+   "repo": "X_eTaL-ML"
+  },
+  {
+   "id": "RM3",
+   "status": "planned (step rm-attention)",
+   "bucket": "progress",
+   "flags": [],
+   "kind": "",
+   "ask": "",
+   "needed_by": "a key and value cache as functions: prefill, append a position, read for attention; incremental decoding checked equal to the full pass",
+   "workaround": "",
+   "theme": "",
+   "positional": false,
+   "target": "reasoning",
+   "file": "docs/reasoning-asks.md",
+   "repo": "X_eTaL-ML"
+  },
+  {
+   "id": "RM4",
+   "status": "landed (step rm-norm-sample, 2026-12-14)",
+   "bucket": "landed",
+   "flags": [],
+   "kind": "",
+   "ask": "",
+   "needed_by": "`p sm:n_ucleus q`: each row keeps its likeliest tokens until their sum reaches p, the token crossing p included, renormalized, the rest 0; tokens tied with the last kept are kept too, p 1.0 keeps all. A sort a row (`1 's_ort r_ank`, ask M4), so a 151k vocabulary is fine. Checked: 1.0 keeps all, a tiny p is greedy, rows sum to 1, the kept reach p and fall short without the least, ties at the crossing, top-p as a top-k on one row",
+   "workaround": "",
+   "theme": "",
+   "positional": false,
+   "target": "reasoning",
+   "file": "docs/reasoning-asks.md",
+   "repo": "X_eTaL-ML"
+  },
+  {
+   "id": "RM5",
+   "status": "landed (step rm-kl, 2026-12-14)",
+   "bucket": "landed",
+   "flags": [],
+   "kind": "",
+   "ask": "",
+   "needed_by": "in NN: `p nn:k_l q`, KL(p || q) of each row of probabilities (your probe's call); `zp nn:k_lBack zq`, the gradients of each row's KL(softmax zp || softmax zq) in both logits, (p (log p - log q - KL), q - p), the first for a policy's penalty to a reference, the second for a distilled student; `ids nn:l_ogProbOf z`, each row's log-probability of its chosen id (from 1) under softmax z, any rank (a batch of sequences, one id a token); `ids nn:l_ogProbOfBack z`, its gradient, one-hot less softmax. Each gradient is of each row's value alone: weight the rows (advantages, a mask) by multiplying. Checked: KL by hand, its properties, the log-probability as log-softmax at the id and as cross-entropy, every gradient against central differences to 1e-7",
+   "workaround": "",
+   "theme": "",
+   "positional": false,
+   "target": "reasoning",
+   "file": "docs/reasoning-asks.md",
+   "repo": "X_eTaL-ML"
+  },
+  {
+   "id": "RM6",
+   "status": "landed (step rm-norm-sample, 2026-12-14)",
+   "bucket": "landed",
+   "flags": [],
+   "kind": "",
+   "ask": "",
+   "needed_by": "`(g, e) nm:r_msWith m`, RMS norm with the epsilon e given (Qwen3's 1e-6); `g nm:r_ms m` is unchanged, `(g, 0.00001) nm:r_msWith m`, checked equal",
+   "workaround": "",
+   "theme": "",
+   "positional": false,
+   "target": "reasoning",
+   "file": "docs/reasoning-asks.md",
    "repo": "X_eTaL-ML"
   },
   {
@@ -5327,6 +5743,51 @@
   },
   {
    "id": "X1",
+   "status": "not yet taken; to be measured (Saga 1 step 3)",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "speed",
+   "ask": "X_eTaL Saga 22 (vector kernels; its ask M16): a kernel for `'+ '* i_nner` on Float matrices; this repository adds its numbers (training a zoo member) to the existing ask, not a new one",
+   "needed_by": "every training loop (Saga 1 step 5 on)",
+   "workaround": "small networks, one process a core (plan L3)",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL",
+   "file": "docs/asks.md",
+   "repo": "X_eTaL-WSL"
+  },
+  {
+   "id": "E1",
+   "status": "not yet taken; to be measured",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "speed",
+   "ask": "X_eTaL-extensions Saga 20 (`tensors`): its kernels, and later a threaded matrix product, for training a weight autoencoder",
+   "needed_by": "Saga 6",
+   "workaround": "Saga 5 decides with the user (plan L4)",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-extensions",
+   "file": "docs/asks.md",
+   "repo": "X_eTaL-WSL"
+  },
+  {
+   "id": "E2",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "X_eTaL-extensions Saga 19's array files (XTLARR01, safetensors) readable from X_eTaL, for zoos past what text weights allow",
+   "needed_by": "Saga 5",
+   "workaround": "committed zoos kept small; large ones uncommitted text in `work/zoo/`",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-extensions",
+   "file": "docs/asks.md",
+   "repo": "X_eTaL-WSL"
+  },
+  {
+   "id": "X1",
    "status": "not yet taken",
    "bucket": "blocked",
    "flags": [],
@@ -5431,6 +5892,261 @@
    "target": "X_eTaL",
    "file": "docs/xetal-asks.md",
    "repo": "X_eTaL-idiom-finder"
+  },
+  {
+   "id": "RM1",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "(probe `absent-rope`) Rotary position embedding, split-halves form, configurable base theta, applied at given absolute positions",
+   "needed_by": "Qwen3 forward and KV cache (X3)",
+   "workaround": "written here in `libs/`, property-tested (norm preserved, relative-position invariance)",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-ML",
+   "file": "docs/xetal-ML-asks.md",
+   "repo": "reasoning-from-scratch"
+  },
+  {
+   "id": "RM2",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "(probe `absent-multihead`) Multi-head grouped-query attention: query heads sharing key and value heads, an optional per-head normalization of queries and keys, a causal mask with a position offset; the heads batched inside Attention with operations X_eTaL-ML already has, so no other repository is needed",
+   "needed_by": "Qwen3 forward (X3)",
+   "workaround": "written here the same way: heads batched with existing array operations (no per-head loop, no X_eTaL-tensors dependency), in X_eTaL-ML's library layout",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-ML",
+   "file": "docs/xetal-ML-asks.md",
+   "repo": "reasoning-from-scratch"
+  },
+  {
+   "id": "RM3",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "(probe `absent-kv-cache`) A key and value cache for incremental decoding: prefill, append one position, read for attention",
+   "needed_by": "generation (X3)",
+   "workaround": "a stacked cache array here, as the sw-MLPL version does",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-ML",
+   "file": "docs/xetal-ML-asks.md",
+   "repo": "reasoning-from-scratch"
+  },
+  {
+   "id": "RM4",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "(probe `absent-top-p`) Nucleus (top-p) filtering in Sample, keeping the token that crosses p and renormalizing; Sample's plan row lists it",
+   "needed_by": "sampling (X4)",
+   "workaround": "written here over Sample's temperature and draw functions",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-ML",
+   "file": "docs/xetal-ML-asks.md",
+   "repo": "reasoning-from-scratch"
+  },
+  {
+   "id": "RM5",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "(probe `absent-kl`) KL divergence between two distributions and per-token log-probability of chosen ids, with analytic gradients",
+   "needed_by": "GRPO (X5), distillation (X6)",
+   "workaround": "written here over NN's log-softmax",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-ML",
+   "file": "docs/xetal-ML-asks.md",
+   "repo": "reasoning-from-scratch"
+  },
+  {
+   "id": "RM6",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "(probe `rmsnorm`) RMSNorm with the epsilon as a parameter: `Norm`'s `r_ms` fixes it at 1e-5, and Qwen3 uses 1e-6",
+   "needed_by": "Qwen3 forward (X3)",
+   "workaround": "a local RMSNorm taking the epsilon, matched against `r_ms` at 1e-5",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-ML",
+   "file": "docs/xetal-ML-asks.md",
+   "repo": "reasoning-from-scratch"
+  },
+  {
+   "id": "RX1",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "Read a file's bytes as an Int vector (0 to 255), with an offset and a length, so a range of a large binary file can be read without loading it whole",
+   "needed_by": "safetensors header and tensor data (X2), checkpoint hashes; probes `absent-byte-read`, `latin1-bytes`",
+   "workaround": "`[]N_GETE` Latin-1 read of a whole file as code points (4 MiB in 74 ms, so about 22 s and the whole file in memory for the real checkpoint); real files wait for RX1 or [RE1](xetal-extensions-asks.md)",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL",
+   "file": "docs/xetal-asks.md",
+   "repo": "reasoning-from-scratch"
+  },
+  {
+   "id": "M16",
+   "status": "planned",
+   "bucket": "progress",
+   "flags": [],
+   "kind": "speed",
+   "ask": "The matrix product's speed (filed by X_eTaL-ML): about 85 ns per multiply-add in X_eTaL-ML's measurement; 166 ns here (probe `matmul-throughput`: a 1x1024 by 1024x3072 product in 522 ms, against 6.9 ms in sw-MLPL)",
+   "needed_by": "Qwen3 forward (X3): about 0.6 G multiply-adds per token, near 100 s per token in pure X_eTaL",
+   "workaround": "reference tier on tiny fixtures only; real model through the accelerated tier ([RE3, RE4](xetal-extensions-asks.md))",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL",
+   "file": "docs/xetal-asks.md",
+   "repo": "reasoning-from-scratch"
+  },
+  {
+   "id": "E1",
+   "status": "planned",
+   "bucket": "progress",
+   "flags": [],
+   "kind": "feature",
+   "ask": "A native hook with arrays passed in binary (X_eTaL Saga 23; filed by X_eTaL-extensions)",
+   "needed_by": "every extension call (tokenizer, checkpoint reader, kernels)",
+   "workaround": "the bridge host `xetal-x --ext extensions run`, arrays through `ext:` channels",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL",
+   "file": "docs/xetal-asks.md",
+   "repo": "reasoning-from-scratch"
+  },
+  {
+   "id": "S11",
+   "status": "planned",
+   "bucket": "progress",
+   "flags": [],
+   "kind": "feature",
+   "ask": "`@test` registration and a test command (X_eTaL Saga 33, decided in `docs/lang-choices.md`)",
+   "needed_by": "every library test here",
+   "workaround": "reg-rs goldens, Check's `c_heck<`, and `xetal doc --test`, as X_eTaL-ML does",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL",
+   "file": "docs/xetal-asks.md",
+   "repo": "reasoning-from-scratch"
+  },
+  {
+   "id": "RX2",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "bug",
+   "ask": "`xetal fmt` fully parenthesizes a long right-to-left chain, and past 64 levels its own output no longer parses (error[too-deep]), which breaks `parse(fmt(parse(src))) == parse(src)`. Repro: `x := 1` then `x + x + ... + x` with 70 additions runs (71); `xetal fmt` of it fails to run. Acceptance: fmt output of any program that parses also parses, for example by not parenthesizing the rightmost operand of a chain",
+   "needed_by": "the style gate (`scripts/xetal-style`), long Check reports in tests",
+   "workaround": "Check reports are joined in groups of 40 (`libs/Verify/tests/checks.xtl`)",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL",
+   "file": "docs/xetal-asks.md",
+   "repo": "reasoning-from-scratch"
+  },
+  {
+   "id": "RX3",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "File operations beyond whole-file write: rename a file (atomic replace on the same file system: write a temporary file, then rename it over the target), append text to a file, remove a file, and ask whether a path exists. `[]N_PUT` truncates and then writes, so a crash mid-write leaves a partial file. Acceptance: after `t []N_PUT p.tmp` and a rename onto p, a reader sees the old or the new p, never part of it; append adds bytes without rereading the file; remove of an absent path is a classified error",
+   "needed_by": "resumable evaluation records (`libs/Eval`, X1 step 6, and every later run: sampling, GRPO checkpoints, metrics); probe `absent-file-rename`",
+   "workaround": "each record in its own file, trusted on resume only when it is complete, parses, and names the same problem id; CSV metrics read and rewritten whole; stale files blanked with an empty write",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL",
+   "file": "docs/xetal-asks.md",
+   "repo": "reasoning-from-scratch"
+  },
+  {
+   "id": "RE1",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "A safetensors reader: header text, tensor directory, and a named tensor (or a row range of it) decoded from bf16, f16, or f32 to Floats, within ABI v1's 64 Mi element limit",
+   "needed_by": "checkpoint loading (X2, X3)",
+   "workaround": "header via [RX1](xetal-asks.md) and an X_eTaL decode on fixtures; real weights unavailable",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-extensions",
+   "file": "docs/xetal-extensions-asks.md",
+   "repo": "reasoning-from-scratch"
+  },
+  {
+   "id": "RE2",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "A byte-level BPE tokenizer from a Hugging Face `tokenizer.json`, including its NFC normalizer and added control tokens: Text to Int ids, ids to Text",
+   "needed_by": "every real prompt (X2 onward)",
+   "workaround": "the X_eTaL reference encoder on the synthetic fixture; real vocabulary through cached ids from the sw-MLPL path for bounded slices. `docs/parity.md` there lists hftok as not planned, so a decline is likely and would keep the reference path and cached ids",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-extensions",
+   "file": "docs/xetal-extensions-asks.md",
+   "repo": "reasoning-from-scratch"
+  },
+  {
+   "id": "RE3",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "speed",
+   "ask": "Generic dense kernels: matrix product and matrix-vector product in f32 accumulation, portable (Accelerate on macOS, a portable or OpenBLAS path on Linux, selected at run time)",
+   "needed_by": "accelerated tier (X3)",
+   "workaround": "reference tier only, tiny fixtures",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-extensions",
+   "file": "docs/xetal-extensions-asks.md",
+   "repo": "reasoning-from-scratch"
+  },
+  {
+   "id": "RE4",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "Resident tensors: handles to native arrays (ABI v1 reserves handle tags) so weights and the KV cache load once and RE3's kernels take handles instead of copying 0.6 G values per token",
+   "needed_by": "accelerated and resident tiers (X3 onward)",
+   "workaround": "none; without RE4 the real model cannot run at useful speed and X3 stops with a measured unavailable result",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-extensions",
+   "file": "docs/xetal-extensions-asks.md",
+   "repo": "reasoning-from-scratch"
+  },
+  {
+   "id": "X6",
+   "status": "declined",
+   "bucket": "declined",
+   "flags": [],
+   "kind": "feature",
+   "ask": "Big integers or exact rationals (filed by X_eTaL-libraries with X_eTaL; declined for now, wish list after launch)",
+   "needed_by": "expression equivalence in the verifier (X1 step 4)",
+   "workaround": "X_eTaL-data-structures' `Rational` (pinned; probe `rational-library`): 64-bit fractions in lowest terms whose overflow raises an error `[]T_RAP` catches, so the verifier falls back to Floats as its contract allows. Permanent unless X6 changes",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-libraries",
+   "file": "docs/xetal-libraries-asks.md",
+   "repo": "reasoning-from-scratch"
   },
   {
    "id": "#1",
@@ -5873,7 +6589,7 @@
    "bucket": "blocked",
    "flags": [],
    "kind": "",
-   "ask": "a `forma` extension: run Forma on a script, return its report",
+   "ask": "a `sculta` extension: run Sculta on a script, return its report",
    "needed_by": "",
    "workaround": "",
    "theme": "",
@@ -5914,7 +6630,7 @@
   },
   {
    "id": "T2",
-   "status": "done, Saga 5 step 1 (45d0dcf): `gx:t_ree!`, `gx:p_ose!`; try-forma's robot arm is its golden",
+   "status": "done, Saga 5 step 1 (45d0dcf): `gx:t_ree!`, `gx:p_ose!`; try-sculta's robot arm is its golden",
    "bucket": "landed",
    "flags": [],
    "kind": "",
@@ -5929,7 +6645,7 @@
   },
   {
    "id": "T3",
-   "status": "done, Saga 5 step 2 (3434ba6): `gx:g_ltf!`, `gx:n_ode!`, `gx:r_est!`; try-forma's arm, goblin and castle are fixtures",
+   "status": "done, Saga 5 step 2 (3434ba6): `gx:g_ltf!`, `gx:n_ode!`, `gx:r_est!`; try-sculta's arm, goblin and castle are fixtures",
    "bucket": "landed",
    "flags": [],
    "kind": "",
@@ -7079,9 +7795,9 @@
   {
    "repo": "reasoning-from-scratch",
    "id": "RX1",
-   "state": "planned",
+   "state": "landed",
    "ask": "read a range of a file's bytes (offset and length) without loading it whole, for a safetensors header and tensor spans",
-   "here": "step 280 (byte-files): a Byte vector (T12, decided with the user 2026-12-12) rather than Ints 0 to 255; names to confirm (`[]B_GET`, `[]B_PUT` proposed). The real checkpoint's weights still belong to their extension RE1: each item is an evaluator value"
+   "here": "step 280 (D250): `[]B_GETR (path, offset, length)` gives a Byte vector (T12), seeking on the disk, `error[past-end]` past the end; `[]B_GET path` (whole), `[]B_SIZE path`, `bytes []B_PUT path`. The real checkpoint's weights still belong to their extension RE1: each item is an evaluator value"
   },
   {
    "repo": "reasoning-from-scratch",
