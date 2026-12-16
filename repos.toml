@@ -209,10 +209,10 @@ about = "an evolving game (sw-fun; not cloned on every machine)"
 asks_targets = { "docs/agentrail-asks.md" = "agentrail-rs" }
 
 [[repo]]
-name = "try-forma"
-gh = "softwarewrighter/try-forma"
+name = "try-sculta"
+gh = "softwarewrighter/try-sculta"
 tier = "app"
-about = "Forma experiments on X_eTaL-graphics"
+about = "Sculta (formerly Forma) experiments on X_eTaL-graphics; try-forma until 2026-12-15"
 asks_targets = { "docs/graphics-asks.md" = "X_eTaL-graphics" }
 
 [[repo]]

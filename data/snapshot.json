@@ -1,5 +1,5 @@
 {
- "mirrored_at": "2026-12-15T22:06:23Z",
+ "mirrored_at": "2026-12-16T01:39:52Z",
  "repos": {
   "X_eTaL": {
    "tier": "core",
@@ -144,7 +144,7 @@
    "about": "tensor libraries and notebooks",
    "gh": "softwarewrighter/X_eTaL-tensors",
    "mirrored": true,
-   "head": "4cb4bdb 2026-12-14 chore: complete Saga 3 (live-site)",
+   "head": "4740788 2026-12-15 plan: Saga 2 (shape-analysis) begun, its steps confirmed by the user",
    "pins": {
     "LIBRARIES_COMMIT": {
      "target": "X_eTaL-libraries",
@@ -170,13 +170,13 @@
     "docs/xetal-libraries-asks.md"
    ],
    "saga": {
-    "name": "live-site",
-    "status": "completed",
-    "current_step": 11,
-    "current_slug": "011-live-retro",
-    "steps": 11
+    "name": "shape-analysis",
+    "status": "active",
+    "current_step": 1,
+    "current_slug": "001-xetal-pin",
+    "steps": 9
    },
-   "changes": "2026-12-14",
+   "changes": "2026-12-15",
    "xtl_files": 115
   },
   "X_eTaL-extensions": {
@@ -307,7 +307,7 @@
    "about": "graphics host and operations",
    "gh": "softwarewrighter/X_eTaL-graphics",
    "mirrored": true,
-   "head": "e6f6702 2026-12-14 chore: agentrail: Saga 5 step 10 (live-page) complete",
+   "head": "39e1460 2026-12-15 chore: agentrail: Saga 5 step 11 (textures) complete",
    "pins": {
     "EXTENSIONS_COMMIT": {
      "target": "X_eTaL-extensions",
@@ -334,11 +334,11 @@
    "saga": {
     "name": "realistic",
     "status": "active",
-    "current_step": 11,
-    "current_slug": "011-textures",
+    "current_step": 12,
+    "current_slug": "012-skinning",
     "steps": 16
    },
-   "changes": "2026-12-14",
+   "changes": "2026-12-15",
    "xtl_files": 16
   },
   "X_eTaL-shaders": {
@@ -346,8 +346,45 @@
    "about": "shaders written in X_eTaL, compiled to WGSL (new 2026-12-15; planned, nothing built yet)",
    "gh": "softwarewrighter/X_eTaL-shaders",
    "mirrored": true,
-   "head": "7276c7a 2026-12-15 plan: shaders as a checked profile of X_eTaL, compiled to WGSL; nine sagas; agentrail saga 1 (proof), seven steps",
-   "pins": {},
+   "head": "b0c8f5f 2026-12-15 chore: complete Saga 1 step 1 (scaffold)",
+   "pins": {
+    "GPU_COMMIT": {
+     "target": "X_eTaL-gpu",
+     "commit": "9766314f63350d678f34dedbbc87f7be229ed48f",
+     "lag": {
+      "known": true,
+      "behind": 0,
+      "date": "2026-12-03"
+     }
+    },
+    "GRAPHICS_COMMIT": {
+     "target": "X_eTaL-graphics",
+     "commit": "e6f670253aa2d9f1e944ae51e86f3a16c2684164",
+     "lag": {
+      "known": true,
+      "behind": 2,
+      "date": "2026-12-14"
+     }
+    },
+    "LIBRARIES_COMMIT": {
+     "target": "X_eTaL-libraries",
+     "commit": "71a1b81eec487b4ba393f7112020a108e2242d30",
+     "lag": {
+      "known": true,
+      "behind": 0,
+      "date": "2026-12-12"
+     }
+    },
+    "XETAL_COMMIT": {
+     "target": "X_eTaL",
+     "commit": "c8b09e7aa79a8cf7b58fdd257e3568a559cba6d0",
+     "lag": {
+      "known": true,
+      "behind": 41,
+      "date": "2026-12-11"
+     }
+    }
+   },
    "asks_files": [
     "docs/xetal-asks.md",
     "docs/xetal-gpu-asks.md",
@@ -357,12 +394,12 @@
    "saga": {
     "name": "proof",
     "status": "active",
-    "current_step": 1,
-    "current_slug": "001-scaffold",
+    "current_step": 2,
+    "current_slug": "002-profile",
     "steps": 7
    },
    "changes": "2026-12-15",
-   "xtl_files": 0
+   "xtl_files": 4
   },
   "X_eTaL-fpga": {
    "tier": "extension",
@@ -772,7 +809,7 @@
    "about": "RET study (on tensors)",
    "gh": "softwarewrighter/X_eTaL-RET",
    "mirrored": true,
-   "head": "5aa1e0f 2026-12-15 chore: complete Saga 7 step 7 (coding-outcomes)",
+   "head": "fbf948c 2026-12-15 chore: complete Saga 7 step 8 (supervision-scale)",
    "pins": {
     "LIBRARIES_COMMIT": {
      "target": "X_eTaL-libraries",
@@ -788,7 +825,7 @@
      "commit": "fb30f104de79bc8285ec4594c060383050a77e59",
      "lag": {
       "known": true,
-      "behind": 10,
+      "behind": 11,
       "date": "2026-12-11"
      }
     },
@@ -811,12 +848,12 @@
    "saga": {
     "name": "behavior",
     "status": "active",
-    "current_step": 8,
-    "current_slug": "008-behavior-retro",
-    "steps": 8
+    "current_step": 9,
+    "current_slug": "009-behavior-retro",
+    "steps": 9
    },
    "changes": "2026-12-15",
-   "xtl_files": 198
+   "xtl_files": 199
   },
   "X_eTaL-WSP": {
    "tier": "app",
@@ -1032,7 +1069,7 @@
    "about": "an evolving game (sw-fun; not cloned on every machine)",
    "gh": "sw-fun/evolving-game",
    "mirrored": true,
-   "head": "7f3e55a 2026-12-15 saga: maintenance 083 complete",
+   "head": "9ef0cd4 2026-12-15 saga: maintenance 085 complete",
    "pins": {
     "EXTENSIONS_COMMIT": {
      "target": "X_eTaL-extensions",
@@ -1088,12 +1125,12 @@
    "changes": null,
    "xtl_files": 114
   },
-  "try-forma": {
+  "try-sculta": {
    "tier": "app",
-   "about": "Forma experiments on X_eTaL-graphics",
-   "gh": "softwarewrighter/try-forma",
+   "about": "Sculta (formerly Forma) experiments on X_eTaL-graphics; try-forma until 2026-12-15",
+   "gh": "softwarewrighter/try-sculta",
    "mirrored": true,
-   "head": "2dc2024 2026-12-15 step sculta-rename: complete",
+   "head": "7a4c1e9 2026-12-15 step readme-other-machines: complete",
    "pins": {
     "EXTENSIONS_COMMIT": {
      "target": "X_eTaL-extensions",
@@ -1118,7 +1155,7 @@
      "commit": "711c32f2cdf2b265d8c09107acd64c90e8c1ef70",
      "lag": {
       "known": true,
-      "behind": 15,
+      "behind": 16,
       "date": "2026-11-30"
      }
     }
@@ -1131,9 +1168,9 @@
    "saga": {
     "name": "xetal-to-forma",
     "status": "active",
-    "current_step": 25,
-    "current_slug": "025-sculta-rename",
-    "steps": 25
+    "current_step": 26,
+    "current_slug": "026-readme-other-machines",
+    "steps": 26
    },
    "changes": null,
    "xtl_files": 77
@@ -2794,6 +2831,21 @@
    "ask": "a WGSL compute backend for XIR, on a wgpu device the caller gives",
    "needed_by": "Saga 7",
    "workaround": "none needed before it",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-gpu",
+   "file": "docs/xetal-gpu-asks.md",
+   "repo": "X_eTaL-shaders"
+  },
+  {
+   "id": "GP8",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "`lower_function` told which file its text is from (and which libraries to search), as `xetal_program::load_with` is. Today it loads under the name `gp:a_ccel<`, so imports are looked for in the current directory and on `XETAL_PATH` only",
+   "needed_by": "a shader that is a program with neighbors and macros (Saga 2 step 3)",
+   "workaround": "a library file imported by its full path",
    "theme": "",
    "positional": false,
    "target": "X_eTaL-gpu",
@@ -6596,7 +6648,7 @@
    "positional": false,
    "target": "X_eTaL-extensions",
    "file": "docs/xetal-extensions-asks.md",
-   "repo": "try-forma"
+   "repo": "try-sculta"
   },
   {
    "id": "E2",
@@ -6611,7 +6663,7 @@
    "positional": false,
    "target": "X_eTaL-extensions",
    "file": "docs/xetal-extensions-asks.md",
-   "repo": "try-forma"
+   "repo": "try-sculta"
   },
   {
    "id": "T1",
@@ -6626,7 +6678,7 @@
    "positional": false,
    "target": "X_eTaL-graphics",
    "file": "docs/xetal-graphics-asks.md",
-   "repo": "try-forma"
+   "repo": "try-sculta"
   },
   {
    "id": "T2",
@@ -6641,7 +6693,7 @@
    "positional": false,
    "target": "X_eTaL-graphics",
    "file": "docs/xetal-graphics-asks.md",
-   "repo": "try-forma"
+   "repo": "try-sculta"
   },
   {
    "id": "T3",
@@ -6656,7 +6708,7 @@
    "positional": false,
    "target": "X_eTaL-graphics",
    "file": "docs/xetal-graphics-asks.md",
-   "repo": "try-forma"
+   "repo": "try-sculta"
   },
   {
    "id": "T4",
@@ -6671,7 +6723,7 @@
    "positional": false,
    "target": "X_eTaL-graphics",
    "file": "docs/xetal-graphics-asks.md",
-   "repo": "try-forma"
+   "repo": "try-sculta"
   },
   {
    "id": "T5",
@@ -6686,7 +6738,7 @@
    "positional": false,
    "target": "X_eTaL-graphics",
    "file": "docs/xetal-graphics-asks.md",
-   "repo": "try-forma"
+   "repo": "try-sculta"
   },
   {
    "id": "T6",
@@ -6701,7 +6753,7 @@
    "positional": false,
    "target": "X_eTaL-graphics",
    "file": "docs/xetal-graphics-asks.md",
-   "repo": "try-forma"
+   "repo": "try-sculta"
   },
   {
    "id": "T7",
@@ -6716,7 +6768,7 @@
    "positional": false,
    "target": "X_eTaL-graphics",
    "file": "docs/xetal-graphics-asks.md",
-   "repo": "try-forma"
+   "repo": "try-sculta"
   },
   {
    "id": "T8",
@@ -6731,7 +6783,7 @@
    "positional": false,
    "target": "X_eTaL-graphics",
    "file": "docs/xetal-graphics-asks.md",
-   "repo": "try-forma"
+   "repo": "try-sculta"
   }
  ],
  "ledger": [

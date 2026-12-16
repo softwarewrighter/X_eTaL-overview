@@ -15,7 +15,7 @@ Questions the agents cannot settle themselves: a language choice, a policy, a sc
 | [D-ACCEL](#d-accel) | P1 | Where does the accelerator IR live: in X_eTaL (components/accel) or in an extension repository, with X_eTaL only giving a stable Core dump? | X_eTaL-gpu (G1, G2, G4, G6) and X_eTaL-fpga (F1, F2, F4, F7) | 8 asks across two repositories, most marked blocked |
 | [D-TAILCALLS](#d-tailcalls) | P2 | Proper tail calls (constant stack for self-calls in tail position) in the evaluator? | X_eTaL-algorithms (X2), X_eTaL-fpga (F14, 'asked by the user 2026-10-14') | loops without a count |
 | [D-TEXT-BYTES](#d-text-bytes) | P2 | Text questions still open in lang-choices section 15: normalization beyond literals, and a compact in-memory form for character arrays. | X_eTaL (lang-choices section 15) | X_eTaL-libraries X16 ([]U_CHAR beyond ASCII) indirectly |
-| [D-GRAPHICS-QUESTIONS](#d-graphics-questions) | P1 | X_eTaL-graphics' six questions to X_eTaL-extensions (G1-G8): supported third-party hosts, a registration hook, continuous drawing, API-chan… | X_eTaL-graphics | X_eTaL-graphics Saga 3+, evolving-game's 3D asks, try-forma |
+| [D-GRAPHICS-QUESTIONS](#d-graphics-questions) | P1 | X_eTaL-graphics' six questions to X_eTaL-extensions (G1-G8): supported third-party hosts, a registration hook, continuous drawing, API-chan… | X_eTaL-graphics | X_eTaL-graphics Saga 3+, evolving-game's 3D asks, try-sculta |
 | [D-ONE-XETAL](#d-one-xetal) | P1 | Should every sibling be required to sit on one X_eTaL commit (a family-wide pin train), or may pins drift? | evolving-game (#1 to X_eTaL-graphics: 'One X_eTaL', its rule D11) | repositories that combine two siblings pinned at different X_eTaL commits |
 
 ## Answered (0)
@@ -120,7 +120,7 @@ Recommendation: B for now (smallest base), revisit with a measured need.
 
 **X_eTaL-graphics' six questions to X_eTaL-extensions (G1-G8): supported third-party hosts, a registration hook, continuous drawing, API-change notices, scene vs graphics for GPU drawing.**
 
-State: open · priority P1 · raised by X_eTaL-graphics (X_eTaL-graphics docs/xetal-asks.md, 'The six questions') · blocks: X_eTaL-graphics Saga 3+, evolving-game's 3D asks, try-forma
+State: open · priority P1 · raised by X_eTaL-graphics (X_eTaL-graphics docs/xetal-asks.md, 'The six questions') · blocks: X_eTaL-graphics Saga 3+, evolving-game's 3D asks, try-sculta
 
 Context: Written as prose with no status; X_eTaL-extensions has no record of having answered. G6 (should `scene` gain its own wgpu path or draw through graphics?) is an architecture choice.
 

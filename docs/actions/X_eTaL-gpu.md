@@ -16,7 +16,7 @@ GPU acceleration. Head: 9766314 2026-12-03 build: pin Rust in rust-toolchain.tom
 - `G7` (X_eTaL): upstream says planned. Ask: **Fold orders specified** (found 2026-10-07): `r_/` and `'+ '* i_nner` fold from the right, and `'+ r_/_12` of a matrix…
 - `G14` (X_eTaL): landed upstream: re-pin, re-run gates, close the ask.
 
-## Asked of X_eTaL-gpu: 13 open
+## Asked of X_eTaL-gpu: 14 open
 
 No inbound ledger here: take each ask into docs/plan.md (or a queued saga), then the asker marks it taken.
 
@@ -29,6 +29,7 @@ No inbound ledger here: take each ask into docs/plan.md (or a queued saga), then
 | 🔴 | X_eTaL-shaders | `GP5` | feature | `lower_function_regions` without starting a thread (or with the caller choosing), so that it runs in a browser | not yet taken | 2026-12-15 |
 | 🔴 | X_eTaL-shaders | `GP6` | feature | source lines from `lower_function`: every value it makes is recorded as "the accelerated function", and a refusal has no line | not yet taken | 2026-12-15 |
 | 🔴 | X_eTaL-shaders | `GP7` | feature | a WGSL compute backend for XIR, on a wgpu device the caller gives | not yet taken (supports X_eTaL-extensions' E12) | 2026-12-15 |
+| 🔴 | X_eTaL-shaders | `GP8` | feature | `lower_function` told which file its text is from (and which libraries to search), as `xetal_program::load_with` is. Today it loads under the name `gp:a_ccel<`… | not yet taken | 2026-12-15 |
 | 🟡 | X_eTaL-ML | `GA1` |  | Pin X_eTaL-ML (an `XETAL_ML_COMMIT`, as this repo pins X_eTaL) and run its batch models from it: their programs, `data/` weights and expected outputs, the same… | in progress there (saga gpu-models: ml-bench and world-model done 2026-10-12 on the M1 Ma… | 2026-10-12 |
 | 🟡 | X_eTaL-ML | `GA4` |  | A newer X_eTaL inside `xetal-x` than v0.1.0: our libraries use `h:` helpers (NN) and tuples (Optim, the training state), which v0.1.0 lacks, so they cannot run… | filed there (X-1) | 2026-10-12 |
 | 🟡 | X_eTaL-ML | `GA5` |  | Arrays across the bridge in binary, not as text: X_eTaL-gpu measured 401 ms for a million Floats out and back | filed there (G8, G5); the input half landed in X_eTaL-gpu 2026-10-12 (binary file binding… | 2026-10-12 |

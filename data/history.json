@@ -1817,6 +1817,17 @@
   },
   {
    "repo": "X_eTaL-shaders",
+   "target": "X_eTaL-gpu",
+   "id": "GP8",
+   "date": "2026-12-15T16:19:21-08:00",
+   "commit": "0a4b82f4",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "`lower_function` told which file its text is from (and which libraries to search), as `xetal_program::load_with` is. Today it loads under the name `gp:a_ccel<`,",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-shaders",
    "target": "X_eTaL-graphics",
    "id": "GR1",
    "date": "2026-12-15T13:13:20-08:00",
@@ -2896,23 +2907,23 @@
   {
    "repo": "X_eTaL-ML",
    "target": "X_eTaL",
-   "id": "E3",
-   "date": "2026-10-23T07:29:48-07:00",
-   "commit": "235ee83e",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "The caller's functions by name: `D(z[k])` and `eps_theta(z[k], t, c)` are refused (`d_ecode is not a function of an equation (exp, log, sqrt, abs, max, min)`). ",
-   "first": false
-  },
-  {
-   "repo": "X_eTaL-ML",
-   "target": "X_eTaL",
    "id": "E1",
    "date": "2026-10-23T07:29:48-07:00",
    "commit": "235ee83e",
    "bucket": "removed",
    "status": "removed from the asks file",
    "ask": "A descending range, `sum t:=T..1 | dz[t-1]`, is not refused by the reader: the expansion dies with `error[domain]: a count cannot be -1` at the call, which name",
+   "first": false
+  },
+  {
+   "repo": "X_eTaL-ML",
+   "target": "X_eTaL",
+   "id": "E3",
+   "date": "2026-10-23T07:29:48-07:00",
+   "commit": "235ee83e",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "The caller's functions by name: `D(z[k])` and `eps_theta(z[k], t, c)` are refused (`d_ecode is not a function of an equation (exp, log, sqrt, abs, max, min)`). ",
    "first": false
   },
   {
@@ -6733,7 +6744,7 @@
    "first": true
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "forma",
    "id": "F1",
    "date": "2026-12-09T16:47:51-08:00",
@@ -6744,7 +6755,7 @@
    "first": true
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "forma",
    "id": "F1",
    "date": "2026-12-11T14:09:53-08:00",
@@ -6755,7 +6766,7 @@
    "first": false
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-graphics",
    "id": "T1",
    "date": "2026-12-07T19:08:53-08:00",
@@ -6766,7 +6777,7 @@
    "first": true
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-graphics",
    "id": "T2",
    "date": "2026-12-07T19:08:53-08:00",
@@ -6777,7 +6788,7 @@
    "first": true
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-graphics",
    "id": "T3",
    "date": "2026-12-07T19:08:53-08:00",
@@ -6788,7 +6799,7 @@
    "first": true
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-graphics",
    "id": "T4",
    "date": "2026-12-07T19:08:53-08:00",
@@ -6799,7 +6810,7 @@
    "first": true
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-graphics",
    "id": "T5",
    "date": "2026-12-07T19:08:53-08:00",
@@ -6810,7 +6821,7 @@
    "first": true
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-graphics",
    "id": "T6",
    "date": "2026-12-07T19:08:53-08:00",
@@ -6821,7 +6832,7 @@
    "first": true
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-extensions",
    "id": "T7",
    "date": "2026-12-07T19:08:53-08:00",
@@ -6832,7 +6843,7 @@
    "first": true
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-graphics",
    "id": "T8",
    "date": "2026-12-08T14:27:36-08:00",
@@ -6843,7 +6854,7 @@
    "first": true
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-graphics",
    "id": "T1",
    "date": "2026-12-09T12:22:25-08:00",
@@ -6854,7 +6865,7 @@
    "first": false
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-graphics",
    "id": "T2",
    "date": "2026-12-09T12:22:25-08:00",
@@ -6865,7 +6876,7 @@
    "first": false
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-graphics",
    "id": "T3",
    "date": "2026-12-09T12:22:25-08:00",
@@ -6876,7 +6887,7 @@
    "first": false
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-graphics",
    "id": "T4",
    "date": "2026-12-09T12:22:25-08:00",
@@ -6887,7 +6898,7 @@
    "first": false
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-graphics",
    "id": "T5",
    "date": "2026-12-09T12:22:25-08:00",
@@ -6898,7 +6909,7 @@
    "first": false
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-graphics",
    "id": "T6",
    "date": "2026-12-09T12:22:25-08:00",
@@ -6909,7 +6920,7 @@
    "first": false
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-graphics",
    "id": "T7",
    "date": "2026-12-09T12:22:25-08:00",
@@ -6920,7 +6931,7 @@
    "first": true
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-graphics",
    "id": "T8",
    "date": "2026-12-09T12:22:25-08:00",
@@ -6931,7 +6942,7 @@
    "first": false
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-extensions",
    "id": "T7",
    "date": "2026-12-09T12:22:25-08:00",
@@ -6942,73 +6953,7 @@
    "first": false
   },
   {
-   "repo": "try-forma",
-   "target": "X_eTaL-graphics",
-   "id": "T1",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "instance rows with a full transform",
-   "first": false
-  },
-  {
-   "repo": "try-forma",
-   "target": "X_eTaL-graphics",
-   "id": "T7",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "pins with `d_ata<` and `[]ARGS`",
-   "first": false
-  },
-  {
-   "repo": "try-forma",
-   "target": "X_eTaL-graphics",
-   "id": "T8",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "light-giving materials",
-   "first": false
-  },
-  {
-   "repo": "try-forma",
-   "target": "X_eTaL-graphics",
-   "id": "T2",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "node trees for rigid rigs",
-   "first": false
-  },
-  {
-   "repo": "try-forma",
-   "target": "X_eTaL-graphics",
-   "id": "T6",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "metallic, roughness, alpha",
-   "first": false
-  },
-  {
-   "repo": "try-forma",
-   "target": "X_eTaL-graphics",
-   "id": "T3",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "glTF import with the node tree",
-   "first": false
-  },
-  {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-graphics",
    "id": "T4",
    "date": "2026-12-11T14:09:53-08:00",
@@ -7019,7 +6964,7 @@
    "first": false
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-graphics",
    "id": "T5",
    "date": "2026-12-11T14:09:53-08:00",
@@ -7030,7 +6975,73 @@
    "first": false
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
+   "target": "X_eTaL-graphics",
+   "id": "T7",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "pins with `d_ata<` and `[]ARGS`",
+   "first": false
+  },
+  {
+   "repo": "try-sculta",
+   "target": "X_eTaL-graphics",
+   "id": "T6",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "metallic, roughness, alpha",
+   "first": false
+  },
+  {
+   "repo": "try-sculta",
+   "target": "X_eTaL-graphics",
+   "id": "T8",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "light-giving materials",
+   "first": false
+  },
+  {
+   "repo": "try-sculta",
+   "target": "X_eTaL-graphics",
+   "id": "T1",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "instance rows with a full transform",
+   "first": false
+  },
+  {
+   "repo": "try-sculta",
+   "target": "X_eTaL-graphics",
+   "id": "T3",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "glTF import with the node tree",
+   "first": false
+  },
+  {
+   "repo": "try-sculta",
+   "target": "X_eTaL-graphics",
+   "id": "T2",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "node trees for rigid rigs",
+   "first": false
+  },
+  {
+   "repo": "try-sculta",
    "target": "X_eTaL-extensions",
    "id": "E1",
    "date": "2026-12-09T16:47:51-08:00",
@@ -7041,7 +7052,7 @@
    "first": true
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-extensions",
    "id": "E2",
    "date": "2026-12-09T16:47:51-08:00",
@@ -7052,7 +7063,7 @@
    "first": true
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-graphics",
    "id": "T1",
    "date": "2026-12-11T14:09:53-08:00",
@@ -7063,7 +7074,7 @@
    "first": true
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-graphics",
    "id": "T2",
    "date": "2026-12-11T14:09:53-08:00",
@@ -7074,7 +7085,7 @@
    "first": true
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-graphics",
    "id": "T3",
    "date": "2026-12-11T14:09:53-08:00",
@@ -7085,7 +7096,7 @@
    "first": true
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-graphics",
    "id": "T4",
    "date": "2026-12-11T14:09:53-08:00",
@@ -7096,7 +7107,7 @@
    "first": true
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-graphics",
    "id": "T5",
    "date": "2026-12-11T14:09:53-08:00",
@@ -7107,7 +7118,7 @@
    "first": true
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-graphics",
    "id": "T6",
    "date": "2026-12-11T14:09:53-08:00",
@@ -7118,7 +7129,7 @@
    "first": true
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-graphics",
    "id": "T7",
    "date": "2026-12-11T14:09:53-08:00",
@@ -7129,7 +7140,7 @@
    "first": true
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-graphics",
    "id": "T8",
    "date": "2026-12-11T14:09:53-08:00",
@@ -7140,7 +7151,7 @@
    "first": true
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "target": "X_eTaL-graphics",
    "id": "T7",
    "date": "2026-12-11T14:44:26-08:00",
@@ -7591,6 +7602,34 @@
    "pin": "XETAL_COMMIT",
    "target": "X_eTaL",
    "date": "2026-12-11T14:14:32-08:00",
+   "commit": "c8b09e7aa79a8cf7b58fdd257e3568a559cba6d0"
+  },
+  {
+   "repo": "X_eTaL-shaders",
+   "pin": "GPU_COMMIT",
+   "target": "X_eTaL-gpu",
+   "date": "2026-12-15T16:19:21-08:00",
+   "commit": "9766314f63350d678f34dedbbc87f7be229ed48f"
+  },
+  {
+   "repo": "X_eTaL-shaders",
+   "pin": "GRAPHICS_COMMIT",
+   "target": "X_eTaL-graphics",
+   "date": "2026-12-15T16:19:21-08:00",
+   "commit": "e6f670253aa2d9f1e944ae51e86f3a16c2684164"
+  },
+  {
+   "repo": "X_eTaL-shaders",
+   "pin": "LIBRARIES_COMMIT",
+   "target": "X_eTaL-libraries",
+   "date": "2026-12-15T16:19:21-08:00",
+   "commit": "71a1b81eec487b4ba393f7112020a108e2242d30"
+  },
+  {
+   "repo": "X_eTaL-shaders",
+   "pin": "XETAL_COMMIT",
+   "target": "X_eTaL",
+   "date": "2026-12-15T16:19:21-08:00",
    "commit": "c8b09e7aa79a8cf7b58fdd257e3568a559cba6d0"
   },
   {
@@ -8385,21 +8424,21 @@
    "commit": "8c49bd809ebeabd72658bf5a9091e5424c1e09e2"
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "pin": "EXTENSIONS_COMMIT",
    "target": "X_eTaL-extensions",
    "date": "2026-12-08T09:19:03-08:00",
    "commit": "ecf574e458627098c8e0f414c7930f3962088b47"
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "pin": "LIBRARIES_COMMIT",
    "target": "X_eTaL-libraries",
    "date": "2026-12-07T19:44:49-08:00",
    "commit": "98e174e67b081894fc0ab4e3ac3c97784750e352"
   },
   {
-   "repo": "try-forma",
+   "repo": "try-sculta",
    "pin": "TENSORS_COMMIT",
    "target": "X_eTaL-tensors",
    "date": "2026-12-09T12:52:52-08:00",

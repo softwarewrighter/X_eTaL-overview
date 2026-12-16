@@ -1,0 +1,8 @@
+number = 9
+slug = "history-changes"
+status = "pending"
+description = "Add CHANGES.md timelines and ask lifetimes to docs/history.md."
+role = "production"
+context_files = []
+created_at = "2026-12-13T17:19:37"
+commits = []

@@ -43,5 +43,5 @@ No inbound ledger here: take each ask into docs/plan.md (or a queued saga), then
 | 🔴 | evolving-game | `#14` | feature | A light at a place: the board player's lights are the sun and the sky (`sun`, `sky`, `fog`), the same everywhere, so a lantern carried in the dark (`games/walk… | open | 2026-11-22 |
 | 🔴 | evolving-game | `#15` | feature | Sounds that are events, not music: the page plays a plan of looping music phrases and nothing else, so a find taken in the gate maze (feedback F53: coins, a he… | open | 2026-12-09 |
 | 🔴 | evolving-game | `#16` | feature | Music in the browser: the `audio` extension plays files natively (symphonia and cpal); a page has no counterpart. Wanted: a web side for it (a small module bes… | open | 2026-12-09 |
-| 🔴 | try-forma | `E1` |  | a `sculta` extension: run Sculta on a script, return its report | not filed | 2026-12-09 |
-| 🔴 | try-forma | `E2` |  | move the X_eTaL pin past `d_ata<` | not filed (X_eTaL-graphics moved its own past it: T7, 57465fc) | 2026-12-09 |
+| 🔴 | try-sculta | `E1` |  | a `sculta` extension: run Sculta on a script, return its report | not filed | 2026-12-09 |
+| 🔴 | try-sculta | `E2` |  | move the X_eTaL pin past `d_ata<` | not filed (X_eTaL-graphics moved its own past it: T7, 57465fc) | 2026-12-09 |

@@ -154,13 +154,13 @@ Still listed in an asker's file. Once a completed ask's workaround is gone at th
 | 🟢 | X_eTaL-ML | X_eTaL-gpu | `GA2` |  | `transpose` in its IR | landed 2026-10-12 (X_eTaL-gpu's step transpose: `transpose` in the IR, a gather or tiles;… | 2026-10-12 |  |
 | 🟢 | X_eTaL-ML | X_eTaL-gpu | `GA3` |  | The convolution's windows in its IR: `reshape` and rotation along an axis, or one windows operation (im2col) | landed 2026-10-12 (its step windows: rotate, drop along an axis and reshape in the IR; Co… | 2026-10-12 |  |
 | 🟢 | X_eTaL-ML | X_eTaL-gpu | `GA7` |  | In the lowering's subset: `c_at` and `c_at_2` of arrays (it has `c_at` on shapes), the outer product of any comparison (`'= t_able`, NN's `o_neHot`), and `^` w… | landed there (2026-10-16, its main 0fbf5f2: `c_at` of arrays, `'= t_able` and `^` in the… | 2026-10-13 |  |
-| 🟢 | try-forma | X_eTaL-graphics | `T1` |  | instance rows with a full transform | done, Saga 3 step 6b: `gx:t_ransforms!` | 2026-12-07 |  |
-| 🟢 | try-forma | X_eTaL-graphics | `T2` |  | node trees for rigid rigs | done, Saga 5 step 1 (45d0dcf): `gx:t_ree!`, `gx:p_ose!`; try-sculta's robot arm is its go… | 2026-12-07 |  |
-| 🟢 | try-forma | X_eTaL-graphics | `T3` |  | glTF import with the node tree | done, Saga 5 step 2 (3434ba6): `gx:g_ltf!`, `gx:n_ode!`, `gx:r_est!`; try-sculta's arm, g… | 2026-12-07 |  |
-| 🟢 | try-forma | X_eTaL-graphics | `T5` |  | meshes over 65,536 vertices | done, Saga 3 step 6a: 32-bit indices | 2026-12-07 |  |
-| 🟢 | try-forma | X_eTaL-graphics | `T6` |  | metallic, roughness, alpha | done, Saga 5 step 3 (5c3d604): GLB metal-roughness and alpha, `gx:m_aterial!`; textures m… | 2026-12-07 |  |
-| 🟢 | try-forma | X_eTaL-graphics | `T7` |  | pins with `d_ata<` and `[]ARGS` | done, Saga 5 step 6 (57465fc): X_eTaL c8b09e7a, ahead of X_eTaL-extensions' pin; `xetal-x… | 2026-12-09 |  |
-| 🟢 | try-forma | X_eTaL-graphics | `T8` |  | light-giving materials | done, Saga 3 step 6a: `gx:g_low!` | 2026-12-08 |  |
+| 🟢 | try-sculta | X_eTaL-graphics | `T1` |  | instance rows with a full transform | done, Saga 3 step 6b: `gx:t_ransforms!` | 2026-12-07 |  |
+| 🟢 | try-sculta | X_eTaL-graphics | `T2` |  | node trees for rigid rigs | done, Saga 5 step 1 (45d0dcf): `gx:t_ree!`, `gx:p_ose!`; try-sculta's robot arm is its go… | 2026-12-07 |  |
+| 🟢 | try-sculta | X_eTaL-graphics | `T3` |  | glTF import with the node tree | done, Saga 5 step 2 (3434ba6): `gx:g_ltf!`, `gx:n_ode!`, `gx:r_est!`; try-sculta's arm, g… | 2026-12-07 |  |
+| 🟢 | try-sculta | X_eTaL-graphics | `T5` |  | meshes over 65,536 vertices | done, Saga 3 step 6a: 32-bit indices | 2026-12-07 |  |
+| 🟢 | try-sculta | X_eTaL-graphics | `T6` |  | metallic, roughness, alpha | done, Saga 5 step 3 (5c3d604): GLB metal-roughness and alpha, `gx:m_aterial!`; textures m… | 2026-12-07 |  |
+| 🟢 | try-sculta | X_eTaL-graphics | `T7` |  | pins with `d_ata<` and `[]ARGS` | done, Saga 5 step 6 (57465fc): X_eTaL c8b09e7a, ahead of X_eTaL-extensions' pin; `xetal-x… | 2026-12-09 |  |
+| 🟢 | try-sculta | X_eTaL-graphics | `T8` |  | light-giving materials | done, Saga 3 step 6a: `gx:g_low!` | 2026-12-08 |  |
 | 🟢 | X_eTaL-ML | X_eTaL-libraries | `E1` | bug | A descending range, `sum t:=T..1 \| dz[t-1]`, is not refused by the reader: the expansion dies with `error[domain]: a count cannot be -1` at the call, which na… | landed | 2026-10-23 |  |
 | 🟢 | X_eTaL-ML | X_eTaL-libraries | `E12` | feature | Plot's line charts over real x values: a function's graph from explicit (xs, ys), `p:f_unction!` and several in one chart, `p:f_unctions!`, with a legend (f an… | landed | 2026-10-29 |  |
 | 🟢 | X_eTaL-ML | X_eTaL-libraries | `E2` | feature | A recurrence word: a sum whose term uses the one before (the sampler's sum from T down to 1, a scan) cannot be a `sum`, whose references are all to the caller'… | landed | 2026-10-23 |  |

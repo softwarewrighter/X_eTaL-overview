@@ -22,13 +22,13 @@ What each repository's agent should do at its next session: re-pins, asks files 
 | [X_eTaL-fine-tuning](X_eTaL-fine-tuning.md) | 3 | 1 |
 | [X_eTaL-fpga](X_eTaL-fpga.md) | 10 | 0 |
 | [X_eTaL-games](X_eTaL-games.md) | 6 | 0 |
-| [X_eTaL-gpu](X_eTaL-gpu.md) | 8 | 13 |
+| [X_eTaL-gpu](X_eTaL-gpu.md) | 8 | 14 |
 | [X_eTaL-graphics](X_eTaL-graphics.md) | 11 | 14 |
 | [X_eTaL-idiom-finder](X_eTaL-idiom-finder.md) | 3 | 0 |
 | [X_eTaL-libraries](X_eTaL-libraries.md) | 8 | 38 |
 | [X_eTaL-manifolds](X_eTaL-manifolds.md) | 2 | 1 |
 | [X_eTaL-microservices](X_eTaL-microservices.md) | 5 | 0 |
-| [X_eTaL-shaders](X_eTaL-shaders.md) | 1 | 0 |
+| [X_eTaL-shaders](X_eTaL-shaders.md) | 3 | 0 |
 | [X_eTaL-skills](X_eTaL-skills.md) | 1 | 0 |
 | [X_eTaL-tensors](X_eTaL-tensors.md) | 4 | 1 |
 | [X_eTaL-video](X_eTaL-video.md) | 3 | 0 |
@@ -41,4 +41,4 @@ What each repository's agent should do at its next session: re-pins, asks files 
 | [snowflow_demo-fork](snowflow_demo-fork.md) | 2 | 0 |
 | [sw-ga144](sw-ga144.md) | 0 | 0 |
 | [train-xetal](train-xetal.md) | 1 | 0 |
-| [try-forma](try-forma.md) | 5 | 0 |
+| [try-sculta](try-sculta.md) | 5 | 0 |

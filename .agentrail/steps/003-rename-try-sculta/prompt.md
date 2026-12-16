@@ -1,0 +1,1 @@
+The user said (2026-12-15) that try-forma was renamed to try-sculta. Rename it in repos.toml and the curated data, move its mirror, have report.py remove action pages of repositories no longer registered, and regenerate the pages.

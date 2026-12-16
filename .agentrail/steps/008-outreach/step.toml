@@ -1,7 +1,7 @@
 number = 8
-slug = "history-changes"
+slug = "outreach"
 status = "pending"
-description = "Add CHANGES.md timelines and ask lifetimes to docs/history.md."
+description = "Give each sibling its docs/actions page as a step in its own saga; normalize ..."
 role = "production"
 context_files = []
 created_at = "2026-12-13T17:19:37"

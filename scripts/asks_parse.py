@@ -59,7 +59,7 @@ def _columns(header, target_names=()):
     An id column is optional: a table without one (X_eTaL-demos, -games)
     gets positional ids #1, #2, ..., the numbering X_eTaL's ledger uses
     for them. A table without a Status column may carry the status in a
-    column named for the repository asked (try-forma's `X_eTaL-graphics`).
+    column named for the repository asked (try-sculta's `X_eTaL-graphics`).
     """
     names = [h.strip().strip("*").lower() for h in header]
     roles, id_col = {}, None

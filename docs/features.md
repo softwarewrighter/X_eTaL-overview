@@ -24,7 +24,7 @@ Asks grouped into the features they serve (data/features.toml: patterns over the
 | [Speed: kernels, matrix product, scans](#speed-kernels-matrix-product-scans) | blocked | X_eTaL runtime (no language change) | 🔴17 🟡7 🟢9 🔵1 | X_eTaL, X_eTaL-extensions, X_eTaL-libraries |
 | [Text: Unicode, boxed strings, joins](#text-unicode-boxed-strings-joins) | blocked | X_eTaL (text model D221) and Strings library | 🔴6 | X_eTaL |
 | [Type checker bugs (Never, generalization)](#type-checker-bugs-never-generalization) | blocked | X_eTaL type checker (bugs: always accepted) | 🔴6 🟡3 🟢3 🔵1 | X_eTaL, X_eTaL-FBP, X_eTaL-extensions, X_eTaL-libraries |
-| [Unsorted](#unsorted) | blocked |  | 🔴9 🟡5 🟢85 🔵10 ⚪3 🎁1 | X_eTaL, X_eTaL-FBP, X_eTaL-ML, X_eTaL-algorithms, X_eTaL-data-structures, X_eTaL-extensions, X_eTaL-fine-tuning, X_eTaL-gpu, X_eTaL-graphics, X_eTaL-libraries, X_eTaL-manifolds, X_eTaL-tensors, reasoning |
+| [Unsorted](#unsorted) | blocked |  | 🔴10 🟡5 🟢85 🔵10 ⚪3 🎁1 | X_eTaL, X_eTaL-FBP, X_eTaL-ML, X_eTaL-algorithms, X_eTaL-data-structures, X_eTaL-extensions, X_eTaL-fine-tuning, X_eTaL-gpu, X_eTaL-graphics, X_eTaL-libraries, X_eTaL-manifolds, X_eTaL-tensors, reasoning |
 | [Data structures and algorithms](#data-structures-and-algorithms) | planned | general libraries (data-structures / algorithms) | 🟡2 ⚪1 | X_eTaL-algorithms, X_eTaL-data-structures |
 | [Flow-based programming contracts](#flow-based-programming-contracts) | in progress | domain library (X_eTaL-FBP) | 🟡2 🟢1 | X_eTaL-FBP |
 
@@ -118,7 +118,7 @@ X_eTaL-gpu and X_eTaL-fpga ask for the same four things (G1/F1, G2/F2, G4/F4, G6
 | 🔴 | X_eTaL-manifolds | X_eTaL-libraries | `GL13` | feature | Forman curvature of an undirected graph's edges, in Graphs: `gr:f_orman adj`, for each edge (u, v) of a 0/1 adjacency matrix 4 - deg u - deg v + 3 t(u, v), t t… | not yet taken | 2026-12-09 |
 | 🔴 | X_eTaL-tensors | X_eTaL-libraries | `L2` | offer | Tensor (`tn:`), settled: rank, size, creation, shape transformations and explicit broadcasting, with errors naming the shapes; every other library here builds… | open | 2026-11-29 |
 | 🟡 | X_eTaL-microservices | X_eTaL-FBP | `#2` | interface | Packet metadata beside the payload (X_eTaL-FBP's Packets, its step 4 in progress, plans an IP as an id into a table of payload, kind, owner and creation tick:… | filed | 2026-11-25 |
-| 🟡 | try-forma | X_eTaL-graphics | `T4` |  | skinning | planned, Saga 5 (skinning) | 2026-12-07 |
+| 🟡 | try-sculta | X_eTaL-graphics | `T4` |  | skinning | planned, Saga 5 (skinning) | 2026-12-07 |
 | 🟢 | X_eTaL-fine-tuning | X_eTaL-ML | `FM1` | feature | `shared/microscope` embeds the libraries of its own repository only: its `build.rs` reads `../../libs` and `../../work/libs` beside its manifest, so a page of… | landed | 2026-11-05 |
 | 🟢 | evolving-game | X_eTaL-extensions | `#1` | feature | A board player for the three extension: its player (`web/static/player.js`) draws the city film's calls (`stage`, `boxes`, `fleet`, `fly` ...) with a flying pe… | landed | 2026-11-15 |
 | 🟢 | evolving-game | X_eTaL-extensions | `#6` | feature | The look, light (`docs/look.md`): the board player draws flat-shaded, with no shadows. Wanted, as calls (`lib/Sky` writes them; `games/walk/expected/picture.ou… | landed | 2026-11-16 |
@@ -393,10 +393,11 @@ The largest cluster of open asks, from many askers; X_eTaL's Saga 22 (vector ker
 | 🔴 | X_eTaL-fpga | X_eTaL | `F6` | feature | **Typed, shaped data files in and out** (narrowed 2026-10-07, `docs/calc-approaches.md` section 3). Input is covered today: literals, `@ i_nclude< "file"`, `n_… | open (planned upstream, not blocking) | 2026-10-06 |
 | 🔴 | reasoning-from-scratch | X_eTaL | `RX1` | feature | Read a file's bytes as an Int vector (0 to 255), with an offset and a length, so a range of a large binary file can be read without loading it whole | not yet taken | 2026-12-11 |
 | 🔴 | reasoning-from-scratch | X_eTaL-extensions | `RE2` | feature | A byte-level BPE tokenizer from a Hugging Face `tokenizer.json`, including its NFC normalizer and added control tokens: Text to Int ids, ids to Text | not yet taken | 2026-12-11 |
-| 🔴 | try-forma | X_eTaL-extensions | `E1` |  | a `sculta` extension: run Sculta on a script, return its report | not filed | 2026-12-09 |
-| 🔴 | try-forma | X_eTaL-extensions | `E2` |  | move the X_eTaL pin past `d_ata<` | not filed (X_eTaL-graphics moved its own past it: T7, 57465fc) | 2026-12-09 |
+| 🔴 | try-sculta | X_eTaL-extensions | `E1` |  | a `sculta` extension: run Sculta on a script, return its report | not filed | 2026-12-09 |
+| 🔴 | try-sculta | X_eTaL-extensions | `E2` |  | move the X_eTaL pin past `d_ata<` | not filed (X_eTaL-graphics moved its own past it: T7, 57465fc) | 2026-12-09 |
 | 🔴 | X_eTaL-manifolds | X_eTaL-fine-tuning | `GF2` | docs | `docs/new-eyes.md`, the checklist a page is written and read against: its general part (the reader's assumed knowledge, plain explanations, a worked calculatio… | not yet taken (nothing in X_eTaL-fine-tuning 8c3f245 or X_eTaL-ML 2d23a96 answers it); no… | 2026-11-06 |
 | 🔴 | X_eTaL-circuits | X_eTaL-gpu | `G2` | note | Captures written here are f32, axes `layer head query key`, row-major, rank 4, so they can be bound as they are (`gp:b_indFile`, f32 widening to a declared f64… | not yet taken | 2026-11-18 |
+| 🔴 | X_eTaL-shaders | X_eTaL-gpu | `GP8` | feature | `lower_function` told which file its text is from (and which libraries to search), as `xetal_program::load_with` is. Today it loads under the name `gp:a_ccel<`… | not yet taken | 2026-12-15 |
 | 🔴 | evolving-game | X_eTaL-graphics | `#1` | pins | One X_eTaL: this repository uses its siblings only at commits on one X_eTaL (rule 11, plan D11). X_eTaL-graphics pins X_eTaL c8b09e7a, 292 commits ahead of thi… | open | 2026-12-12 |
 | 🔴 | X_eTaL-ML | X_eTaL-manifolds | `GM2` |  |  | waiting | 2026-11-06 |
 | 🟡 | X_eTaL-ML | X_eTaL | `M14` | bug | `xetal_play::run` collects a run's `[]S_HOW` pictures in state shared across threads (`xetal_store::take_shown()`), so two runs at once take each other's pictu… | planned | 2026-10-07 |
@@ -475,13 +476,13 @@ The largest cluster of open asks, from many askers; X_eTaL's Saga 22 (vector ker
 | 🟢 | X_eTaL-ML | X_eTaL-fine-tuning | `FM13` |  |  | landed (step hc-lib, 2026-11-25) | 2026-11-25 |
 | 🟢 | X_eTaL-manifolds | X_eTaL-fine-tuning | `GF1` | refactoring |  | **landed, through GM1** (X_eTaL-ML 501ab15 took `shared/lesson` in beside `shared/microsc… | 2026-11-06 |
 | 🟢 | X_eTaL-ML | X_eTaL-gpu | `GA2` |  | `transpose` in its IR | landed 2026-10-12 (X_eTaL-gpu's step transpose: `transpose` in the IR, a gather or tiles;… | 2026-10-12 |
-| 🟢 | try-forma | X_eTaL-graphics | `T1` |  | instance rows with a full transform | done, Saga 3 step 6b: `gx:t_ransforms!` | 2026-12-07 |
-| 🟢 | try-forma | X_eTaL-graphics | `T2` |  | node trees for rigid rigs | done, Saga 5 step 1 (45d0dcf): `gx:t_ree!`, `gx:p_ose!`; try-sculta's robot arm is its go… | 2026-12-07 |
-| 🟢 | try-forma | X_eTaL-graphics | `T3` |  | glTF import with the node tree | done, Saga 5 step 2 (3434ba6): `gx:g_ltf!`, `gx:n_ode!`, `gx:r_est!`; try-sculta's arm, g… | 2026-12-07 |
-| 🟢 | try-forma | X_eTaL-graphics | `T5` |  | meshes over 65,536 vertices | done, Saga 3 step 6a: 32-bit indices | 2026-12-07 |
-| 🟢 | try-forma | X_eTaL-graphics | `T6` |  | metallic, roughness, alpha | done, Saga 5 step 3 (5c3d604): GLB metal-roughness and alpha, `gx:m_aterial!`; textures m… | 2026-12-07 |
-| 🟢 | try-forma | X_eTaL-graphics | `T7` |  | pins with `d_ata<` and `[]ARGS` | done, Saga 5 step 6 (57465fc): X_eTaL c8b09e7a, ahead of X_eTaL-extensions' pin; `xetal-x… | 2026-12-09 |
-| 🟢 | try-forma | X_eTaL-graphics | `T8` |  | light-giving materials | done, Saga 3 step 6a: `gx:g_low!` | 2026-12-08 |
+| 🟢 | try-sculta | X_eTaL-graphics | `T1` |  | instance rows with a full transform | done, Saga 3 step 6b: `gx:t_ransforms!` | 2026-12-07 |
+| 🟢 | try-sculta | X_eTaL-graphics | `T2` |  | node trees for rigid rigs | done, Saga 5 step 1 (45d0dcf): `gx:t_ree!`, `gx:p_ose!`; try-sculta's robot arm is its go… | 2026-12-07 |
+| 🟢 | try-sculta | X_eTaL-graphics | `T3` |  | glTF import with the node tree | done, Saga 5 step 2 (3434ba6): `gx:g_ltf!`, `gx:n_ode!`, `gx:r_est!`; try-sculta's arm, g… | 2026-12-07 |
+| 🟢 | try-sculta | X_eTaL-graphics | `T5` |  | meshes over 65,536 vertices | done, Saga 3 step 6a: 32-bit indices | 2026-12-07 |
+| 🟢 | try-sculta | X_eTaL-graphics | `T6` |  | metallic, roughness, alpha | done, Saga 5 step 3 (5c3d604): GLB metal-roughness and alpha, `gx:m_aterial!`; textures m… | 2026-12-07 |
+| 🟢 | try-sculta | X_eTaL-graphics | `T7` |  | pins with `d_ata<` and `[]ARGS` | done, Saga 5 step 6 (57465fc): X_eTaL c8b09e7a, ahead of X_eTaL-extensions' pin; `xetal-x… | 2026-12-09 |
+| 🟢 | try-sculta | X_eTaL-graphics | `T8` |  | light-giving materials | done, Saga 3 step 6a: `gx:g_low!` | 2026-12-08 |
 | 🟢 | X_eTaL-ML | X_eTaL-libraries | `E2` | feature | A recurrence word: a sum whose term uses the one before (the sampler's sum from T down to 1, a scan) cannot be a `sum`, whose references are all to the caller'… | landed | 2026-10-23 |
 | 🟢 | X_eTaL-ML | X_eTaL-libraries | `E3` | feature | The caller's functions by name: `D(z[k])` and `eps_theta(z[k], t, c)` are refused (`d_ecode is not a function of an equation (exp, log, sqrt, abs, max, min)`).… | landed | 2026-10-23 |
 | 🟢 | X_eTaL-ML | X_eTaL-manifolds | `GM1` |  |  | landed (step manifolds-asks) | 2026-11-06 |

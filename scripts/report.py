@@ -421,6 +421,10 @@ def main():
            "update, asks to take. An agent starting work in a sibling reads its page here first.\n",
            table([[f"[{n}]({n}.md)", str(t), str(i)] for n, (_, t, i) in sorted(pages.items())],
                  ["Repository", "To do as an asker", "Open asks of it"])]
+    # a renamed or dropped repository must not leave its old page behind
+    for old in (DOCS / "actions").glob("*.md"):
+        if old.stem not in pages and old.name != "README.md":
+            old.unlink()
     for n, (txt, _, _) in pages.items():
         (DOCS / "actions" / f"{n}.md").write_text(txt)
     (DOCS / "actions/README.md").write_text("\n".join(idx))
