@@ -1,0 +1,1 @@
+Recorded D-SMALL-ADDS as answered: F5 approved, X_eTaL-video #4 and the E4 clock declined by the user; pages regenerated.

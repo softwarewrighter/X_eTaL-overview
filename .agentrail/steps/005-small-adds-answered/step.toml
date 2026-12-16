@@ -1,8 +1,9 @@
 number = 5
 slug = "small-adds-answered"
-status = "in-progress"
+status = "completed"
 description = "Record the user's answer to D-SMALL-ADDS (2026-12-16, 'Take my recommendation..."
 role = "production"
 context_files = []
 created_at = "2026-12-16T23:40:28"
-commits = []
+completed_at = "2026-12-16T23:40:28"
+commits = ["f216d890c06039446d6b63190cdd1849267f59d9"]
