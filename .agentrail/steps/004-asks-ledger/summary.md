@@ -1,0 +1,1 @@
+Asks ledger: data/asks.toml (policy P-SMALL in the user's words, 26 verdicts: 7 approved, 16 policy-declined with where each need is met instead, 3 your-call under D-SMALL-ADDS), docs/asks.md (stage x verdict for all 362 asks), action pages updated, decisions D-HUB/D-COMPLEX/D-DECLINED-OPEN/D-ACCEL answered, all 35 mirrors refreshed over HTTPS, index tables skipped by the parser.
