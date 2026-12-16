@@ -1,0 +1,1 @@
+Renamed try-forma to try-sculta in the registry, curated data and mirror; report.py removes stale action pages; refreshed all pages (363 asks, discover.py finds nothing missing)
