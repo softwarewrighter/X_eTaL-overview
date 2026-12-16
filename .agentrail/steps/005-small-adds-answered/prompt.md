@@ -1,0 +1,1 @@
+Record the user's answer to D-SMALL-ADDS (2026-12-16, 'Take my recommendation'): approve X_eTaL-fpga F5, decline X_eTaL-video #4 and the clock part of X_eTaL-extensions E4, in data/asks.toml and data/decisions.toml; regenerate the pages.

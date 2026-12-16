@@ -7,7 +7,7 @@ What each repository's agent should do at its next session: re-pins, asks files 
 
 | Repository | To do as an asker | Open asks of it |
 | ---------- | ----------------- | --------------- |
-| [X_eTaL](X_eTaL.md) | 0 | 68 |
+| [X_eTaL](X_eTaL.md) | 0 | 66 |
 | [X_eTaL-FBP](X_eTaL-FBP.md) | 4 | 4 |
 | [X_eTaL-ML](X_eTaL-ML.md) | 2 | 14 |
 | [X_eTaL-RET](X_eTaL-RET.md) | 6 | 0 |
@@ -20,7 +20,7 @@ What each repository's agent should do at its next session: re-pins, asks files 
 | [X_eTaL-demos](X_eTaL-demos.md) | 9 | 0 |
 | [X_eTaL-extensions](X_eTaL-extensions.md) | 9 | 23 |
 | [X_eTaL-fine-tuning](X_eTaL-fine-tuning.md) | 3 | 1 |
-| [X_eTaL-fpga](X_eTaL-fpga.md) | 14 | 0 |
+| [X_eTaL-fpga](X_eTaL-fpga.md) | 13 | 0 |
 | [X_eTaL-games](X_eTaL-games.md) | 6 | 0 |
 | [X_eTaL-gpu](X_eTaL-gpu.md) | 9 | 15 |
 | [X_eTaL-graphics](X_eTaL-graphics.md) | 11 | 14 |

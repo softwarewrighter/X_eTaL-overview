@@ -226,21 +226,23 @@ verdict = "approved"
 by = "the user, 2026-11-14"
 reason = "The asker records the user's request: a lesson on a tiny transformer."
 
-# --- The user's call: new built-ins or notation ---------------------------
+# --- New built-ins or notation, decided by the user (D-SMALL-ADDS) --------
 
 [[ask]]
 asker = "X_eTaL-fpga"
 id = "F5"
-verdict = "your-call"
-by = "D-SMALL-ADDS"
-reason = "A seeded left fold and its scan are a new built-in; X_eTaL's ledger already plans it."
+verdict = "approved"
+by = "the user, 2026-12-16 (D-SMALL-ADDS)"
+reason = "A seeded left fold and its scan: general fold vocabulary that a library could give only slowly; X_eTaL already plans it."
+plan = "X_eTaL's ledger F5 (planned)"
 
 [[ask]]
 asker = "X_eTaL-video"
 id = "#4"
-verdict = "your-call"
-by = "D-SMALL-ADDS"
-reason = "A reduce along the last axis whatever the rank is new axis notation."
+verdict = "declined"
+by = "the user, 2026-12-16 (D-SMALL-ADDS)"
+reason = "Last-axis notation is surface the language does not need."
+instead = "A library helper that reshapes a vector to one row before the reduce."
 
 # --- Within policy, with a condition the upstream must keep -----------------
 
@@ -270,6 +272,7 @@ plan = "X_eTaL Saga 23"
 [[ask]]
 asker = "X_eTaL-extensions"
 id = "E4"
-verdict = "your-call"
-by = "D-SMALL-ADDS"
-reason = "The part left (a monotonic or CPU clock, APL's quad AI) is a new built-in; the wall time (`[]TS`) landed in v0.1.0."
+verdict = "declined"
+by = "the user, 2026-12-16 (D-SMALL-ADDS)"
+reason = "What is left (a monotonic or CPU clock) is host I/O, not language; the wall time `[]TS` landed."
+instead = "A clock in a Rust extension (X_eTaL-extensions)."

@@ -14,7 +14,6 @@ FPGA targets (not cloned on every machine). Head: 4be77d8 2026-12-05 plan: X_eTa
 - `F2` (X_eTaL): declined by your policy (P-SMALL): As X_eTaL-gpu's G2 (D-ACCEL). Mark it declined; meet it by: The lowering shared with X_eTaL-gpu.
 - `F3` (X_eTaL): declined by your policy (P-SMALL): Sized integer types and static shapes are new types and advanced typing. Mark it declined; meet it by: Widths written in the program through libs/Fixed (plan A3), and shapes checked by the lowering, not the type checker.
 - `F5` (X_eTaL): upstream says planned. Ask: **A seeded left fold, and a left scan of the states** (a state machine's run: `s0 'm:s_tep f_old inputs`, the state a v…
-- `F5` (X_eTaL): waits for the user (D-SMALL-ADDS); keep the workaround.
 - `F6` (X_eTaL): landed upstream: re-pin, re-run gates, close the ask.
 - `F8` (X_eTaL): upstream says planned. Ask: **`e_ncode` of a negative number is unspecified**: at the pinned commit `2 2 2 2 e_ncode -1` is `1 1 1 1` and `-3` give…
 - `F9` (X_eTaL): declined by your policy (P-SMALL): Applying a function of three arguments in one line is new syntax. Mark it declined; meet it by: Three or more arguments as a tuple (the style guide), or a curried binding as now.

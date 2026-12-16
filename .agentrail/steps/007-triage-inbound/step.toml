@@ -1,4 +1,4 @@
-number = 6
+number = 7
 slug = "triage-inbound"
 status = "pending"
 description = "For each upstream without an inbound ledger, place every open ask on the exte..."

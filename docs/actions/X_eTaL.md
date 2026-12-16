@@ -9,9 +9,7 @@ the language: lexer, parser, types, evaluator, CLI, live demo; keeps the inbound
 
 Nothing to do.
 
-## Asked of X_eTaL: 68 open
-
-Waiting for the user's verdict, not to be taken yet: X_eTaL-extensions `E4` (D-SMALL-ADDS), X_eTaL-fpga `F5` (D-SMALL-ADDS), X_eTaL-video `#4` (D-SMALL-ADDS).
+## Asked of X_eTaL: 66 open
 
 |  | Asker | Id | Kind | Ask | Status | First seen |
 |  | ----- | -- | ---- | --- | ------ | ---------- |
@@ -23,7 +21,6 @@ Waiting for the user's verdict, not to be taken yet: X_eTaL-extensions `E4` (D-S
 | 🟡 | X_eTaL-algorithms | `X2` | speed | Self-calls in tail position in constant stack (a runtime change to how calls execute, no new syntax or type): a loop is guarded recursion (there is no while),… | filed, a priority; planned there as step 226 (tail-calls; its ledger's AL2) | 2026-11-28 |
 | 🟡 | X_eTaL-algorithms | `X3` | bug | A tuple pattern rebinds an immutable name: `x := 5` then `x := 6` is `error[rebind]`, but `a := 1` then `(a, c) := (3, 4)` binds a again without a word (a is 3… | filed (its ledger's AL3; not yet planned there) | 2026-11-28 |
 | 🟡 | X_eTaL-extensions | `E1` | feature | a native hook: a way for X_eTaL code to call a function in a native library (`[]S_VO`, reserved in lang-choices QD4 / section 15), with the function's X_eTaL t… | filed (X_eTaL plan Saga 23, host bindings and native packages, which may start from this… | 2026-10-02 |
-| 🟡 | X_eTaL-extensions | `E4` | feature | the time: a quad giving the current time (APL's quad TS) and a monotonic or CPU clock (quad AI) | partly landed (X_eTaL v0.1.0: `[]TS`, the time as year month day hour minute second milli… | 2026-10-02 |
 | 🔴 | X_eTaL-extensions | `E13` | feature | a fix for `rebind` (a name is bound once, M1): `xetal lint --fix` or `xetal migrate` rewriting the sure cases -- an effect result nothing reads to `_ :=`, and… | open (found 2026-11-15 at X_eTaL 8c49bd8) | 2026-11-15 |
 | 🔴 | X_eTaL-extensions | `E14` | docs | a notice when the evaluator's public Rust types change: X_eTaL step 202 (D211) added `Value::Range` (a lazy `r_ange n` or `o_ffsets n`) to `xetal_value::Value`… | open again (X_eTaL's ledger marks it landed, 2026-11-29: changes to `xetal_value::Value`… | 2026-11-29 |
 | 🔴 | X_eTaL-gpu | `G4` | feature | **A stable Core IR dump** as the contract until G1 and G2 exist: `xetal core FILE` prints s-expressions (`(let b (app2 #* 2 a))`), undocumented and unversioned… | open (blocker; now the form this repo's lowering reads, 2026-10-13) | 2026-10-06 |
@@ -70,7 +67,6 @@ Waiting for the user's verdict, not to be taken yet: X_eTaL-extensions `E4` (D-S
 | 🔴 | X_eTaL-games | `#15` | performance | Fast paths for a few array idioms the games lean on (one request, from the capitals map and the sudoku solver at 75e6a5c; requests, not defects, to weigh again… | open | 2026-10-07 |
 | 🔴 | X_eTaL-video | `#1` | feature | A lint for an applied group around a function name: `(r_ev)_ 1 2 3` and `('r_ev)_ 1 2 3` are a longer way to write `r_ev 1 2 3`, and no lint group reports them… | open | 2026-11-12 |
 | 🟡 | X_eTaL-video | `#2` | bug | The underline belongs on a name's first letter only (the author, 2026-11-28), but a later letter is accepted: `u:ab_c := { _r }` runs, drawn with the b underli… | partly landed | 2026-11-28 |
-| 🔴 | X_eTaL-video | `#4` | feature | A reduce along the last axis whatever the rank: `'+ r_/_2 x` is `error[axis]` when `x` is a vector, so a function written for a vector of frames (a matrix of c… | open | 2026-12-04 |
 | 🔴 | X_eTaL-microservices | `X1` | feature (diag… | X1. Say why a name cannot be applied. At 0e0787a, `f := { m -> m + 1 }` then `r := { m -> f m }` stops at `f m` with error[adjacent-values], "two values side b… | open | 2026-12-05 |
 | 🔴 | X_eTaL-RET | `X1` | speed | A faster matrix product. `'+ '* i_nner` runs at about 100 ns per multiply-add (X_eTaL's own `bench/inner.xtl`: a 64 by 512 by 64 product in about 0.2 s; measur… | open (found 2026-12-01, at bcdd353; re-checked 2026-12-04 at dec771e, not landed: the rep… | 2026-12-01 |
 | 🔴 | X_eTaL-RET | `X2` | feature | A memory store that keeps bytes. `xetal_store::Memory`, the store a host without a file system installs, keeps text only: `put_bytes` refuses bytes that are no… | open (found 2026-12-08, at dec771e; not landed at 15bfe83 or at 8e3dd81, X_eTaL's `Memory… | 2026-12-08 |
@@ -84,13 +80,14 @@ Waiting for the user's verdict, not to be taken yet: X_eTaL-extensions `E4` (D-S
 | 🔴 | evolving-game | `#1` | performance | A built-in join of boxed texts (raze), and cheaper copying of long texts | open | 2026-11-23 |
 | 🔴 | evolving-game | `#2` | feature | Host events for the mouse wheel, and the keys Page Up and Page Down | open | 2026-12-01 |
 
-## Asked of X_eTaL, declined by the user or the user's policy: do not take (15)
+## Asked of X_eTaL, declined by the user or the user's policy: do not take (17)
 
 | Asker | Id | Ask | By | Met instead by |
 | ----- | -- | --- | -- | -------------- |
 | X_eTaL-libraries | `X6` | Big whole numbers (or exact rationals): Ints overflow at 64 bits (`-1 t_ake n:f_ib 93` is `error[integer-overflow]`); o… | P-SMALL | A library over Int digit vectors (X_eTaL-libraries Numbers), or a Rust extension if speed needs it. |
 | X_eTaL-libraries | `X7` | Matrix divide (APL's domino); transpose landed (`o_\`, vendored 8eb3de2) | P-SMALL | X_eTaL-libraries Matrix (Gauss-Jordan solve, already the workaround). |
 | X_eTaL-libraries | `X8` | Number formatting with width and precision (APL's dyadic format; on the upstream wish list) | P-SMALL | X_eTaL-libraries Format (builds the digits now). |
+| X_eTaL-extensions | `E4` | the time: a quad giving the current time (APL's quad TS) and a monotonic or CPU clock (quad AI) | the user, 2026-12-16 (D-SMALL-ADDS) | A clock in a Rust extension (X_eTaL-extensions). |
 | X_eTaL-extensions | `E12` | array kernels on the browser's GPU: an element-wise program over a large array (a stencil by rotates, a function of a c… | P-SMALL | X_eTaL-gpu (a WGSL backend of the shared IR) with X_eTaL-graphics for drawing. |
 | X_eTaL-gpu | `G1` | **An accelerator IR in X_eTaL** (`components/accel/xetal-accel-ir`, research7 section 2 and "What belongs in XIR"): a t… | P-SMALL | A shared extension crate (today X_eTaL-gpu's components/xir), fed by G4's stable Core dump and G11's source-to-Core cra… |
 | X_eTaL-gpu | `G2` | **Core to accelerator IR lowering** (`xetal-accel-lower`, research7 "accelerator extraction"): given a typed Core progr… | P-SMALL | X_eTaL-gpu's components/lower, shared with X_eTaL-fpga, over G4 and G11. |
@@ -101,5 +98,6 @@ Waiting for the user's verdict, not to be taken yet: X_eTaL-extensions `E4` (D-S
 | X_eTaL-fpga | `F9` | **A function of three arguments cannot be applied in one line**: `x f y z` is `x f (y z)`, so an ALU's `op a_lu acc ent… | P-SMALL | Three or more arguments as a tuple (the style guide), or a curried binding as now. |
 | X_eTaL-demos | `#10` | Complex numbers (planned upstream) | P-SMALL | Two Float planes, as the demos do now; a Complex library over pairs of planes if a second asker appears. |
 | X_eTaL-demos | `#21` | `s_ort` (and `g_rade`) of a list of boxed strings: `expected a number or Char, found Box Char`; `u_nique` and `m_atch`… | P-SMALL | A library sorting boxed text by a key: grade a padded character matrix and select. |
+| X_eTaL-video | `#4` | A reduce along the last axis whatever the rank: `'+ r_/_2 x` is `error[axis]` when `x` is a vector, so a function writt… | the user, 2026-12-16 (D-SMALL-ADDS) | A library helper that reshapes a vector to one row before the reduce. |
 | X_eTaL-WSP | `X1` | X_eTaL: a Float's bits as an Int and back (as Rust's `to_bits` and `from_bits`), for exact fault injection in any bit a… | P-SMALL | A Rust extension (X_eTaL-extensions) exposing to_bits and from_bits; X_eTaL-libraries Bits may wrap it. |
 | reasoning-from-scratch | `RX3` | File operations beyond whole-file write: rename a file (atomic replace on the same file system: write a temporary file,… | P-SMALL | A files extension in X_eTaL-extensions (Rust std::fs), with the atomic replace there. |

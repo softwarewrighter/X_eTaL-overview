@@ -125,7 +125,9 @@ recommendation = "C with A as its process: a tag every week or two, and the over
 
 [[decision]]
 id = "D-SMALL-ADDS"
-state = "open"
+state = "answered"
+answered = "2026-12-16"
+answer = """The user took the recommendation: approve F5 (a seeded left fold and its scan, planned in X_eTaL); decline #4 (a library helper reshapes a vector to one row); decline E4 in the base (a clock in a Rust extension)."""
 priority = "P2"
 question = "Three asks want a new built-in or notation in X_eTaL. Approve or decline each (policy P-SMALL leaves new built-ins to you)."
 raised_by = "X_eTaL-overview (policy P-SMALL, 2026-12-16)"

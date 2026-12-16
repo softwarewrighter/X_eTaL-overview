@@ -11,7 +11,7 @@ Rust extensions (web, values, array files, boards, ...); queues inbound work und
 - **Re-pin X_eTaL-gpu** (`GPU_COMMIT` is 84 commits behind, pinned 2026-10-14); then re-run the gates and drop the workarounds.
 - **Re-pin X_eTaL-libraries** (`LIBRARIES_COMMIT` is 26 commits behind, pinned 2026-11-07); then re-run the gates and drop the workarounds.
 - **Re-pin X_eTaL** (`XETAL_COMMIT` is 41 commits behind, pinned 2026-12-11): unblocks E14; then re-run the gates and drop the workarounds.
-- `E4` (X_eTaL): waits for the user (D-SMALL-ADDS); keep the workaround.
+- `E4` (X_eTaL): declined by you (the user, 2026-12-16 (D-SMALL-ADDS)): What is left (a monotonic or CPU clock) is host I/O, not language; the wall time `[]TS` landed. Mark it declined; meet it by: A clock in a Rust extension (X_eTaL-extensions).
 - `E5` (X_eTaL): upstream ledger says planned: ledger stale?. Ask: an error raised inside a library function also names the program line that called it (a call trace)
 - `E8` (X_eTaL): upstream ledger says new: ledger stale?. Ask: a program `quakes.xtl` importing a library `Quakes` (`"q:" u_se< "Quakes"`) on a case-insensitive file system (macOS) f…
 - `E12` (X_eTaL): declined by your policy (P-SMALL): Browser GPU kernels are an accelerator backend, not the language. Mark it declined; meet it by: X_eTaL-gpu (a WGSL backend of the shared IR) with X_eTaL-graphics for drawing.

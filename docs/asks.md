@@ -27,22 +27,19 @@ Verdicts: **approved by you**, **declined by you**, **declined by your policy** 
 
 | Stage | approved by you | declined by you | declined by your policy | your call | within policy | Total |
 | ----- | --------------- | --------------- | ----------------------- | --------- | ------------- | ----- |
-| 📝 asked | 4 |  |  | 1 | 116 | 121 |
-| 📅 planned | 3 |  |  | 2 | 46 | 51 |
+| 📝 asked | 4 |  |  |  | 116 | 120 |
+| 📅 planned | 4 |  |  |  | 46 | 50 |
 | 🔧 implemented |  |  |  |  | 11 | 11 |
 | ✅ closed |  |  |  |  | 146 | 146 |
-| ⛔ declined |  |  | 16 |  | 17 | 33 |
-| all | 7 |  | 16 | 3 | 336 | 362 |
+| ⛔ declined |  | 2 | 16 |  | 17 | 35 |
+| all | 8 | 2 | 16 |  | 336 | 362 |
 
-## Your call (3 asks, 5 open decisions)
+## Your call (0 asks, 4 open decisions)
 
 Asks that wait for your verdict, and the open questions in [decisions.md](decisions.md):
 
 | Stage | Asker | Asked of | Id | Ask | Decision | Why it is yours |
 | ----- | ----- | -------- | -- | --- | -------- | --------------- |
-| 📅 planned | X_eTaL-extensions | X_eTaL | `E4` | the time: a quad giving the current time (APL's quad TS) and a monotonic or CPU clock (quad AI) | D-SMALL-ADDS | The part left (a monotonic or CPU clock, APL's quad AI) is a new built-in; the wall time (`[]TS`) landed in v0.1.0. |
-| 📅 planned | X_eTaL-fpga | X_eTaL | `F5` | **A seeded left fold, and a left scan of the states** (a state machine's run: `s0 'm:s_tep f_old inputs`, the state a vector, the inputs scalars). `r… | D-SMALL-ADDS | A seeded left fold and its scan are a new built-in; X_eTaL's ledger already plans it. |
-| 📝 asked | X_eTaL-video | X_eTaL | `#4` | A reduce along the last axis whatever the rank: `'+ r_/_2 x` is `error[axis]` when `x` is a vector, so a function written for a vector of frames (a m… | D-SMALL-ADDS | A reduce along the last axis whatever the rank is new axis notation. |
 
 | Decision | Priority | Question | Blocks |
 | -------- | -------- | -------- | ------ |
@@ -50,21 +47,21 @@ Asks that wait for your verdict, and the open questions in [decisions.md](decisi
 | [D-TEXT-BYTES](decisions.md#d-text-bytes) | P2 | Text questions still open in lang-choices section 15: normalization beyond literals, and a compact in-memory form for character arrays. | X_eTaL-libraries X16 ([]U_CHAR beyond ASCII) indirectly |
 | [D-GRAPHICS-QUESTIONS](decisions.md#d-graphics-questions) | P1 | X_eTaL-graphics' six questions to X_eTaL-extensions (G1-G8): supported third-party hosts, a registration hook, continuous drawing, API-change notices… | X_eTaL-graphics Saga 3+, evolving-game's 3D asks, try-sculta |
 | [D-ONE-XETAL](decisions.md#d-one-xetal) | P1 | Should every sibling be required to sit on one X_eTaL commit (a family-wide pin train), or may pins drift? | repositories that combine two siblings pinned at different X_eTaL commits |
-| [D-SMALL-ADDS](decisions.md#d-small-adds) | P2 | Three asks want a new built-in or notation in X_eTaL. Approve or decline each (policy P-SMALL leaves new built-ins to you). | X_eTaL-fpga F5, X_eTaL-video #4, X_eTaL-extensions E4 |
 
-## Approved by you (7)
+## Approved by you (8)
 
 | Stage | Asker | Asked of | Id | Ask | Approved | Where |
 | ----- | ----- | -------- | -- | --- | -------- | ----- |
 | 📅 planned | X_eTaL-algorithms | X_eTaL | `X2` | Self-calls in tail position in constant stack (a runtime change to how calls execute, no new syntax or type): a loop is guarded recursion (there is n… | the user, 2026-10-14 | X_eTaL step 226 (tail-calls) |
 | 📝 asked | X_eTaL-fpga | X_eTaL | `F14` | **Loops without a count: proper tail calls, or a loop until a condition holds** (asked by the user, 2026-10-14). Measured at the d284a8c pin: a tail-… | the user, 2026-10-14 | X_eTaL step 226 (tail-calls, its ledger's AL2); X_eTaL ledger F14: new |
+| 📅 planned | X_eTaL-fpga | X_eTaL | `F5` | **A seeded left fold, and a left scan of the states** (a state machine's run: `s0 'm:s_tep f_old inputs`, the state a vector, the inputs scalars). `r… | the user, 2026-12-16 (D-SMALL-ADDS) | X_eTaL's ledger F5 (planned); X_eTaL ledger F5: planned |
 | 📝 asked | X_eTaL-gpu | X_eTaL | `G13` | **Stronger lint-time, macro-time and compile-time checks**, so that what this repository now catches at run time (on the host before an upload, or on… | the user, 2026-10-16 | X_eTaL ledger GPU13: new |
 | 📝 asked | X_eTaL-video | X_eTaL | `#1` | A lint for an applied group around a function name: `(r_ev)_ 1 2 3` and `('r_ev)_ 1 2 3` are a longer way to write `r_ev 1 2 3`, and no lint group re… | the user, 2026-12-04 |  |
 | 📅 planned | X_eTaL-video | X_eTaL | `#2` | The underline belongs on a name's first letter only (the author, 2026-11-28), but a later letter is accepted: `u:ab_c := { _r }` runs, drawn with the… | the user, 2026-11-28 |  |
 | 📝 asked | X_eTaL-fine-tuning | X_eTaL-ML | `FM14` | A tiny transformer a page can run: X_eTaL-ML's micro-gpt as an importable library (its model as data, a forward pass over a short sequence, its loss;… | the user, 2026-11-14 |  |
 | 📅 planned | X_eTaL-fine-tuning | X_eTaL-ML | `FM4` | QLoRA (the NF4 codebook, double quantization, an adapter on a quantized base) and VeRA are X_eTaL-ML's Saga 6 steps quant-nf4, qlora and vera, not bu… | the user, 2026-11-05 |  |
 
-## Declined by you or your policy (16)
+## Declined by you or your policy (18)
 
 The asker marks each declined (with this reason) and keeps or adopts the answer in the last column; the upstream does not take it.
 
@@ -74,6 +71,7 @@ The asker marks each declined (with this reason) and keeps or adopts the answer 
 | X_eTaL-demos | X_eTaL | `#10` | Complex numbers (planned upstream) | open (X_eTaL D5: planned, Saga 31; `1j2` still bad-number at bcdd353) | P-SMALL | Complex numbers are a new data type (decision D-COMPLEX, answered by this policy). | Two Float planes, as the demos do now; a Complex library over pairs of planes if a second asker appears. |
 | X_eTaL-demos | X_eTaL | `#21` | `s_ort` (and `g_rade`) of a list of boxed strings: `expected a number or Char, found Box Char`; `u_nique` and `m_atch` take boxes, sorting does not | open (X_eTaL D20: declined for now, B16: boxes are not ordered) | P-SMALL | Sorting boxed strings needs an order on boxes, which X_eTaL leaves out (its D20, rule B16). | A library sorting boxed text by a key: grade a padded character matrix and select. |
 | X_eTaL-extensions | X_eTaL | `E12` | array kernels on the browser's GPU: an element-wise program over a large array (a stencil by rotates, a function of a coordinate grid) lowered throug… | open (found 2026-11-14 at X_eTaL d284a8c; for X_eTaL-gpu as much as X… | P-SMALL | Browser GPU kernels are an accelerator backend, not the language. | X_eTaL-gpu (a WGSL backend of the shared IR) with X_eTaL-graphics for drawing. |
+| X_eTaL-extensions | X_eTaL | `E4` | the time: a quad giving the current time (APL's quad TS) and a monotonic or CPU clock (quad AI) | partly landed (X_eTaL v0.1.0: `[]TS`, the time as year month day hour… | the user, 2026-12-16 (D-SMALL-ADDS) | What is left (a monotonic or CPU clock) is host I/O, not language; the wall time `[]TS` landed. | A clock in a Rust extension (X_eTaL-extensions). |
 | X_eTaL-fpga | X_eTaL | `F1` | **An accelerator IR in X_eTaL** (research7 section 2, "What belongs in XIR", and "Step 2" of PoC 1; X_eTaL-gpu's G1): a typed dataflow DAG of Input,… | open (blocker) | P-SMALL | As X_eTaL-gpu's G1: the accelerator IR does not go in X_eTaL (D-ACCEL). | The IR shared with X_eTaL-gpu, in an extension crate. |
 | X_eTaL-fpga | X_eTaL | `F2` | **Core to accelerator IR lowering** (research7 "accelerator extraction"; G2): given a typed Core program (or one top-level function), either the IR f… | open (blocker) | P-SMALL | As X_eTaL-gpu's G2 (D-ACCEL). | The lowering shared with X_eTaL-gpu. |
 | X_eTaL-fpga | X_eTaL | `F3` | **Sized integer types and static shapes** (research7 section 12, "Types become surprisingly valuable": `i8[16]`, `i16[16]`; G3 and X_eTaL-ML's M12 as… | open (blocker) | P-SMALL | Sized integer types and static shapes are new types and advanced typing. | Widths written in the program through libs/Fixed (plan A3), and shapes checked by the lowering, not the type checker. |
@@ -84,6 +82,7 @@ The asker marks each declined (with this reason) and keeps or adopts the answer 
 | X_eTaL-libraries | X_eTaL | `X6` | Big whole numbers (or exact rationals): Ints overflow at 64 bits (`-1 t_ake n:f_ib 93` is `error[integer-overflow]`); on the upstream wish list | open (upstream ledger at bcdd353: declined for now, wish list after t… | P-SMALL | Big integers and exact rationals are new data types. | A library over Int digit vectors (X_eTaL-libraries Numbers), or a Rust extension if speed needs it. |
 | X_eTaL-libraries | X_eTaL | `X7` | Matrix divide (APL's domino); transpose landed (`o_\`, vendored 8eb3de2) | open (upstream ledger at bcdd353: declined, not planned) | P-SMALL | Matrix divide (APL domino) as a built-in; X_eTaL declined it too. | X_eTaL-libraries Matrix (Gauss-Jordan solve, already the workaround). |
 | X_eTaL-libraries | X_eTaL | `X8` | Number formatting with width and precision (APL's dyadic format; on the upstream wish list) | open (upstream ledger at bcdd353: declined for now, wish list after t… | P-SMALL | Dyadic format (width and precision) as a built-in; X_eTaL declined it for now. | X_eTaL-libraries Format (builds the digits now). |
+| X_eTaL-video | X_eTaL | `#4` | A reduce along the last axis whatever the rank: `'+ r_/_2 x` is `error[axis]` when `x` is a vector, so a function written for a vector of frames (a m… | open | the user, 2026-12-16 (D-SMALL-ADDS) | Last-axis notation is surface the language does not need. | A library helper that reshapes a vector to one row before the reduce. |
 | reasoning-from-scratch | X_eTaL | `RX3` | File operations beyond whole-file write: rename a file (atomic replace on the same file system: write a temporary file, then rename it over the targe… | not yet taken | P-SMALL | Rename, append, remove and exists are new file built-ins. | A files extension in X_eTaL-extensions (Rust std::fs), with the atomic replace there. |
 | reasoning-from-scratch | X_eTaL-libraries | `X6` | Big integers or exact rationals (filed by X_eTaL-libraries with X_eTaL; declined for now, wish list after launch) | declined | P-SMALL | A copy of X_eTaL-libraries' X6: big integers are a new data type. | A library over Int digit vectors, as for X_eTaL-libraries' X6. |
 
@@ -127,11 +126,11 @@ Landed upstream; the asker re-pins, re-runs its gates, drops the workaround and 
 | X_eTaL-libraries | X_eTaL | `X23` | An empty result typed `Char` that is a numeric empty at run time: `f_ormat` of an empty number vector (typed `a -> Char`), `e_nlist` of no boxes, and… | open | within policy | X_eTaL ledger X23: landed |
 | reasoning-from-scratch | X_eTaL | `RX1` | Read a file's bytes as an Int vector (0 to 255), with an offset and a length, so a range of a large binary file can be read without loading it whole | not yet taken | within policy | X_eTaL ledger RX1: landed |
 
-## Asked, not yet planned (121)
+## Asked, not yet planned (120)
 
 Grouped by the repository asked, which has to plan each one (a saga step or a queued saga) or decline it with a reason.
 
-### Asked of X_eTaL (31)
+### Asked of X_eTaL (30)
 
 | Asker | Id | Ask | Asker's status | Verdict | Where | First seen |
 | ----- | -- | --- | -------------- | ------- | ----- | ---------- |
@@ -162,7 +161,6 @@ Grouped by the repository asked, which has to plan each one (a saga step or a qu
 | X_eTaL-microservices | `X1` | X1. Say why a name cannot be applied. At 0e0787a, `f := { m -> m + 1 }` then `r := { m -> f m }` stops at `f m` with error[adjacent-values], "two val… | open | within policy |  | 2026-12-05 |
 | X_eTaL-shaders | `X1` | a promised crate API from source to Core: parse a program, load its libraries, give each definition's Core and source span. At X_eTaL d02110b8 X_eTaL… | not yet taken (supports X_eTaL's ledger GPU11, new there) | within policy |  | 2026-12-15 |
 | X_eTaL-video | `#1` | A lint for an applied group around a function name: `(r_ev)_ 1 2 3` and `('r_ev)_ 1 2 3` are a longer way to write `r_ev 1 2 3`, and no lint group re… | open | approved by you |  | 2026-11-12 |
-| X_eTaL-video | `#4` | A reduce along the last axis whatever the rank: `'+ r_/_2 x` is `error[axis]` when `x` is a vector, so a function written for a vector of frames (a m… | open | your call | X_eTaL ledger V3: new | 2026-12-04 |
 | evolving-game | `#1` | A built-in join of boxed texts (raze), and cheaper copying of long texts | open | within policy |  | 2026-11-23 |
 | evolving-game | `#2` | Host events for the mouse wheel, and the keys Page Up and Page Down | open | within policy |  | 2026-12-01 |
 | reasoning-from-scratch | `RX2` | `xetal fmt` fully parenthesizes a long right-to-left chain, and past 64 levels its own output no longer parses (error[too-deep]), which breaks `parse… | not yet taken | within policy |  | 2026-12-13 |
@@ -302,11 +300,11 @@ Grouped by the repository asked, which has to plan each one (a saga step or a qu
 | ----- | -- | --- | -------------- | ------- | ----- | ---------- |
 | X_eTaL-RET | `R1` | The exact GELU, `x Phi(x) = 0.5 x (1 + erf(x / sqrt 2))` (PyTorch's default `nn.GELU()`, which the RET reference code uses), and its derivative `Phi(… | open (found 2026-12-01, at 711c32f; still open at 61eeeaa, 2026-12-04… | within policy |  | 2026-12-01 |
 
-## Planned or in progress (51)
+## Planned or in progress (50)
 
 Grouped by the repository doing the work.
 
-### Asked of X_eTaL (27)
+### Asked of X_eTaL (26)
 
 | Asker | Id | Ask | Asker's status | Verdict | Where | First seen |
 | ----- | -- | --- | -------------- | ------- | ----- | ---------- |
@@ -323,9 +321,8 @@ Grouped by the repository doing the work.
 | X_eTaL-demos | `#5` | A scan with a built-in operand was quadratic in the axis length (each running reduce afresh). At 882aa76 an Int scan is linear (64 x 4096 `'+ s_\\_2`… | partly landed (between 1c1617e and 882aa76) | within policy | X_eTaL ledger D15: partly landed | 2026-10-01 |
 | X_eTaL-demos | `#8` | `xetal-play`: pass arrays into a program and read them back without text, or keep a session between runs | open | within policy | X_eTaL ledger D3: planned | 2026-10-02 |
 | X_eTaL-extensions | `E1` | a native hook: a way for X_eTaL code to call a function in a native library (`[]S_VO`, reserved in lang-choices QD4 / section 15), with the function'… | filed (X_eTaL plan Saga 23, host bindings and native packages, which… | within policy | X_eTaL Saga 23 (host bindings and native packages); X_eTaL ledger E1: planned | 2026-10-02 |
-| X_eTaL-extensions | `E4` | the time: a quad giving the current time (APL's quad TS) and a monotonic or CPU clock (quad AI) | partly landed (X_eTaL v0.1.0: `[]TS`, the time as year month day hour… | your call | X_eTaL ledger E4: partly landed | 2026-10-02 |
 | X_eTaL-fpga | `F10` | **A Rust API for evaluating X_eTaL in process** (filed 2026-10-07, `docs/calc-approaches.md` section 4; shared with X_eTaL-ML's M5 and X_eTaL-gpu's G… | open (not blocking) | within policy | X_eTaL ledger F10: planned | 2026-10-07 |
-| X_eTaL-fpga | `F5` | **A seeded left fold, and a left scan of the states** (a state machine's run: `s0 'm:s_tep f_old inputs`, the state a vector, the inputs scalars). `r… | open | your call | X_eTaL ledger F5: planned | 2026-10-06 |
+| X_eTaL-fpga | `F5` | **A seeded left fold, and a left scan of the states** (a state machine's run: `s0 'm:s_tep f_old inputs`, the state a vector, the inputs scalars). `r… | open | approved by you | X_eTaL's ledger F5 (planned); X_eTaL ledger F5: planned | 2026-10-06 |
 | X_eTaL-fpga | `F8` | **`e_ncode` of a negative number is unspecified**: at the pinned commit `2 2 2 2 e_ncode -1` is `1 1 1 1` and `-3` gives `1 1 0 1`, the two's complem… | open | within policy | X_eTaL ledger F8: planned | 2026-10-06 |
 | X_eTaL-games | `#2` | A terminal pane a page can take (X_eTaL's G23, planned as its step 194: the pane moved out of `xetal-web` into a crate of its own, the live demo on i… | filed | within policy |  | 2026-10-02 |
 | X_eTaL-games | `#8` | `i_nner` on numeric matrices costs about 100 ns per multiply-add at 512b3ee: a 27 by 81 by 9 product (`units '+ '* i_nner onehot`) takes 1.9 ms (stil… | open | within policy | X_eTaL ledger G8: planned | 2026-10-04 |
