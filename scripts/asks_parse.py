@@ -128,6 +128,10 @@ def parse_tables(text, target_names=()):
             bullets.append((bm.group(1), bm.group(2) or "", " ".join(body), heading))
         if line.lstrip().startswith("|") and i + 1 < len(lines) and _is_sep(lines[i + 1]):
             roles = _columns(_cells(line), target_names)
+            if heading.lower().startswith("index"):
+                # an index of asks detailed in this or other files
+                # (reasoning-from-scratch): the detailed rows are the record
+                roles = None
             i += 2
             n = 0
             while i < len(lines) and lines[i].lstrip().startswith("|"):

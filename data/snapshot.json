@@ -1,5 +1,5 @@
 {
- "mirrored_at": "2026-12-16T01:39:52Z",
+ "mirrored_at": "2026-12-16T04:26:00Z",
  "repos": {
   "X_eTaL": {
    "tier": "core",
@@ -144,7 +144,7 @@
    "about": "tensor libraries and notebooks",
    "gh": "softwarewrighter/X_eTaL-tensors",
    "mirrored": true,
-   "head": "4740788 2026-12-15 plan: Saga 2 (shape-analysis) begun, its steps confirmed by the user",
+   "head": "df85944 2026-12-15 chore: complete Saga 2 step 1 (xetal-pin)",
    "pins": {
     "LIBRARIES_COMMIT": {
      "target": "X_eTaL-libraries",
@@ -157,11 +157,11 @@
     },
     "XETAL_COMMIT": {
      "target": "X_eTaL",
-     "commit": "63421ce2921265492a3a43d01652fa5ae61bfc5e",
+     "commit": "d02110b8bdadf4ed380f9286b9d295a1849ad18c",
      "lag": {
       "known": true,
-      "behind": 37,
-      "date": "2026-12-11"
+      "behind": 0,
+      "date": "2026-12-14"
      }
     }
    },
@@ -172,8 +172,8 @@
    "saga": {
     "name": "shape-analysis",
     "status": "active",
-    "current_step": 1,
-    "current_slug": "001-xetal-pin",
+    "current_step": 2,
+    "current_slug": "002-shape-spec",
     "steps": 9
    },
    "changes": "2026-12-15",
@@ -284,7 +284,7 @@
      "commit": "c0327680e5d642a89a4066904f0ed6b4fb1a8ee0",
      "lag": {
       "known": true,
-      "behind": 235,
+      "behind": 238,
       "date": "2026-10-13"
      }
     }
@@ -346,7 +346,7 @@
    "about": "shaders written in X_eTaL, compiled to WGSL (new 2026-12-15; planned, nothing built yet)",
    "gh": "softwarewrighter/X_eTaL-shaders",
    "mirrored": true,
-   "head": "b0c8f5f 2026-12-15 chore: complete Saga 1 step 1 (scaffold)",
+   "head": "d3a2e3c 2026-12-15 chore: complete Saga 1 step 2 (profile)",
    "pins": {
     "GPU_COMMIT": {
      "target": "X_eTaL-gpu",
@@ -394,12 +394,12 @@
    "saga": {
     "name": "proof",
     "status": "active",
-    "current_step": 2,
-    "current_slug": "002-profile",
+    "current_step": 3,
+    "current_slug": "003-wgsl",
     "steps": 7
    },
    "changes": "2026-12-15",
-   "xtl_files": 4
+   "xtl_files": 44
   },
   "X_eTaL-fpga": {
    "tier": "extension",
@@ -454,7 +454,7 @@
    "about": "machine-learning libraries and demos",
    "gh": "softwarewrighter/X_eTaL-ML",
    "mirrored": true,
-   "head": "c88c22b 2026-12-14 chore: agentrail complete step 19 (rm-kl)",
+   "head": "c59b738 2026-12-15 chore: agentrail complete step 20 (rm-attention)",
    "pins": {
     "XETAL_COMMIT": {
      "target": "X_eTaL",
@@ -486,12 +486,12 @@
    "saga": {
     "name": "muon-adamw-gated",
     "status": "active",
-    "current_step": 20,
-    "current_slug": "020-rm-attention",
+    "current_step": 21,
+    "current_slug": "021-arena-3d",
     "steps": 27
    },
-   "changes": "2026-12-14",
-   "xtl_files": 191
+   "changes": "2026-12-15",
+   "xtl_files": 192
   },
   "X_eTaL-FBP": {
    "tier": "domain",
@@ -553,7 +553,7 @@
      "commit": "39f9ebe667686cbdb63e54f3d31808c77c6aa41b",
      "lag": {
       "known": true,
-      "behind": 91,
+      "behind": 94,
       "date": "2026-11-29"
      }
     }
@@ -594,7 +594,7 @@
      "commit": "39f9ebe667686cbdb63e54f3d31808c77c6aa41b",
      "lag": {
       "known": true,
-      "behind": 91,
+      "behind": 94,
       "date": "2026-11-29"
      }
     }
@@ -689,7 +689,7 @@
    "about": "video production in X_eTaL",
    "gh": "softwarewrighter/X_eTaL-video",
    "mirrored": true,
-   "head": "8a4ddd4 2026-12-14 saga: al-14d-script done, al-14e-script next",
+   "head": "a46d4ee 2026-12-15 lesson: al-15-first-program stages, the program after each step",
    "pins": {
     "XETAL_COMMIT": {
      "target": "X_eTaL",
@@ -707,12 +707,12 @@
    "saga": {
     "name": "al-05-idioms",
     "status": "active",
-    "current_step": 26,
-    "current_slug": "026-al-14e-script",
-    "steps": 26
+    "current_step": 27,
+    "current_slug": "027-al-15-first-program",
+    "steps": 27
    },
-   "changes": "2026-12-14",
-   "xtl_files": 22
+   "changes": "2026-12-15",
+   "xtl_files": 47
   },
   "X_eTaL-microservices": {
    "tier": "app",
@@ -825,7 +825,7 @@
      "commit": "fb30f104de79bc8285ec4594c060383050a77e59",
      "lag": {
       "known": true,
-      "behind": 11,
+      "behind": 13,
       "date": "2026-12-11"
      }
     },
@@ -860,14 +860,14 @@
    "about": "WSP study (on X_eTaL-ML)",
    "gh": "softwarewrighter/X_eTaL-WSP",
    "mirrored": true,
-   "head": "3a6fc00 2026-12-14 chore: complete Saga 1 step 6 (verify)",
+   "head": "199f7cb 2026-12-15 chore: complete and archive Saga 1 (repair)",
    "pins": {
     "XETAL_ML_COMMIT": {
      "target": "X_eTaL-ML",
      "commit": "d9a78292dbd3f8a8d702a090aff0c86b2807ddc1",
      "lag": {
       "known": true,
-      "behind": 12,
+      "behind": 15,
       "date": "2026-12-12"
      }
     }
@@ -875,15 +875,9 @@
    "asks_files": [
     "docs/asks.md"
    ],
-   "saga": {
-    "name": "repair",
-    "status": "active",
-    "current_step": 7,
-    "current_slug": "007-model-50k",
-    "steps": 7
-   },
-   "changes": "2026-12-14",
-   "xtl_files": 30
+   "saga": null,
+   "changes": "2026-12-15",
+   "xtl_files": 39
   },
   "X_eTaL-WSL": {
    "tier": "app",
@@ -926,7 +920,7 @@
      "commit": "39f9ebe667686cbdb63e54f3d31808c77c6aa41b",
      "lag": {
       "known": true,
-      "behind": 91,
+      "behind": 94,
       "date": "2026-11-29"
      }
     }
@@ -985,7 +979,7 @@
    "about": "Build a Reasoning Model (from Scratch) in X_eTaL; the X_eTaL work is on feat/xetal, not main",
    "gh": "sw-ml-study/reasoning-from-scratch",
    "mirrored": true,
-   "head": "d414655 2026-12-15 step xetal-eval-harness: record completion metadata",
+   "head": "ce25d3e 2026-12-15 step asks-index: record completion metadata",
    "pins": {
     "XETAL_COMMIT": {
      "target": "X_eTaL",
@@ -1019,7 +1013,7 @@
      "commit": "b04bf347d605d8a960a7d7597374eebba4de653f",
      "lag": {
       "known": true,
-      "behind": 17,
+      "behind": 20,
       "date": "2026-12-11"
      }
     }
@@ -1069,7 +1063,7 @@
    "about": "an evolving game (sw-fun; not cloned on every machine)",
    "gh": "sw-fun/evolving-game",
    "mirrored": true,
-   "head": "9ef0cd4 2026-12-15 saga: maintenance 085 complete",
+   "head": "0e09e68 2026-12-15 saga: maintenance 086 complete",
    "pins": {
     "EXTENSIONS_COMMIT": {
      "target": "X_eTaL-extensions",
@@ -1130,15 +1124,15 @@
    "about": "Sculta (formerly Forma) experiments on X_eTaL-graphics; try-forma until 2026-12-15",
    "gh": "softwarewrighter/try-sculta",
    "mirrored": true,
-   "head": "7a4c1e9 2026-12-15 step readme-other-machines: complete",
+   "head": "31663fa 2026-12-15 step repin-and-wasm: complete",
    "pins": {
     "EXTENSIONS_COMMIT": {
      "target": "X_eTaL-extensions",
-     "commit": "ecf574e458627098c8e0f414c7930f3962088b47",
+     "commit": "4d063029f26d839493af99dadfa822c1630b2320",
      "lag": {
       "known": true,
-      "behind": 16,
-      "date": "2026-11-30"
+      "behind": 2,
+      "date": "2026-12-12"
      }
     },
     "LIBRARIES_COMMIT": {
@@ -1155,7 +1149,7 @@
      "commit": "711c32f2cdf2b265d8c09107acd64c90e8c1ef70",
      "lag": {
       "known": true,
-      "behind": 16,
+      "behind": 18,
       "date": "2026-11-30"
      }
     }
@@ -1168,9 +1162,9 @@
    "saga": {
     "name": "xetal-to-forma",
     "status": "active",
-    "current_step": 26,
-    "current_slug": "026-readme-other-machines",
-    "steps": 26
+    "current_step": 27,
+    "current_slug": "027-repin-and-wasm",
+    "steps": 27
    },
    "changes": null,
    "xtl_files": 77
@@ -2068,13 +2062,13 @@
   },
   {
    "id": "T3",
-   "status": "open (new at 0249529: the Never type, step 199, T11, D205; not at 8c49bd8, where `[]S_IGNAL` was `Any a => ... -> a`; still so at bcdd353 and 63421ce; planned upstream as X_eTaL step 275)",
-   "bucket": "blocked",
+   "status": "landed at d02110b (X_eTaL step 275, D246; new at 0249529: the Never type, step 199, T11, D205; not at 8c49bd8, where `[]S_IGNAL` was `Any a => ... -> a`; still so at bcdd353 and 63421ce)",
+   "bucket": "landed",
    "flags": [],
    "kind": "bug",
    "ask": "A guard whose value is a tuple, with an error (`[]S_IGNAL`, `p_anic<`) on another branch, types every part of the tuple `Never`: `u:g_ := { a b -> 1 = 1 ? (a, b); \"x\" []S_IGNAL \"y\" }` is `Never -> Never -> (Never, Never)` (expected `a -> b -> (a, b)`); the program still runs. An array result is fine (`{ a -> 1 = 1 ? a; ... }` is `a -> a`)",
    "needed_by": "Layout (every function returning a view)",
-   "workaround": "raise through `h:r_aise := { v (c, m) -> _ := c []S_IGNAL m; v }`, typed as returning v, so the guard's branches agree",
+   "workaround": "none now: the guards raise with `[]S_IGNAL` themselves, the exports' pinned types unchanged; the helper `h:r_aise` is gone, and an error points at the guard that raised it",
    "theme": "",
    "positional": false,
    "target": "X_eTaL",
@@ -2098,13 +2092,13 @@
   },
   {
    "id": "T5",
-   "status": "open (found at bcdd353; planned upstream as X_eTaL step 276)",
-   "bucket": "blocked",
+   "status": "landed at d02110b (X_eTaL step 276, D247; found at bcdd353)",
+   "bucket": "landed",
    "flags": [],
    "kind": "feature",
    "ask": "The live demo's notebook (`xetal-play`'s `notebook_to`, `Interactive::notebook`) hands each statement's source and output but not the top-level bindings it made: a hook (or a list after the run) giving each binding's name, type and value, or at least its shape, would let a notebook show them without running anything extra. `x := 2 3 r_eshape r_ange 6` binds x : Int of shape 2 3 and nothing reports it but the program's own text",
    "needed_by": "the site (crates/tensors-play)",
-   "workaround": "the names and types from `check` (`x : Int`); the shapes printed by lines appended to the program, `\"@@nb x \" c_at (f_ormat s_hape x) c_at \"|\" c_at f_ormat 64 ly:b_ytes s_hape x`, run in the same notebook and hidden from it; after a failed run, the statements before the failure run again to inspect theirs",
+   "workaround": "none now: the notebook reads each binding's shape from the run's `Run::bindings`; nothing is appended to the program, and it runs once",
    "theme": "",
    "positional": false,
    "target": "X_eTaL",
@@ -2853,6 +2847,21 @@
    "repo": "X_eTaL-shaders"
   },
   {
+   "id": "GP9",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "bug",
+   "ask": "an Int known from a shape does not mix with a Float: `{ x -> x * t_ally x }` on Floats lowers (the Int becomes a Float constant), where the evaluator says `type-mismatch`",
+   "needed_by": "the evaluator is our specification, and here the compiler accepts what it refuses; the profile cannot see it, as the program holds only the Float",
+   "workaround": "documented as an exception in docs/shader-profile.md; the CLI can run the evaluator beside it (Saga 3)",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-gpu",
+   "file": "docs/xetal-gpu-asks.md",
+   "repo": "X_eTaL-shaders"
+  },
+  {
    "id": "GR1",
    "status": "not yet taken",
    "bucket": "blocked",
@@ -3473,12 +3482,12 @@
   },
   {
    "id": "RM1",
-   "status": "planned (step rm-attention)",
-   "bucket": "progress",
+   "status": "landed (step rm-attention, 2026-12-15)",
+   "bucket": "landed",
    "flags": [],
    "kind": "",
    "ask": "",
-   "needed_by": "rotary position embedding, the split-halves form, a base theta given, applied at given absolute positions; checked for the norm kept and relative-position invariance",
+   "needed_by": "`(b, pos) at:r_ope X`: the split-halves form, the base theta b, the positions as given (from 0 as in Qwen3, or 1), one a token (the second-to-last axis), on tokens (n x d) or heads (H x n x d). Checked: each row's length kept, a query's score with a key a function of their distance alone, no turn at position 0, all heads at once as each alone",
    "workaround": "",
    "theme": "",
    "positional": false,
@@ -3488,12 +3497,12 @@
   },
   {
    "id": "RM2",
-   "status": "planned (step rm-attention)",
-   "bucket": "progress",
+   "status": "landed (step rm-attention, 2026-12-15)",
+   "bucket": "landed",
    "flags": [],
    "kind": "",
    "ask": "",
-   "needed_by": "grouped-query multi-head attention in Attention: query heads sharing key and value heads, an optional per-head norm of queries and keys, a causal mask with a position offset; the heads batched with array operations, no per-head loop",
+   "needed_by": "`d at:s_plit X` and `at:m_erge Y` (heads as H x n x d); `(g, e) at:h_eadNorm Q`, the optional norm of queries and keys (Norm's `r_msWith`, so Qwen3's 1e-6); `M at:g_roupAttend (Q, K, V)`, H query heads over G key and value heads, each shared by H / G consecutive query heads (Hugging Face's `repeat_kv` order); `o at:c_ausalAt (q, k)`, the causal mask with a position offset. Batched: each group's queries are one product with their keys, applied over the groups by the rank form (`-1 'f r_ank`), no per-head loop and no copies. Checked: one head as `at:h_ead`, shared heads as copies of them, the norm, the masks",
    "workaround": "",
    "theme": "",
    "positional": false,
@@ -3503,12 +3512,12 @@
   },
   {
    "id": "RM3",
-   "status": "planned (step rm-attention)",
-   "bucket": "progress",
+   "status": "landed (step rm-attention, 2026-12-15)",
+   "bucket": "landed",
    "flags": [],
    "kind": "",
    "ask": "",
-   "needed_by": "a key and value cache as functions: prefill, append a position, read for attention; incremental decoding checked equal to the full pass",
+   "needed_by": "the cache is the pair (K, V), each G x positions x d: prefill is the prompt's own keys (rotated) and values; `(K, V) at:a_ppend (k, v)` adds positions; `(K, V) at:c_ached Q` attends the newest positions' queries over the whole cache, causally. Checked: a layer from the parts (4 query heads over 2, norms, rotation) decoding a prompt of 3 then a token at a time equals its full pass, the cache equal to the full pass's keys and values. The page shows the layer from the parts",
    "workaround": "",
    "theme": "",
    "positional": false,
@@ -6044,7 +6053,7 @@
    "ask": "Read a file's bytes as an Int vector (0 to 255), with an offset and a length, so a range of a large binary file can be read without loading it whole",
    "needed_by": "safetensors header and tensor data (X2), checkpoint hashes; probes `absent-byte-read`, `latin1-bytes`",
    "workaround": "`[]N_GETE` Latin-1 read of a whole file as code points (4 MiB in 74 ms, so about 22 s and the whole file in memory for the real checkpoint); real files wait for RX1 or [RE1](xetal-extensions-asks.md)",
-   "theme": "",
+   "theme": "Asks",
    "positional": false,
    "target": "X_eTaL",
    "file": "docs/xetal-asks.md",
@@ -6059,7 +6068,7 @@
    "ask": "The matrix product's speed (filed by X_eTaL-ML): about 85 ns per multiply-add in X_eTaL-ML's measurement; 166 ns here (probe `matmul-throughput`: a 1x1024 by 1024x3072 product in 522 ms, against 6.9 ms in sw-MLPL)",
    "needed_by": "Qwen3 forward (X3): about 0.6 G multiply-adds per token, near 100 s per token in pure X_eTaL",
    "workaround": "reference tier on tiny fixtures only; real model through the accelerated tier ([RE3, RE4](xetal-extensions-asks.md))",
-   "theme": "",
+   "theme": "Asks",
    "positional": false,
    "target": "X_eTaL",
    "file": "docs/xetal-asks.md",
@@ -6074,7 +6083,7 @@
    "ask": "A native hook with arrays passed in binary (X_eTaL Saga 23; filed by X_eTaL-extensions)",
    "needed_by": "every extension call (tokenizer, checkpoint reader, kernels)",
    "workaround": "the bridge host `xetal-x --ext extensions run`, arrays through `ext:` channels",
-   "theme": "",
+   "theme": "Asks",
    "positional": false,
    "target": "X_eTaL",
    "file": "docs/xetal-asks.md",
@@ -6089,7 +6098,7 @@
    "ask": "`@test` registration and a test command (X_eTaL Saga 33, decided in `docs/lang-choices.md`)",
    "needed_by": "every library test here",
    "workaround": "reg-rs goldens, Check's `c_heck<`, and `xetal doc --test`, as X_eTaL-ML does",
-   "theme": "",
+   "theme": "Asks",
    "positional": false,
    "target": "X_eTaL",
    "file": "docs/xetal-asks.md",
@@ -6104,7 +6113,7 @@
    "ask": "`xetal fmt` fully parenthesizes a long right-to-left chain, and past 64 levels its own output no longer parses (error[too-deep]), which breaks `parse(fmt(parse(src))) == parse(src)`. Repro: `x := 1` then `x + x + ... + x` with 70 additions runs (71); `xetal fmt` of it fails to run. Acceptance: fmt output of any program that parses also parses, for example by not parenthesizing the rightmost operand of a chain",
    "needed_by": "the style gate (`scripts/xetal-style`), long Check reports in tests",
    "workaround": "Check reports are joined in groups of 40 (`libs/Verify/tests/checks.xtl`)",
-   "theme": "",
+   "theme": "Asks",
    "positional": false,
    "target": "X_eTaL",
    "file": "docs/xetal-asks.md",
@@ -6119,7 +6128,7 @@
    "ask": "File operations beyond whole-file write: rename a file (atomic replace on the same file system: write a temporary file, then rename it over the target), append text to a file, remove a file, and ask whether a path exists. `[]N_PUT` truncates and then writes, so a crash mid-write leaves a partial file. Acceptance: after `t []N_PUT p.tmp` and a rename onto p, a reader sees the old or the new p, never part of it; append adds bytes without rereading the file; remove of an absent path is a classified error",
    "needed_by": "resumable evaluation records (`libs/Eval`, X1 step 6, and every later run: sampling, GRPO checkpoints, metrics); probe `absent-file-rename`",
    "workaround": "each record in its own file, trusted on resume only when it is complete, parses, and names the same problem id; CSV metrics read and rewritten whole; stale files blanked with an empty write",
-   "theme": "",
+   "theme": "Asks",
    "positional": false,
    "target": "X_eTaL",
    "file": "docs/xetal-asks.md",
@@ -6652,12 +6661,12 @@
   },
   {
    "id": "E2",
-   "status": "not filed (X_eTaL-graphics moved its own past it: T7, 57465fc)",
-   "bucket": "blocked",
+   "status": "done without being filed: X_eTaL c8b09e7a since 7263c7d7",
+   "bucket": "landed",
    "flags": [],
    "kind": "",
    "ask": "move the X_eTaL pin past `d_ata<`",
-   "needed_by": "",
+   "needed_by": "nothing yet: waits on E1",
    "workaround": "",
    "theme": "",
    "positional": false,

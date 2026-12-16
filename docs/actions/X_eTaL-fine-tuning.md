@@ -8,12 +8,12 @@ fine-tuning studies on X_eTaL-ML. Head: 7148801 2026-12-10 chore: saga step dyna
 ## As an asker
 
 - **Re-pin X_eTaL-libraries** (`XETAL_LIBRARIES_COMMIT` is 64 commits behind, pinned 2026-11-05); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL-ML** (`XETAL_ML_COMMIT` is 91 commits behind, pinned 2026-11-29); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL-ML** (`XETAL_ML_COMMIT` is 94 commits behind, pinned 2026-11-29); then re-run the gates and drop the workarounds.
 - `docs/xetal-extensions-asks.md`: no asks table read; use the common format (docs/process.md) or delete the file if nothing is asked.
 
 ## Asked of X_eTaL-fine-tuning: 1 open
 
-No inbound ledger here: take each ask into docs/plan.md (or a queued saga), then the asker marks it taken.
+The overview's [asks ledger](../asks.md) is the inbound record (decision D-HUB): take each ask into docs/plan.md (a saga step or a queued saga), or decline it with a reason; the asker then marks it taken or declined.
 
 |  | Asker | Id | Kind | Ask | Status | First seen |
 |  | ----- | -- | ---- | --- | ------ | ---------- |

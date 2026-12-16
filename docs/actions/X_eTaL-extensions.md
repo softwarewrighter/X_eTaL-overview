@@ -11,13 +11,15 @@ Rust extensions (web, values, array files, boards, ...); queues inbound work und
 - **Re-pin X_eTaL-gpu** (`GPU_COMMIT` is 84 commits behind, pinned 2026-10-14); then re-run the gates and drop the workarounds.
 - **Re-pin X_eTaL-libraries** (`LIBRARIES_COMMIT` is 26 commits behind, pinned 2026-11-07); then re-run the gates and drop the workarounds.
 - **Re-pin X_eTaL** (`XETAL_COMMIT` is 41 commits behind, pinned 2026-12-11): unblocks E14; then re-run the gates and drop the workarounds.
+- `E4` (X_eTaL): waits for the user (D-SMALL-ADDS); keep the workaround.
 - `E5` (X_eTaL): upstream ledger says planned: ledger stale?. Ask: an error raised inside a library function also names the program line that called it (a call trace)
 - `E8` (X_eTaL): upstream ledger says new: ledger stale?. Ask: a program `quakes.xtl` importing a library `Quakes` (`"q:" u_se< "Quakes"`) on a case-insensitive file system (macOS) f…
+- `E12` (X_eTaL): declined by your policy (P-SMALL): Browser GPU kernels are an accelerator backend, not the language. Mark it declined; meet it by: X_eTaL-gpu (a WGSL backend of the shared IR) with X_eTaL-graphics for drawing.
 - `E14` (X_eTaL): landed upstream: re-pin, re-run gates, close the ask.
 
-## Asked of X_eTaL-extensions: 24 open
+## Asked of X_eTaL-extensions: 23 open
 
-No inbound ledger here: take each ask into docs/plan.md (or a queued saga), then the asker marks it taken.
+The overview's [asks ledger](../asks.md) is the inbound record (decision D-HUB): take each ask into docs/plan.md (a saga step or a queued saga), or decline it with a reason; the asker then marks it taken or declined.
 
 |  | Asker | Id | Kind | Ask | Status | First seen |
 |  | ----- | -- | ---- | --- | ------ | ---------- |
@@ -44,4 +46,3 @@ No inbound ledger here: take each ask into docs/plan.md (or a queued saga), then
 | 🔴 | evolving-game | `#15` | feature | Sounds that are events, not music: the page plays a plan of looping music phrases and nothing else, so a find taken in the gate maze (feedback F53: coins, a he… | open | 2026-12-09 |
 | 🔴 | evolving-game | `#16` | feature | Music in the browser: the `audio` extension plays files natively (symphonia and cpal); a page has no counterpart. Wanted: a web side for it (a small module bes… | open | 2026-12-09 |
 | 🔴 | try-sculta | `E1` |  | a `sculta` extension: run Sculta on a script, return its report | not filed | 2026-12-09 |
-| 🔴 | try-sculta | `E2` |  | move the X_eTaL pin past `d_ata<` | not filed (X_eTaL-graphics moved its own past it: T7, 57465fc) | 2026-12-09 |

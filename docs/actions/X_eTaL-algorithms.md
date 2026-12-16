@@ -15,7 +15,7 @@ algorithm libraries over the data structures. Head: 846f907 2026-12-05 vendor: p
 
 ## Asked of X_eTaL-algorithms: 2 open
 
-No inbound ledger here: take each ask into docs/plan.md (or a queued saga), then the asker marks it taken.
+The overview's [asks ledger](../asks.md) is the inbound record (decision D-HUB): take each ask into docs/plan.md (a saga step or a queued saga), or decline it with a reason; the asker then marks it taken or declined.
 
 |  | Asker | Id | Kind | Ask | Status | First seen |
 |  | ----- | -- | ---- | --- | ------ | ---------- |

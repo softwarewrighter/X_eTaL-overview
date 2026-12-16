@@ -11,8 +11,8 @@ demonstration programs. Head: aa7c166 2026-12-03 build: pin Rust in rust-toolcha
 - **Re-pin X_eTaL** (`XETAL_COMMIT` is 234 commits behind, pinned 2026-11-29); then re-run the gates and drop the workarounds.
 - `#1` (X_eTaL): not in X_eTaL's ledger. Ask: `just bench-check` at the bcdd353 pin, against docs/bench.json (recorded at 1998414): `1 o_-_2 x` on a 512 x 512 Float…
 - `#8` (X_eTaL): upstream says planned. Ask: `xetal-play`: pass arrays into a program and read them back without text, or keep a session between runs
-- `#10` (X_eTaL): upstream says planned. Ask: Complex numbers (planned upstream)
+- `#10` (X_eTaL): declined by your policy (P-SMALL): Complex numbers are a new data type (decision D-COMPLEX, answered by this policy). Mark it declined; meet it by: Two Float planes, as the demos do now; a Complex library over pairs of planes if a second asker appears.
 - `#13` (X_eTaL): upstream says planned. Ask: A per-operation evaluation trace (the planned stepping debugger) exposed through `xetal-play`
-- `#21` (X_eTaL): declined upstream: record it, redirect, or argue again. Ask: `s_ort` (and `g_rade`) of a list of boxed strings: `expected a number or Char, found Box Char`; `u_nique` and `m_atch`…
+- `#21` (X_eTaL): declined by your policy (P-SMALL): Sorting boxed strings needs an order on boxes, which X_eTaL leaves out (its D20, rule B16). Mark it declined; meet it by: A library sorting boxed text by a key: grade a padded character matrix and select.
 - `docs/xetal-ml-asks.md`: no asks table read; use the common format (docs/process.md) or delete the file if nothing is asked.
 - Add a CHANGES.md (newest first, grouped by day), as X_eTaL keeps one.

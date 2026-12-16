@@ -16,7 +16,7 @@ data-structure libraries. Head: d3e88b1 2026-12-13 saga: complete core step 3 (x
 
 ## Asked of X_eTaL-data-structures: 1 open
 
-No inbound ledger here: take each ask into docs/plan.md (or a queued saga), then the asker marks it taken.
+The overview's [asks ledger](../asks.md) is the inbound record (decision D-HUB): take each ask into docs/plan.md (a saga step or a queued saga), or decline it with a reason; the asker then marks it taken or declined.
 
 |  | Asker | Id | Kind | Ask | Status | First seen |
 |  | ----- | -- | ---- | --- | ------ | ---------- |

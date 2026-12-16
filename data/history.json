@@ -455,7 +455,7 @@
    "repo": "X_eTaL-libraries",
    "target": "X_eTaL",
    "id": "X15",
-   "date": "2026-11-29T19:11:16Z",
+   "date": "2026-11-29T19:11:16+00:00",
    "commit": "d2c99a4c",
    "bucket": "landed",
    "status": "landed (seen at 8c49bd8 and bcdd353: the macros' `[]R_EJECT` errors name file, line and column in the baselines, Dates `",
@@ -466,7 +466,7 @@
    "repo": "X_eTaL-libraries",
    "target": "X_eTaL",
    "id": "X17",
-   "date": "2026-11-29T19:11:16Z",
+   "date": "2026-11-29T19:11:16+00:00",
    "commit": "d2c99a4c",
    "bucket": "landed",
    "status": "landed (X_eTaL T10, step 197, D204; pinned bcdd353)",
@@ -477,7 +477,7 @@
    "repo": "X_eTaL-libraries",
    "target": "X_eTaL",
    "id": "X23",
-   "date": "2026-12-03T17:05:58Z",
+   "date": "2026-12-03T17:05:58+00:00",
    "commit": "98e174e6",
    "bucket": "blocked",
    "status": "open",
@@ -1069,6 +1069,28 @@
   },
   {
    "repo": "X_eTaL-tensors",
+   "target": "X_eTaL",
+   "id": "T3",
+   "date": "2026-12-15T18:06:43-08:00",
+   "commit": "a4414d1b",
+   "bucket": "landed",
+   "status": "landed at d02110b (X_eTaL step 275, D246; new at 0249529: the Never type, step 199, T11, D205; not at 8c49bd8, where `[]",
+   "ask": "A guard whose value is a tuple, with an error (`[]S_IGNAL`, `p_anic<`) on another branch, types every part of the tuple `Never`: `u:g_ := { a b -> 1 = 1 ? (a, b",
+   "first": false
+  },
+  {
+   "repo": "X_eTaL-tensors",
+   "target": "X_eTaL",
+   "id": "T5",
+   "date": "2026-12-15T18:06:43-08:00",
+   "commit": "a4414d1b",
+   "bucket": "landed",
+   "status": "landed at d02110b (X_eTaL step 276, D247; found at bcdd353)",
+   "ask": "The live demo's notebook (`xetal-play`'s `notebook_to`, `Interactive::notebook`) hands each statement's source and output but not the top-level bindings it made",
+   "first": false
+  },
+  {
+   "repo": "X_eTaL-tensors",
    "target": "X_eTaL-libraries",
    "id": "L1",
    "date": "2026-11-29T09:50:30-08:00",
@@ -1412,7 +1434,7 @@
    "repo": "X_eTaL-extensions",
    "target": "X_eTaL",
    "id": "E14",
-   "date": "2026-11-29T20:12:11Z",
+   "date": "2026-11-29T20:12:11+00:00",
    "commit": "d196cb4d",
    "bucket": "blocked",
    "status": "open (found 2026-11-29 moving to X_eTaL bcdd353)",
@@ -1632,7 +1654,7 @@
    "repo": "X_eTaL-gpu",
    "target": "X_eTaL",
    "id": "G14",
-   "date": "2026-11-29T18:43:13Z",
+   "date": "2026-11-29T18:43:13+00:00",
    "commit": "2b0d347a",
    "bucket": "blocked",
    "status": "open (found 2026-11-29 at bcdd353)",
@@ -1824,6 +1846,17 @@
    "bucket": "blocked",
    "status": "not yet taken",
    "ask": "`lower_function` told which file its text is from (and which libraries to search), as `xetal_program::load_with` is. Today it loads under the name `gp:a_ccel<`,",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-shaders",
+   "target": "X_eTaL-gpu",
+   "id": "GP9",
+   "date": "2026-12-15T19:35:57-08:00",
+   "commit": "19979186",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "an Int known from a shape does not mix with a Float: `{ x -> x * t_ally x }` on Floats lowers (the Int becomes a Float constant), where the evaluator says `type",
    "first": true
   },
   {
@@ -2050,7 +2083,7 @@
    "repo": "X_eTaL-fpga",
    "target": "X_eTaL",
    "id": "F15",
-   "date": "2026-11-29T18:49:16Z",
+   "date": "2026-11-29T18:49:16+00:00",
    "commit": "9d6e4438",
    "bucket": "landed",
    "status": "landed",
@@ -2428,6 +2461,39 @@
    "commit": "456250f9",
    "bucket": "landed",
    "status": "landed (step rm-kl, 2026-12-14)",
+   "ask": "",
+   "first": false
+  },
+  {
+   "repo": "X_eTaL-ML",
+   "target": "reasoning",
+   "id": "RM1",
+   "date": "2026-12-15T18:55:20-08:00",
+   "commit": "037e884e",
+   "bucket": "landed",
+   "status": "landed (step rm-attention, 2026-12-15)",
+   "ask": "",
+   "first": false
+  },
+  {
+   "repo": "X_eTaL-ML",
+   "target": "reasoning",
+   "id": "RM2",
+   "date": "2026-12-15T18:55:20-08:00",
+   "commit": "037e884e",
+   "bucket": "landed",
+   "status": "landed (step rm-attention, 2026-12-15)",
+   "ask": "",
+   "first": false
+  },
+  {
+   "repo": "X_eTaL-ML",
+   "target": "reasoning",
+   "id": "RM3",
+   "date": "2026-12-15T18:55:20-08:00",
+   "commit": "037e884e",
+   "bucket": "landed",
+   "status": "landed (step rm-attention, 2026-12-15)",
    "ask": "",
    "first": false
   },
@@ -2842,7 +2908,7 @@
    "repo": "X_eTaL-ML",
    "target": "X_eTaL",
    "id": "M18",
-   "date": "2026-10-19T03:05:58Z",
+   "date": "2026-10-19T03:05:58+00:00",
    "commit": "f51180e6",
    "bucket": "blocked",
    "status": "not yet taken",
@@ -2907,23 +2973,23 @@
   {
    "repo": "X_eTaL-ML",
    "target": "X_eTaL",
-   "id": "E1",
-   "date": "2026-10-23T07:29:48-07:00",
-   "commit": "235ee83e",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "A descending range, `sum t:=T..1 | dz[t-1]`, is not refused by the reader: the expansion dies with `error[domain]: a count cannot be -1` at the call, which name",
-   "first": false
-  },
-  {
-   "repo": "X_eTaL-ML",
-   "target": "X_eTaL",
    "id": "E3",
    "date": "2026-10-23T07:29:48-07:00",
    "commit": "235ee83e",
    "bucket": "removed",
    "status": "removed from the asks file",
    "ask": "The caller's functions by name: `D(z[k])` and `eps_theta(z[k], t, c)` are refused (`d_ecode is not a function of an equation (exp, log, sqrt, abs, max, min)`). ",
+   "first": false
+  },
+  {
+   "repo": "X_eTaL-ML",
+   "target": "X_eTaL",
+   "id": "E1",
+   "date": "2026-10-23T07:29:48-07:00",
+   "commit": "235ee83e",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "A descending range, `sum t:=T..1 | dz[t-1]`, is not refused by the reader: the expansion dies with `error[domain]: a count cannot be -1` at the call, which name",
    "first": false
   },
   {
@@ -3458,7 +3524,7 @@
    "repo": "X_eTaL-FBP",
    "target": "X_eTaL",
    "id": "X2",
-   "date": "2026-11-29T18:37:30Z",
+   "date": "2026-11-29T18:37:30+00:00",
    "commit": "dd8ab73f",
    "bucket": "landed",
    "status": "landed (bcdd353; decided upstream 2026-11-24 as B22 and B23)",
@@ -3766,7 +3832,7 @@
    "repo": "X_eTaL-fine-tuning",
    "target": "X_eTaL-ML",
    "id": "FM13",
-   "date": "2026-11-29T21:22:37Z",
+   "date": "2026-11-29T21:22:37+00:00",
    "commit": "ef7d9ab8",
    "bucket": "landed",
    "status": "**landed** (X_eTaL-ML dd17b7e, its step hc-lib, 2026-11-25; at the pin since 39f9ebe, 2026-11-29: `\"hc:\" u_se< \"HC\"` giv",
@@ -4547,7 +4613,7 @@
    "repo": "X_eTaL-demos",
    "target": "X_eTaL",
    "id": "#1",
-   "date": "2026-11-29T20:09:14Z",
+   "date": "2026-11-29T20:09:14+00:00",
    "commit": "73ebca72",
    "bucket": "blocked",
    "status": "open (filed 2026-11-29, to confirm on a quiet machine)",
@@ -4558,7 +4624,7 @@
    "repo": "X_eTaL-demos",
    "target": "X_eTaL",
    "id": "#3",
-   "date": "2026-11-29T20:09:14Z",
+   "date": "2026-11-29T20:09:14+00:00",
    "commit": "73ebca72",
    "bucket": "landed",
    "status": "landed (abb8274)",
@@ -4569,7 +4635,7 @@
    "repo": "X_eTaL-demos",
    "target": "X_eTaL",
    "id": "#5",
-   "date": "2026-11-29T20:09:14Z",
+   "date": "2026-11-29T20:09:14+00:00",
    "commit": "73ebca72",
    "bucket": "progress",
    "status": "partly landed (between 1c1617e and 882aa76)",
@@ -4580,7 +4646,7 @@
    "repo": "X_eTaL-demos",
    "target": "X_eTaL",
    "id": "#6",
-   "date": "2026-11-29T20:09:14Z",
+   "date": "2026-11-29T20:09:14+00:00",
    "commit": "73ebca72",
    "bucket": "landed",
    "status": "landed (Saga 30)",
@@ -4591,7 +4657,7 @@
    "repo": "X_eTaL-demos",
    "target": "X_eTaL",
    "id": "#7",
-   "date": "2026-11-29T20:09:14Z",
+   "date": "2026-11-29T20:09:14+00:00",
    "commit": "73ebca72",
    "bucket": "landed",
    "status": "landed (X_eTaL D13: the rank form, A10, step 148; checked at bcdd353: `1 'g_rade r_ank M` grades each row)",
@@ -4602,7 +4668,7 @@
    "repo": "X_eTaL-demos",
    "target": "X_eTaL",
    "id": "#8",
-   "date": "2026-11-29T20:09:14Z",
+   "date": "2026-11-29T20:09:14+00:00",
    "commit": "73ebca72",
    "bucket": "blocked",
    "status": "open",
@@ -4613,7 +4679,7 @@
    "repo": "X_eTaL-demos",
    "target": "X_eTaL",
    "id": "#9",
-   "date": "2026-11-29T20:09:14Z",
+   "date": "2026-11-29T20:09:14+00:00",
    "commit": "73ebca72",
    "bucket": "landed",
    "status": "landed (abb8274)",
@@ -4624,7 +4690,7 @@
    "repo": "X_eTaL-demos",
    "target": "X_eTaL",
    "id": "#10",
-   "date": "2026-11-29T20:09:14Z",
+   "date": "2026-11-29T20:09:14+00:00",
    "commit": "73ebca72",
    "bucket": "blocked",
    "status": "open (X_eTaL D5: planned, Saga 31; `1j2` still bad-number at bcdd353)",
@@ -4635,7 +4701,7 @@
    "repo": "X_eTaL-demos",
    "target": "X_eTaL",
    "id": "#12",
-   "date": "2026-11-29T20:09:14Z",
+   "date": "2026-11-29T20:09:14+00:00",
    "commit": "73ebca72",
    "bucket": "landed",
    "status": "landed (175acf5, X_eTaL PR #111; pinned at 1998414)",
@@ -4646,7 +4712,7 @@
    "repo": "X_eTaL-demos",
    "target": "X_eTaL",
    "id": "#13",
-   "date": "2026-11-29T20:09:14Z",
+   "date": "2026-11-29T20:09:14+00:00",
    "commit": "73ebca72",
    "bucket": "blocked",
    "status": "open",
@@ -4657,7 +4723,7 @@
    "repo": "X_eTaL-demos",
    "target": "X_eTaL",
    "id": "#16",
-   "date": "2026-11-29T20:09:14Z",
+   "date": "2026-11-29T20:09:14+00:00",
    "commit": "73ebca72",
    "bucket": "landed",
    "status": "landed (4a31ba9; moot since 2026-10-05)",
@@ -4668,7 +4734,7 @@
    "repo": "X_eTaL-demos",
    "target": "X_eTaL",
    "id": "#17",
-   "date": "2026-11-29T20:09:14Z",
+   "date": "2026-11-29T20:09:14+00:00",
    "commit": "73ebca72",
    "bucket": "landed",
    "status": "landed (X_eTaL D16: step 087, `xetal_play::add_library` and `xetal_play::expanded`; the stencil-macros page uses them)",
@@ -4679,7 +4745,7 @@
    "repo": "X_eTaL-demos",
    "target": "X_eTaL",
    "id": "#18",
-   "date": "2026-11-29T20:09:14Z",
+   "date": "2026-11-29T20:09:14+00:00",
    "commit": "73ebca72",
    "bucket": "landed",
    "status": "landed (X_eTaL D17: step 087; checked at bcdd353: `--context` reads standard input once)",
@@ -4690,7 +4756,7 @@
    "repo": "X_eTaL-demos",
    "target": "X_eTaL",
    "id": "#19",
-   "date": "2026-11-29T20:09:14Z",
+   "date": "2026-11-29T20:09:14+00:00",
    "commit": "73ebca72",
    "bucket": "landed",
    "status": "landed (X_eTaL D18: `[]T_RAP` with `[]R_ECOVER` recovers at the end of input, checked at bcdd353; xetal-pipes keeps its ",
@@ -4701,7 +4767,7 @@
    "repo": "X_eTaL-demos",
    "target": "X_eTaL",
    "id": "#21",
-   "date": "2026-11-29T20:09:14Z",
+   "date": "2026-11-29T20:09:14+00:00",
    "commit": "73ebca72",
    "bucket": "blocked",
    "status": "open (X_eTaL D20: declined for now, B16: boxes are not ordered)",
@@ -4712,7 +4778,7 @@
    "repo": "X_eTaL-demos",
    "target": "X_eTaL",
    "id": "#22",
-   "date": "2026-11-29T20:09:14Z",
+   "date": "2026-11-29T20:09:14+00:00",
    "commit": "73ebca72",
    "bucket": "landed",
    "status": "landed (24ec3bae, D127; checked at 1998414)",
@@ -4723,7 +4789,7 @@
    "repo": "X_eTaL-demos",
    "target": "X_eTaL",
    "id": "#20",
-   "date": "2026-12-03T01:11:42Z",
+   "date": "2026-12-03T01:11:42+00:00",
    "commit": "77f72689",
    "bucket": "landed",
    "status": "landed in X_eTaL, not yet at this pin (X_eTaL D19: QD10, step 248, 27387883; `[]ARGS` holds the words after FILE as boxe",
@@ -5416,7 +5482,7 @@
    "repo": "X_eTaL-games",
    "target": "X_eTaL",
    "id": "#3",
-   "date": "2026-11-29T18:24:27Z",
+   "date": "2026-11-29T18:24:27+00:00",
    "commit": "1814aa1c",
    "bucket": "landed",
    "status": "landed",
@@ -5427,7 +5493,7 @@
    "repo": "X_eTaL-games",
    "target": "X_eTaL",
    "id": "#4",
-   "date": "2026-11-29T18:24:27Z",
+   "date": "2026-11-29T18:24:27+00:00",
    "commit": "1814aa1c",
    "bucket": "landed",
    "status": "landed",
@@ -5438,7 +5504,7 @@
    "repo": "X_eTaL-games",
    "target": "X_eTaL",
    "id": "#13",
-   "date": "2026-11-29T18:24:27Z",
+   "date": "2026-11-29T18:24:27+00:00",
    "commit": "1814aa1c",
    "bucket": "landed",
    "status": "landed",
@@ -6955,34 +7021,12 @@
   {
    "repo": "try-sculta",
    "target": "X_eTaL-graphics",
-   "id": "T4",
+   "id": "T2",
    "date": "2026-12-11T14:09:53-08:00",
    "commit": "cc93af80",
    "bucket": "removed",
    "status": "removed from the asks file",
-   "ask": "skinning",
-   "first": false
-  },
-  {
-   "repo": "try-sculta",
-   "target": "X_eTaL-graphics",
-   "id": "T5",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "meshes over 65,536 vertices",
-   "first": false
-  },
-  {
-   "repo": "try-sculta",
-   "target": "X_eTaL-graphics",
-   "id": "T7",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "pins with `d_ata<` and `[]ARGS`",
+   "ask": "node trees for rigid rigs",
    "first": false
   },
   {
@@ -6999,6 +7043,17 @@
   {
    "repo": "try-sculta",
    "target": "X_eTaL-graphics",
+   "id": "T1",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "instance rows with a full transform",
+   "first": false
+  },
+  {
+   "repo": "try-sculta",
+   "target": "X_eTaL-graphics",
    "id": "T8",
    "date": "2026-12-11T14:09:53-08:00",
    "commit": "cc93af80",
@@ -7010,12 +7065,12 @@
   {
    "repo": "try-sculta",
    "target": "X_eTaL-graphics",
-   "id": "T1",
+   "id": "T4",
    "date": "2026-12-11T14:09:53-08:00",
    "commit": "cc93af80",
    "bucket": "removed",
    "status": "removed from the asks file",
-   "ask": "instance rows with a full transform",
+   "ask": "skinning",
    "first": false
   },
   {
@@ -7032,12 +7087,23 @@
   {
    "repo": "try-sculta",
    "target": "X_eTaL-graphics",
-   "id": "T2",
+   "id": "T7",
    "date": "2026-12-11T14:09:53-08:00",
    "commit": "cc93af80",
    "bucket": "removed",
    "status": "removed from the asks file",
-   "ask": "node trees for rigid rigs",
+   "ask": "pins with `d_ata<` and `[]ARGS`",
+   "first": false
+  },
+  {
+   "repo": "try-sculta",
+   "target": "X_eTaL-graphics",
+   "id": "T5",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "meshes over 65,536 vertices",
    "first": false
   },
   {
@@ -7061,6 +7127,17 @@
    "status": "not filed (X_eTaL-graphics' T7 waits on it too)",
    "ask": "move the X_eTaL pin past `d_ata<`",
    "first": true
+  },
+  {
+   "repo": "try-sculta",
+   "target": "X_eTaL-extensions",
+   "id": "E2",
+   "date": "2026-12-15T20:05:46-08:00",
+   "commit": "f95c42e5",
+   "bucket": "landed",
+   "status": "done without being filed: X_eTaL c8b09e7a since 7263c7d7",
+   "ask": "move the X_eTaL pin past `d_ata<`",
+   "first": false
   },
   {
    "repo": "try-sculta",
@@ -7223,7 +7300,7 @@
    "repo": "X_eTaL-libraries",
    "pin": "XETAL_COMMIT",
    "target": "X_eTaL",
-   "date": "2026-10-18T00:46:09Z",
+   "date": "2026-10-18T00:46:09+00:00",
    "commit": "57cff93220e03f551567200f8812d78a9f9b1b8a"
   },
   {
@@ -7258,14 +7335,14 @@
    "repo": "X_eTaL-libraries",
    "pin": "XETAL_COMMIT",
    "target": "X_eTaL",
-   "date": "2026-11-29T18:49:23Z",
+   "date": "2026-11-29T18:49:23+00:00",
    "commit": "bcdd3530491d7277014cd650c65fa644c01e339c"
   },
   {
    "repo": "X_eTaL-libraries",
    "pin": "XETAL_COMMIT",
    "target": "X_eTaL",
-   "date": "2026-12-03T03:37:23Z",
+   "date": "2026-12-03T03:37:23+00:00",
    "commit": "c908ffe92ae8f54ad4a1c58bc677f3b6da860f9a"
   },
   {
@@ -7300,7 +7377,7 @@
    "repo": "X_eTaL-data-structures",
    "pin": "XETAL_COMMIT",
    "target": "X_eTaL",
-   "date": "2026-11-29T18:35:46Z",
+   "date": "2026-11-29T18:35:46+00:00",
    "commit": "bcdd3530491d7277014cd650c65fa644c01e339c"
   },
   {
@@ -7349,7 +7426,7 @@
    "repo": "X_eTaL-algorithms",
    "pin": "XETAL_COMMIT",
    "target": "X_eTaL",
-   "date": "2026-11-29T18:22:21Z",
+   "date": "2026-11-29T18:22:21+00:00",
    "commit": "bcdd3530491d7277014cd650c65fa644c01e339c"
   },
   {
@@ -7384,7 +7461,7 @@
    "repo": "X_eTaL-tensors",
    "pin": "XETAL_COMMIT",
    "target": "X_eTaL",
-   "date": "2026-11-29T18:40:29Z",
+   "date": "2026-11-29T18:40:29+00:00",
    "commit": "bcdd3530491d7277014cd650c65fa644c01e339c"
   },
   {
@@ -7393,6 +7470,13 @@
    "target": "X_eTaL",
    "date": "2026-12-11T17:11:23-08:00",
    "commit": "63421ce2921265492a3a43d01652fa5ae61bfc5e"
+  },
+  {
+   "repo": "X_eTaL-tensors",
+   "pin": "XETAL_COMMIT",
+   "target": "X_eTaL",
+   "date": "2026-12-15T18:06:43-08:00",
+   "commit": "d02110b8bdadf4ed380f9286b9d295a1849ad18c"
   },
   {
    "repo": "X_eTaL-extensions",
@@ -7461,7 +7545,7 @@
    "repo": "X_eTaL-extensions",
    "pin": "XETAL_COMMIT",
    "target": "X_eTaL",
-   "date": "2026-11-29T20:12:11Z",
+   "date": "2026-11-29T20:12:11+00:00",
    "commit": "bcdd3530491d7277014cd650c65fa644c01e339c"
   },
   {
@@ -7510,7 +7594,7 @@
    "repo": "X_eTaL-gpu",
    "pin": "XETAL_COMMIT",
    "target": "X_eTaL",
-   "date": "2026-11-29T18:43:13Z",
+   "date": "2026-11-29T18:43:13+00:00",
    "commit": "bcdd3530491d7277014cd650c65fa644c01e339c"
   },
   {
@@ -7650,7 +7734,7 @@
    "repo": "X_eTaL-fpga",
    "pin": "XETAL_COMMIT",
    "target": "X_eTaL",
-   "date": "2026-11-29T18:49:16Z",
+   "date": "2026-11-29T18:49:16+00:00",
    "commit": "bcdd3530491d7277014cd650c65fa644c01e339c"
   },
   {
@@ -7727,14 +7811,14 @@
    "repo": "X_eTaL-ML",
    "pin": "XETAL_COMMIT",
    "target": "X_eTaL",
-   "date": "2026-10-18T18:59:24Z",
+   "date": "2026-10-18T18:59:24+00:00",
    "commit": "4453400b428cb8e72303ccce15bae5585c2c05c3"
   },
   {
    "repo": "X_eTaL-ML",
    "pin": "XETAL_COMMIT",
    "target": "X_eTaL",
-   "date": "2026-10-19T02:32:38Z",
+   "date": "2026-10-19T02:32:38+00:00",
    "commit": "f7848d0077f41d05cc5a16f1b251f9c91c8bbc80"
   },
   {
@@ -7762,7 +7846,7 @@
    "repo": "X_eTaL-ML",
    "pin": "XETAL_COMMIT",
    "target": "X_eTaL",
-   "date": "2026-11-29T20:27:14Z",
+   "date": "2026-11-29T20:27:14+00:00",
    "commit": "bcdd3530491d7277014cd650c65fa644c01e339c"
   },
   {
@@ -7825,7 +7909,7 @@
    "repo": "X_eTaL-ML",
    "pin": "XETAL_LIBRARIES_COMMIT",
    "target": "X_eTaL-libraries",
-   "date": "2026-10-19T02:32:38Z",
+   "date": "2026-10-19T02:32:38+00:00",
    "commit": "0f82f930cf34960b81566662a92057af3b15b6c8"
   },
   {
@@ -7874,7 +7958,7 @@
    "repo": "X_eTaL-FBP",
    "pin": "XETAL_COMMIT",
    "target": "X_eTaL",
-   "date": "2026-11-29T18:36:32Z",
+   "date": "2026-11-29T18:36:32+00:00",
    "commit": "bcdd3530491d7277014cd650c65fa644c01e339c"
   },
   {
@@ -7909,7 +7993,7 @@
    "repo": "X_eTaL-fine-tuning",
    "pin": "XETAL_ML_COMMIT",
    "target": "X_eTaL-ML",
-   "date": "2026-11-29T21:21:57Z",
+   "date": "2026-11-29T21:21:57+00:00",
    "commit": "39f9ebe667686cbdb63e54f3d31808c77c6aa41b"
   },
   {
@@ -7937,7 +8021,7 @@
    "repo": "X_eTaL-manifolds",
    "pin": "XETAL_ML_COMMIT",
    "target": "X_eTaL-ML",
-   "date": "2026-11-29T20:54:55Z",
+   "date": "2026-11-29T20:54:55+00:00",
    "commit": "39f9ebe667686cbdb63e54f3d31808c77c6aa41b"
   },
   {
@@ -7951,7 +8035,7 @@
    "repo": "X_eTaL-demos",
    "pin": "LIBRARIES_COMMIT",
    "target": "X_eTaL-libraries",
-   "date": "2026-11-29T20:09:14Z",
+   "date": "2026-11-29T20:09:14+00:00",
    "commit": "1973e9b22d913c883320b514c01279016e7fd435"
   },
   {
@@ -7993,7 +8077,7 @@
    "repo": "X_eTaL-demos",
    "pin": "XETAL_COMMIT",
    "target": "X_eTaL",
-   "date": "2026-11-29T20:09:14Z",
+   "date": "2026-11-29T20:09:14+00:00",
    "commit": "bcdd3530491d7277014cd650c65fa644c01e339c"
   },
   {
@@ -8049,7 +8133,7 @@
    "repo": "X_eTaL-games",
    "pin": "XETAL_COMMIT",
    "target": "X_eTaL",
-   "date": "2026-11-29T18:24:18Z",
+   "date": "2026-11-29T18:24:18+00:00",
    "commit": "bcdd3530491d7277014cd650c65fa644c01e339c"
   },
   {
@@ -8091,14 +8175,14 @@
    "repo": "X_eTaL-video",
    "pin": "XETAL_COMMIT",
    "target": "X_eTaL",
-   "date": "2026-11-29T18:18:34Z",
+   "date": "2026-11-29T18:18:34+00:00",
    "commit": "bcdd3530491d7277014cd650c65fa644c01e339c"
   },
   {
    "repo": "X_eTaL-video",
    "pin": "XETAL_COMMIT",
    "target": "X_eTaL",
-   "date": "2026-12-01T19:44:36Z",
+   "date": "2026-12-01T19:44:36+00:00",
    "commit": "095b39d83a64cf761d278b2710d6b5eb551b3064"
   },
   {
@@ -8126,7 +8210,7 @@
    "repo": "X_eTaL-microservices",
    "pin": "XETAL_COMMIT",
    "target": "X_eTaL",
-   "date": "2026-11-29T18:38:38Z",
+   "date": "2026-11-29T18:38:38+00:00",
    "commit": "bcdd3530491d7277014cd650c65fa644c01e339c"
   },
   {
@@ -8147,7 +8231,7 @@
    "repo": "X_eTaL-microservices",
    "pin": "XETAL_FBP_COMMIT",
    "target": "X_eTaL-FBP",
-   "date": "2026-11-29T19:32:22Z",
+   "date": "2026-11-29T19:32:22+00:00",
    "commit": "e52c49751f1b9c5c11ba6c4adbbfc18cff52b62e"
   },
   {
@@ -8182,7 +8266,7 @@
    "repo": "X_eTaL-RSI",
    "pin": "XETAL_COMMIT",
    "target": "X_eTaL",
-   "date": "2026-11-29T20:31:37Z",
+   "date": "2026-11-29T20:31:37+00:00",
    "commit": "bcdd3530491d7277014cd650c65fa644c01e339c"
   },
   {
@@ -8294,7 +8378,7 @@
    "repo": "X_eTaL-circuits",
    "pin": "XETAL_COMMIT",
    "target": "X_eTaL",
-   "date": "2026-11-29T20:33:13Z",
+   "date": "2026-11-29T20:33:13+00:00",
    "commit": "bcdd3530491d7277014cd650c65fa644c01e339c"
   },
   {
@@ -8308,7 +8392,7 @@
    "repo": "X_eTaL-circuits",
    "pin": "XETAL_ML_COMMIT",
    "target": "X_eTaL-ML",
-   "date": "2026-11-29T20:34:00Z",
+   "date": "2026-11-29T20:34:00+00:00",
    "commit": "39f9ebe667686cbdb63e54f3d31808c77c6aa41b"
   },
   {
@@ -8429,6 +8513,13 @@
    "target": "X_eTaL-extensions",
    "date": "2026-12-08T09:19:03-08:00",
    "commit": "ecf574e458627098c8e0f414c7930f3962088b47"
+  },
+  {
+   "repo": "try-sculta",
+   "pin": "EXTENSIONS_COMMIT",
+   "target": "X_eTaL-extensions",
+   "date": "2026-12-15T20:05:46-08:00",
+   "commit": "4d063029f26d839493af99dadfa822c1630b2320"
   },
   {
    "repo": "try-sculta",
@@ -9737,294 +9828,294 @@
   {
    "repo": "X_eTaL-libraries",
    "id": "X15",
-   "date": "2026-11-29T23:21:25Z",
+   "date": "2026-11-29T23:21:25+00:00",
    "state": "landed",
    "first": false
   },
   {
    "repo": "X_eTaL-libraries",
    "id": "X19",
-   "date": "2026-11-29T23:21:25Z",
+   "date": "2026-11-29T23:21:25+00:00",
    "state": "landed",
    "first": true
   },
   {
    "repo": "X_eTaL-libraries",
    "id": "X20",
-   "date": "2026-11-29T23:21:25Z",
+   "date": "2026-11-29T23:21:25+00:00",
    "state": "landed",
    "first": true
   },
   {
    "repo": "X_eTaL-libraries",
    "id": "X21",
-   "date": "2026-11-29T23:21:25Z",
+   "date": "2026-11-29T23:21:25+00:00",
    "state": "landed",
    "first": true
   },
   {
    "repo": "X_eTaL-libraries",
    "id": "X22",
-   "date": "2026-11-29T23:21:25Z",
+   "date": "2026-11-29T23:21:25+00:00",
    "state": "landed",
    "first": true
   },
   {
    "repo": "X_eTaL-gpu",
    "id": "GPU14",
-   "date": "2026-11-29T23:21:25Z",
+   "date": "2026-11-29T23:21:25+00:00",
    "state": "landed",
    "first": true
   },
   {
    "repo": "X_eTaL-video",
    "id": "V1",
-   "date": "2026-11-29T23:21:25Z",
+   "date": "2026-11-29T23:21:25+00:00",
    "state": "partly landed",
    "first": true
   },
   {
    "repo": "X_eTaL-video",
    "id": "V2",
-   "date": "2026-11-29T23:21:25Z",
+   "date": "2026-11-29T23:21:25+00:00",
    "state": "landed",
    "first": true
   },
   {
    "repo": "X_eTaL-video",
    "id": "V3",
-   "date": "2026-11-29T23:21:25Z",
+   "date": "2026-11-29T23:21:25+00:00",
    "state": "new",
    "first": true
   },
   {
    "repo": "X_eTaL-FBP",
    "id": "FBP1",
-   "date": "2026-11-29T23:21:25Z",
+   "date": "2026-11-29T23:21:25+00:00",
    "state": "declined",
    "first": true
   },
   {
    "repo": "X_eTaL-FBP",
    "id": "FBP2",
-   "date": "2026-11-29T23:21:25Z",
+   "date": "2026-11-29T23:21:25+00:00",
    "state": "landed",
    "first": true
   },
   {
    "repo": "X_eTaL-FBP",
    "id": "FBP3",
-   "date": "2026-11-29T23:21:25Z",
+   "date": "2026-11-29T23:21:25+00:00",
    "state": "new",
    "first": true
   },
   {
    "repo": "X_eTaL-libraries",
    "id": "X16",
-   "date": "2026-11-29T23:24:18Z",
+   "date": "2026-11-29T23:24:18+00:00",
    "state": "landed",
    "first": false
   },
   {
    "repo": "X_eTaL-demos",
    "id": "D22",
-   "date": "2026-11-29T23:59:13Z",
+   "date": "2026-11-29T23:59:13+00:00",
    "state": "new",
    "first": true
   },
   {
    "repo": "X_eTaL-extensions",
    "id": "E9",
-   "date": "2026-11-29T23:59:13Z",
+   "date": "2026-11-29T23:59:13+00:00",
    "state": "landed",
    "first": true
   },
   {
    "repo": "X_eTaL-extensions",
    "id": "E10",
-   "date": "2026-11-29T23:59:13Z",
+   "date": "2026-11-29T23:59:13+00:00",
    "state": "landed",
    "first": true
   },
   {
    "repo": "X_eTaL-extensions",
    "id": "E11",
-   "date": "2026-11-29T23:59:13Z",
+   "date": "2026-11-29T23:59:13+00:00",
    "state": "new",
    "first": true
   },
   {
    "repo": "X_eTaL-extensions",
    "id": "E12",
-   "date": "2026-11-29T23:59:13Z",
+   "date": "2026-11-29T23:59:13+00:00",
    "state": "new",
    "first": true
   },
   {
    "repo": "X_eTaL-extensions",
    "id": "E13",
-   "date": "2026-11-29T23:59:13Z",
+   "date": "2026-11-29T23:59:13+00:00",
    "state": "new",
    "first": true
   },
   {
    "repo": "X_eTaL-extensions",
    "id": "E14",
-   "date": "2026-11-29T23:59:13Z",
+   "date": "2026-11-29T23:59:13+00:00",
    "state": "landed",
    "first": true
   },
   {
    "repo": "X_eTaL-gpu",
    "id": "GPU9",
-   "date": "2026-11-29T23:59:13Z",
+   "date": "2026-11-29T23:59:13+00:00",
    "state": "new",
    "first": true
   },
   {
    "repo": "X_eTaL-gpu",
    "id": "GPU10",
-   "date": "2026-11-29T23:59:13Z",
+   "date": "2026-11-29T23:59:13+00:00",
    "state": "new",
    "first": true
   },
   {
    "repo": "X_eTaL-gpu",
    "id": "GPU11",
-   "date": "2026-11-29T23:59:13Z",
+   "date": "2026-11-29T23:59:13+00:00",
    "state": "new",
    "first": true
   },
   {
    "repo": "X_eTaL-gpu",
    "id": "GPU12",
-   "date": "2026-11-29T23:59:13Z",
+   "date": "2026-11-29T23:59:13+00:00",
    "state": "new",
    "first": true
   },
   {
    "repo": "X_eTaL-gpu",
    "id": "GPU13",
-   "date": "2026-11-29T23:59:13Z",
+   "date": "2026-11-29T23:59:13+00:00",
    "state": "new",
    "first": true
   },
   {
    "repo": "X_eTaL-fpga",
    "id": "F11",
-   "date": "2026-11-29T23:59:13Z",
+   "date": "2026-11-29T23:59:13+00:00",
    "state": "landed",
    "first": true
   },
   {
    "repo": "X_eTaL-fpga",
    "id": "F12",
-   "date": "2026-11-29T23:59:13Z",
+   "date": "2026-11-29T23:59:13+00:00",
    "state": "new",
    "first": true
   },
   {
    "repo": "X_eTaL-fpga",
    "id": "F13",
-   "date": "2026-11-29T23:59:13Z",
+   "date": "2026-11-29T23:59:13+00:00",
    "state": "new",
    "first": true
   },
   {
    "repo": "X_eTaL-fpga",
    "id": "F14",
-   "date": "2026-11-29T23:59:13Z",
+   "date": "2026-11-29T23:59:13+00:00",
    "state": "new",
    "first": true
   },
   {
    "repo": "X_eTaL-fpga",
    "id": "F15",
-   "date": "2026-11-29T23:59:13Z",
+   "date": "2026-11-29T23:59:13+00:00",
    "state": "partly landed",
    "first": true
   },
   {
    "repo": "X_eTaL-data-structures",
    "id": "DS4",
-   "date": "2026-11-29T23:59:13Z",
+   "date": "2026-11-29T23:59:13+00:00",
    "state": "new",
    "first": true
   },
   {
    "repo": "X_eTaL-algorithms",
    "id": "AL3",
-   "date": "2026-11-29T23:59:13Z",
+   "date": "2026-11-29T23:59:13+00:00",
    "state": "new",
    "first": true
   },
   {
    "repo": "X_eTaL-demos",
    "id": "D19",
-   "date": "2026-12-03T00:47:14Z",
+   "date": "2026-12-03T00:47:14+00:00",
    "state": "planned",
    "first": false
   },
   {
    "repo": "X_eTaL-demos",
    "id": "D19",
-   "date": "2026-12-03T01:09:17Z",
+   "date": "2026-12-03T01:09:17+00:00",
    "state": "landed",
    "first": false
   },
   {
    "repo": "X_eTaL-libraries",
    "id": "X23",
-   "date": "2026-12-03T18:04:39Z",
+   "date": "2026-12-03T18:04:39+00:00",
    "state": "landed",
    "first": true
   },
   {
    "repo": "X_eTaL-games",
    "id": "G12",
-   "date": "2026-12-04T04:12:02Z",
+   "date": "2026-12-04T04:12:02+00:00",
    "state": "landed",
    "first": false
   },
   {
    "repo": "X_eTaL-fpga",
    "id": "F6",
-   "date": "2026-12-04T04:12:02Z",
+   "date": "2026-12-04T04:12:02+00:00",
    "state": "landed",
    "first": false
   },
   {
    "repo": "X_eTaL-data-structures",
    "id": "DS3",
-   "date": "2026-12-04T22:19:36Z",
+   "date": "2026-12-04T22:19:36+00:00",
    "state": "landed",
    "first": false
   },
   {
    "repo": "X_eTaL-algorithms",
    "id": "AL1",
-   "date": "2026-12-04T22:19:36Z",
+   "date": "2026-12-04T22:19:36+00:00",
    "state": "landed",
    "first": false
   },
   {
    "repo": "X_eTaL-extensions",
    "id": "E11",
-   "date": "2026-12-05T17:16:59Z",
+   "date": "2026-12-05T17:16:59+00:00",
    "state": "landed",
    "first": false
   },
   {
    "repo": "X_eTaL-data-structures",
    "id": "DS4",
-   "date": "2026-12-05T17:16:59Z",
+   "date": "2026-12-05T17:16:59+00:00",
    "state": "landed",
    "first": false
   },
   {
    "repo": "X_eTaL-ML",
    "id": "M21",
-   "date": "2026-12-08T20:45:23Z",
+   "date": "2026-12-08T20:45:23+00:00",
    "state": "landed",
    "first": true
   },

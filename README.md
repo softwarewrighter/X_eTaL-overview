@@ -13,6 +13,7 @@ next. It also queues the decisions only the user can make.
 
 | Page | What it shows |
 | ---- | ------------- |
+| [docs/asks.md](docs/asks.md) | The asks ledger: every ask's stage (asked, planned, implemented, closed, declined) and your verdict (approved, declined, declined by your policy, your call), with the policy that keeps the language small |
 | [docs/status.md](docs/status.md) | Every open ask, 🔴 blocked · 🟡 in progress · 🟢 completed · 🔵 declined, by the repository asked; who asks whom; where an asker's file and X_eTaL's ledger disagree |
 | [docs/features.md](docs/features.md) | The asks grouped into features, each planned, in progress or finished |
 | [docs/decisions.md](docs/decisions.md) | Questions for the user, with context, options and a recommendation |
@@ -27,14 +28,17 @@ next. It also queues the decisions only the user can make.
 ```bash
 uv venv
 .venv/bin/python scripts/discover.py  # repositories missing from repos.toml
-scripts/mirror.sh      # bare mirrors of every repo, from GitHub
+scripts/mirror.sh      # bare mirrors of every repo, from GitHub (SSH)
+MIRROR_URL=https://github.com/ scripts/mirror.sh   # the same over HTTPS
 .venv/bin/python scripts/collect.py   # data/snapshot.json, data/history.json
 .venv/bin/python scripts/report.py    # docs/
 ```
 
 The pages are generated. To change them, edit `repos.toml` (the
 repositories), `data/features.toml` (feature groups),
-`data/decisions.toml` (questions for the user), or the siblings' own
+`data/decisions.toml` (questions for the user), `data/asks.toml` (the
+user's verdict on asks, the policy, where each is coordinated), or the
+siblings' own
 asks files.
 
 ## License

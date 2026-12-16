@@ -28,7 +28,7 @@ Still listed in an asker's file. Once a completed ask's workaround is gone at th
 | 🔵 | X_eTaL-ML | X_eTaL-fine-tuning | `FM9` |  |  | not planned | 2026-11-05 |  |
 | 🔵 | reasoning-from-scratch | X_eTaL-libraries | `X6` | feature | Big integers or exact rationals (filed by X_eTaL-libraries with X_eTaL; declined for now, wish list after launch) | declined | 2026-12-11 |  |
 
-## 🟢 Completed (141)
+## 🟢 Completed (147)
 
 |  | Asker | Asked of | Id | Kind | Ask | Status | First seen | Check |
 |  | ----- | -------- | -- | ---- | --- | ------ | ---------- | ----- |
@@ -110,7 +110,9 @@ Still listed in an asker's file. Once a completed ask's workaround is gone at th
 | 🟢 | X_eTaL-libraries | X_eTaL | `X5` | bug | An empty Char vector is drawn with the numbers mark `~` (`d_isplay ""`, and the empty piece of `"," t:s_plit "a,,b"`); APL2 marks characters with a plain line | landed (d8b32e6) | 2026-10-02 |  |
 | 🟢 | X_eTaL-libraries | X_eTaL | `X9` | feature | `d_ecode` (and `e_ncode`) on Floats: APL's decode is Horner's rule for any numbers (`2.0 d_ecode 3 -2 1` is a type error today) | landed (512b3ee, v0.1.0: `d_ecode` is `Num a => a -> a -> a`, Horner on any numbers; upst… | 2026-10-03 | upstream ledger says partly landed: ledger stale? |
 | 🟢 | X_eTaL-tensors | X_eTaL | `T2` | feature | `r_ankOf t`, the number of axes (`t_ally s_hape t`): X_eTaL's `r_ank` became the rank form (`k 'f r_ank x`, step 148), so Tensor's export of that name would sh… | landed at 63421ce (X_eTaL step 274; decided as B30, step 219; not built at 0249529 nor at… | 2026-11-29 |  |
+| 🟢 | X_eTaL-tensors | X_eTaL | `T3` | bug | A guard whose value is a tuple, with an error (`[]S_IGNAL`, `p_anic<`) on another branch, types every part of the tuple `Never`: `u:g_ := { a b -> 1 = 1 ? (a,… | landed at d02110b (X_eTaL step 275, D246; new at 0249529: the Never type, step 199, T11,… | 2026-11-29 |  |
 | 🟢 | X_eTaL-tensors | X_eTaL | `T4` | feature | A rounding built-in: at bcdd353 `r_ound 2.5` was `error[unknown-builtin]`; `f_loor` and `c_eiling` existed. Quantization rounds to the nearest integer, and ML… | landed at 63421ce (X_eTaL step 274; found at bcdd353) | 2026-11-29 |  |
+| 🟢 | X_eTaL-tensors | X_eTaL | `T5` | feature | The live demo's notebook (`xetal-play`'s `notebook_to`, `Interactive::notebook`) hands each statement's source and output but not the top-level bindings it mad… | landed at d02110b (X_eTaL step 276, D247; found at bcdd353) | 2026-11-30 |  |
 | 🟢 | X_eTaL-video | X_eTaL | `#3` | bug | A code string standing alone was not parsed: `t_ally c"1 + (2"` ran and gave 6, though a code string is declared to hold X_eTaL (ST5). Landed in X_eTaL step 22… | landed | 2026-11-28 |  |
 | 🟢 | X_eTaL-microservices | X_eTaL-FBP | `#1` | interface | A first library to pin: at 1ebd5bf (2026-11-24) X_eTaL-FBP held only its research. Landed: Connections (bde3435), pinned here at 45af750 (2026-11-27). Networks… | landed | 2026-11-25 |  |
 | 🟢 | X_eTaL-microservices | X_eTaL-FBP | `#3` | interface | The network as data: processes, ports and connections readable as tables (process, component; connection: from process, from port, to process, to port, capacit… | landed | 2026-11-25 |  |
@@ -143,6 +145,7 @@ Still listed in an asker's file. Once a completed ask's workaround is gone at th
 | 🟢 | evolving-game | X_eTaL-extensions | `#7` | feature | The look, terrain: `terrain(name, nums(corners, 3), ints(triangles, 3), nums(colors, 3))`, a mesh the program worked out (smooth ground from the map's heights)… | landed | 2026-11-16 |  |
 | 🟢 | evolving-game | X_eTaL-extensions | `#8` | feature | The look, materials: a piece's `.glb` drawn with the materials it carries (base color, roughness and normal textures), not recolored; and in `Bpy.xtl`, a way t… | landed | 2026-11-16 |  |
 | 🟢 | evolving-game | X_eTaL-extensions | `#9` | feature | The look, water: `water(nums(corners, 3), ints(triangles, 3), flow, color)`: a surface that moves along its flow and reflects the sky, foam where it meets othe… | landed | 2026-11-16 |  |
+| 🟢 | try-sculta | X_eTaL-extensions | `E2` |  | move the X_eTaL pin past `d_ata<` | done without being filed: X_eTaL c8b09e7a since 7263c7d7 | 2026-12-09 |  |
 | 🟢 | X_eTaL-ML | X_eTaL-fine-tuning | `FM1` |  |  | landed (step fine-tuning-asks) | 2026-11-05 |  |
 | 🟢 | X_eTaL-ML | X_eTaL-fine-tuning | `FM13` |  |  | landed (step hc-lib, 2026-11-25) | 2026-11-25 |  |
 | 🟢 | X_eTaL-ML | X_eTaL-fine-tuning | `FM2` |  |  | landed (step fine-tuning-asks) | 2026-11-05 |  |
@@ -170,6 +173,9 @@ Still listed in an asker's file. Once a completed ask's workaround is gone at th
 | 🟢 | X_eTaL-microservices | X_eTaL-libraries | `L2` | bug | L2. Strings' `p_adRight` (and `p_adLeft`) on an empty text: at c7e812e `3 t:p_adRight ""` stops with error[empty] (`(n m_ax t_ally t) t_ake t` takes from an em… | landed | 2026-11-28 |  |
 | 🟢 | X_eTaL-ML | X_eTaL-manifolds | `GM1` |  |  | landed (step manifolds-asks) | 2026-11-06 |  |
 | 🟢 | X_eTaL-ML | X_eTaL-manifolds | `GM3` |  |  | landed (step manifolds-asks) | 2026-11-06 |  |
+| 🟢 | X_eTaL-ML | reasoning | `RM1` |  |  | landed (step rm-attention, 2026-12-15) | 2026-12-14 |  |
+| 🟢 | X_eTaL-ML | reasoning | `RM2` |  |  | landed (step rm-attention, 2026-12-15) | 2026-12-14 |  |
+| 🟢 | X_eTaL-ML | reasoning | `RM3` |  |  | landed (step rm-attention, 2026-12-15) | 2026-12-14 |  |
 | 🟢 | X_eTaL-ML | reasoning | `RM4` |  |  | landed (step rm-norm-sample, 2026-12-14) | 2026-12-14 |  |
 | 🟢 | X_eTaL-ML | reasoning | `RM5` |  |  | landed (step rm-kl, 2026-12-14) | 2026-12-14 |  |
 | 🟢 | X_eTaL-ML | reasoning | `RM6` |  |  | landed (step rm-norm-sample, 2026-12-14) | 2026-12-14 |  |

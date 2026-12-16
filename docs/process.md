@@ -33,7 +33,22 @@ sibling; X_eTaL's own inbound ledger (`docs/asks.toml`) is the model.
   | 🔵 | declined | declined (with the reason), dropped, redirected to Y |
   | ⚪ | no status | anything else: fix it |
 
-## 2. Before asking for a language change: the extension ladder
+## 2. Policy P-SMALL: keep the language small
+
+The user, 2026-12-16: "I want to keep X_eTaL, the language,
+small/simple, and fix things in libraries and/or macros and/or dynamic
+C-ABI extensions (in Rust). (e.g., I do not want to add more data
+types, or more advanced typing features yet)"
+
+So: no new data types and no more advanced typing in X_eTaL for now. A
+new built-in, syntax or notation in X_eTaL needs the user's approval.
+Bugs, speed (a runtime change with no new syntax or type), diagnostics,
+docs and tooling are within the policy and need no decision. The
+overview records the policy and applies it in `data/asks.toml`: an ask
+it declines is marked `policy-declined`, with the library, macro or
+extension that meets the need; the user may overturn any entry.
+
+## 2a. Before asking for a language change: the extension ladder
 
 The base language stays small: few data types, few built-ins. An agent
 climbs this ladder and asks at the lowest rung that works, saying in
@@ -62,7 +77,28 @@ file under a new id and marks the old one `redirected to <repo> <id>`.
 The overview flags asks an upstream declined that the asker still
 calls open (docs/status.md, Disagreements).
 
-## 4. The loop
+## 4. Stages and verdicts in the overview
+
+The overview keeps the overall status of every ask (decision D-HUB):
+[asks.md](asks.md), generated from the askers' files, X_eTaL's
+`docs/asks.toml` and this repository's `data/asks.toml`.
+
+| Stage | When |
+| ----- | ---- |
+| asked | filed, not yet planned upstream |
+| planned | taken: a saga step or queued saga names it, or it is in progress |
+| implemented | landed upstream, not yet verified by the asker at its pin |
+| closed | the asker re-pinned, re-ran its gates and marked it landed |
+| declined | declined by the user, a policy of the user's, or the upstream |
+
+The stage is never written by hand: it follows the asker's file and
+the upstream's ledger. The verdict is the user's and is written in
+`data/asks.toml`: approved, declined, policy-declined, your call (a
+decision in `data/decisions.toml` waits), or nothing (within policy:
+the upstream's agent plans it). An agent never records an approval or a
+decline the user did not give.
+
+## 5. The loop
 
 1. **Ask**: the asker adds a row (🔴 not yet taken).
 2. **Take**: the upstream plans it (a saga step, or a queued saga under
@@ -78,7 +114,7 @@ calls open (docs/status.md, Disagreements).
    of the asks file after a release; the overview's history is rebuilt
    from git either way.
 
-## 5. Decisions for the user
+## 6. Decisions for the user
 
 A question only the user can answer (a language choice, a scope or
 policy call) goes into this repository's `data/decisions.toml` with
@@ -86,7 +122,7 @@ context, options and a recommendation, and the ask or step that waits
 names its id. The user answers there (or in a session); the agent
 records the answer where it governs.
 
-## 6. What this repository does
+## 7. What this repository does
 
 - `scripts/discover.py` finds repositories that belong in `repos.toml`
   and are missing, looking at every branch on GitHub.
@@ -95,8 +131,8 @@ records the answer where it governs.
 - `scripts/collect.py` reads every asks file, pin, saga and CHANGES.md,
   now and through git history, into `data/snapshot.json` and
   `data/history.json`.
-- `scripts/report.py` writes the pages: status, finished, history,
-  repositories, features, decisions, and one action page per
-  repository.
+- `scripts/report.py` writes the pages: the asks ledger, status,
+  finished, history, repositories, features, decisions, and one action
+  page per repository.
 - An agent starting work in a sibling reads `docs/actions/<repo>.md`
   here first.

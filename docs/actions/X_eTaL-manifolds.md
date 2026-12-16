@@ -8,11 +8,11 @@ manifold studies on X_eTaL-ML. Head: f373315 2026-12-13 chore: saga topology-and
 ## As an asker
 
 - **Re-pin X_eTaL-libraries** (`XETAL_LIBRARIES_COMMIT` is 51 commits behind, pinned 2026-11-06); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL-ML** (`XETAL_ML_COMMIT` is 91 commits behind, pinned 2026-11-29); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL-ML** (`XETAL_ML_COMMIT` is 94 commits behind, pinned 2026-11-29); then re-run the gates and drop the workarounds.
 
 ## Asked of X_eTaL-manifolds: 1 open
 
-No inbound ledger here: take each ask into docs/plan.md (or a queued saga), then the asker marks it taken.
+The overview's [asks ledger](../asks.md) is the inbound record (decision D-HUB): take each ask into docs/plan.md (a saga step or a queued saga), or decline it with a reason; the asker then marks it taken or declined.
 
 |  | Asker | Id | Kind | Ask | Status | First seen |
 |  | ----- | -- | ---- | --- | ------ | ---------- |

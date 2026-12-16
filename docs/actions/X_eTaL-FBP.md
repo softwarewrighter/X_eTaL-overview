@@ -14,7 +14,7 @@ flow-based programming. Head: 62795a7 2026-12-06 chore: complete Saga 2 step 5 (
 
 ## Asked of X_eTaL-FBP: 4 open
 
-No inbound ledger here: take each ask into docs/plan.md (or a queued saga), then the asker marks it taken.
+The overview's [asks ledger](../asks.md) is the inbound record (decision D-HUB): take each ask into docs/plan.md (a saga step or a queued saga), or decline it with a reason; the asker then marks it taken or declined.
 
 |  | Asker | Id | Kind | Ask | Status | First seen |
 |  | ----- | -- | ---- | --- | ------ | ---------- |

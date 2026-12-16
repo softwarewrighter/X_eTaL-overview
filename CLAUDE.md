@@ -378,17 +378,25 @@ upstream; this repository is the coordination hub. Read
   learns what to do. If the user asks for a change in a sibling, do it
   in that repository's own session and process.
 - **Generated pages are not edited by hand.** `docs/status.md`,
-  `finished.md`, `history.md`, `repos.md`, `features.md`, `decisions.md`
+  `finished.md`, `history.md`, `repos.md`, `features.md`, `decisions.md`,
+  `asks.md`
   and `docs/actions/` come from `scripts/report.py`. Edit the inputs:
-  `repos.toml`, `data/features.toml`, `data/decisions.toml`.
+  `repos.toml`, `data/features.toml`, `data/decisions.toml`,
+  `data/asks.toml`.
 - **Refresh before a judgment**: `.venv/bin/python scripts/discover.py`
   (repositories missing from `repos.toml`), `scripts/mirror.sh`, then
   `.venv/bin/python scripts/collect.py` and `scripts/report.py`. Commit
   `data/*.json` with the pages so the record matches what was read.
 - **Keep the base language small.** When triaging, apply the extension
-  ladder (docs/process.md section 2). Recommend declining or redirecting
+  ladder (docs/process.md section 2a) and the user's policy P-SMALL
+  (section 2: no new data types or advanced typing). Recommend declining or redirecting
   a language ask that a library, macro or Rust extension can meet, and
   say which.
+- **The asks ledger** is `data/asks.toml` (the user's verdicts, the
+  policy, where each ask is coordinated); `docs/asks.md` shows every
+  ask's stage and verdict. Never write `approved` or `declined` without
+  the user's words; `policy-declined` cites P-SMALL and says where the
+  need is met instead.
 - **Decisions belong to the user.** A question you cannot settle goes
   into `data/decisions.toml` (context, options, recommendation). Never
   record an answer the user did not give.

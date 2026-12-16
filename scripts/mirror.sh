@@ -5,10 +5,13 @@
 # weights) are left out; every markdown and pin file is small enough to come.
 #   scripts/mirror.sh            # clone missing, fetch the rest
 #   scripts/mirror.sh NAME...    # only these
+#   MIRROR_URL=https://github.com/ scripts/mirror.sh   # over HTTPS (a cloud
+#                                # session has no SSH key; public repositories only)
 set -euo pipefail
 cd "$(dirname "$0")/.."
 mkdir -p .cache/mirrors
 want=("$@")
+url=${MIRROR_URL:-git@github.com:}
 .venv/bin/python - <<'PY' > .cache/repos.tsv
 import tomllib
 for r in tomllib.load(open("repos.toml", "rb"))["repo"]:
@@ -20,7 +23,7 @@ fetch_one() {
     if [ -d "$dir" ]; then
         git -C "$dir" fetch -q --prune origin '+refs/heads/*:refs/heads/*' || echo "WARN fetch failed: $name" >&2
     else
-        git clone -q --bare --filter=blob:limit=1m "git@github.com:$gh.git" "$dir" || echo "WARN clone failed: $name" >&2
+        git clone -q --bare --filter=blob:limit=1m "$url$gh.git" "$dir" || echo "WARN clone failed: $name" >&2
     fi
     # the collector reads HEAD: point it at the branch repos.toml names
     if [ -n "$branch" ] && [ -d "$dir" ]; then git -C "$dir" symbolic-ref HEAD "refs/heads/$branch"; fi

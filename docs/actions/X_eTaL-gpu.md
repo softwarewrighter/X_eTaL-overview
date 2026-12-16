@@ -10,15 +10,16 @@ GPU acceleration. Head: 9766314 2026-12-03 build: pin Rust in rust-toolchain.tom
 - **Re-pin X_eTaL** (`XETAL_COMMIT` is 234 commits behind, pinned 2026-11-29): unblocks G14; then re-run the gates and drop the workarounds.
 - **Re-pin X_eTaL-extensions** (`XETAL_EXTENSIONS_COMMIT` is 273 commits behind, pinned 2026-10-12); then re-run the gates and drop the workarounds.
 - **Re-pin X_eTaL-libraries** (`XETAL_LIBRARIES_COMMIT` is 35 commits behind, pinned 2026-11-06); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL-ML** (`XETAL_ML_COMMIT` is 235 commits behind, pinned 2026-10-13); then re-run the gates and drop the workarounds.
-- `G1` (X_eTaL): upstream says new. Ask: **An accelerator IR in X_eTaL** (`components/accel/xetal-accel-ir`, research7 section 2 and "What belongs in XIR"): a t…
-- `G2` (X_eTaL): upstream says new. Ask: **Core to accelerator IR lowering** (`xetal-accel-lower`, research7 "accelerator extraction"): given a typed Core progr…
+- **Re-pin X_eTaL-ML** (`XETAL_ML_COMMIT` is 238 commits behind, pinned 2026-10-13); then re-run the gates and drop the workarounds.
+- `G1` (X_eTaL): declined by your policy (P-SMALL): An accelerator IR inside X_eTaL grows the core (decision D-ACCEL, answered by this policy). Mark it declined; meet it by: A shared extension crate (today X_eTaL-gpu's components/xir), fed by G4's stable Core dump and G11's source-to-Core crate API, which stay asks of X_eTaL.
+- `G2` (X_eTaL): declined by your policy (P-SMALL): Lowering Core to the accelerator IR inside X_eTaL grows the core (D-ACCEL). Mark it declined; meet it by: X_eTaL-gpu's components/lower, shared with X_eTaL-fpga, over G4 and G11.
+- `G9` (X_eTaL): declined by your policy (P-SMALL): Tuples in the lowering follow G1 and G2 out of X_eTaL. Mark it declined; meet it by: X_eTaL-gpu's lowering.
 - `G7` (X_eTaL): upstream says planned. Ask: **Fold orders specified** (found 2026-10-07): `r_/` and `'+ '* i_nner` fold from the right, and `'+ r_/_12` of a matrix…
 - `G14` (X_eTaL): landed upstream: re-pin, re-run gates, close the ask.
 
-## Asked of X_eTaL-gpu: 14 open
+## Asked of X_eTaL-gpu: 15 open
 
-No inbound ledger here: take each ask into docs/plan.md (or a queued saga), then the asker marks it taken.
+The overview's [asks ledger](../asks.md) is the inbound record (decision D-HUB): take each ask into docs/plan.md (a saga step or a queued saga), or decline it with a reason; the asker then marks it taken or declined.
 
 |  | Asker | Id | Kind | Ask | Status | First seen |
 |  | ----- | -- | ---- | --- | ------ | ---------- |
@@ -30,6 +31,7 @@ No inbound ledger here: take each ask into docs/plan.md (or a queued saga), then
 | 🔴 | X_eTaL-shaders | `GP6` | feature | source lines from `lower_function`: every value it makes is recorded as "the accelerated function", and a refusal has no line | not yet taken | 2026-12-15 |
 | 🔴 | X_eTaL-shaders | `GP7` | feature | a WGSL compute backend for XIR, on a wgpu device the caller gives | not yet taken (supports X_eTaL-extensions' E12) | 2026-12-15 |
 | 🔴 | X_eTaL-shaders | `GP8` | feature | `lower_function` told which file its text is from (and which libraries to search), as `xetal_program::load_with` is. Today it loads under the name `gp:a_ccel<`… | not yet taken | 2026-12-15 |
+| 🔴 | X_eTaL-shaders | `GP9` | bug | an Int known from a shape does not mix with a Float: `{ x -> x * t_ally x }` on Floats lowers (the Int becomes a Float constant), where the evaluator says `typ… | not yet taken | 2026-12-15 |
 | 🟡 | X_eTaL-ML | `GA1` |  | Pin X_eTaL-ML (an `XETAL_ML_COMMIT`, as this repo pins X_eTaL) and run its batch models from it: their programs, `data/` weights and expected outputs, the same… | in progress there (saga gpu-models: ml-bench and world-model done 2026-10-12 on the M1 Ma… | 2026-10-12 |
 | 🟡 | X_eTaL-ML | `GA4` |  | A newer X_eTaL inside `xetal-x` than v0.1.0: our libraries use `h:` helpers (NN) and tuples (Optim, the training state), which v0.1.0 lacks, so they cannot run… | filed there (X-1) | 2026-10-12 |
 | 🟡 | X_eTaL-ML | `GA5` |  | Arrays across the bridge in binary, not as text: X_eTaL-gpu measured 401 ms for a million Floats out and back | filed there (G8, G5); the input half landed in X_eTaL-gpu 2026-10-12 (binary file binding… | 2026-10-12 |

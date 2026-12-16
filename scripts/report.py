@@ -4,9 +4,9 @@
     .venv/bin/python scripts/report.py
 
 Writes docs/status.md, docs/finished.md, docs/history.md, docs/repos.md,
-docs/features.md, docs/decisions.md and docs/actions/<repo>.md. Every page
-is generated: edit data/features.toml, data/decisions.toml, repos.toml or
-the siblings' asks files, never the pages.
+docs/features.md, docs/decisions.md, docs/asks.md and docs/actions/<repo>.md.
+Every page is generated: edit data/features.toml, data/decisions.toml,
+data/asks.toml, repos.toml or the siblings' asks files, never the pages.
 """
 import collections
 import datetime as dt
@@ -34,6 +34,9 @@ def load():
     hist = json.loads(hp.read_text()) if hp.exists() else {"events": [], "pins": [], "ledger": []}
     feats = tomllib.load(open(ROOT / "data/features.toml", "rb"))
     decs = tomllib.load(open(ROOT / "data/decisions.toml", "rb"))
+    ledger = tomllib.load(open(ROOT / "data/asks.toml", "rb"))
+    snap["policies"] = ledger.get("policy", [])
+    snap["verdicts"] = ledger.get("ask", [])
     return snap, hist, feats, decs
 
 
@@ -330,6 +333,159 @@ def features_page(snap, feats, seen):
     return "\n".join(out)
 
 
+STAGES = [("asked", "📝", "asked, not yet planned"),
+          ("planned", "📅", "planned or in progress"),
+          ("implemented", "🔧", "implemented upstream, not yet verified by the asker"),
+          ("closed", "✅", "closed: the asker verified it at its pin"),
+          ("declined", "⛔", "declined (by the user, a policy of the user's, or the upstream)")]
+STAGE_MARK = {k: m for k, m, _ in STAGES}
+VERDICT_WORD = {"approved": "approved by you", "declined": "declined by you",
+                "policy-declined": "declined by your policy", "your-call": "your call",
+                "": "within policy"}
+
+
+def attach_verdicts(snap):
+    """Join data/asks.toml to the asks; return the entries that name no ask."""
+    by = {(a["repo"], a["target"], a["id"]): a for a in snap["asks"]}
+    stray = []
+    for v in snap["verdicts"]:
+        k = (v["asker"], v.get("target", "X_eTaL"), v["id"])
+        if k in by:
+            by[k]["verdict"] = v
+        else:
+            stray.append(v)
+    return stray
+
+
+def verdict_of(a):
+    return (a.get("verdict") or {}).get("verdict", "")
+
+
+def stage(a):
+    """Where an ask stands, from the asker's file, the upstream ledger and the verdict."""
+    led = a.get("ledger")
+    ls = led["state"] if led else ""
+    if verdict_of(a) in ("declined", "policy-declined") or a["bucket"] == "declined":
+        return "declined"
+    if a["bucket"] == "landed":
+        return "implemented" if "repin" in a["flags"] else "closed"
+    if ls == "landed":
+        return "implemented"
+    if ls == "declined":
+        return "declined"
+    if a["bucket"] == "progress" or ls in ("planned", "partly landed"):
+        return "planned"
+    return "asked"
+
+
+def where(a):
+    v = a.get("verdict") or {}
+    led = a.get("ledger")
+    bits = [v["plan"]] if v.get("plan") else []
+    if led:
+        bits.append(f'X_eTaL ledger {led["id"]}: {led["state"]}')
+    return "; ".join(bits)
+
+
+def asks_page(snap, seen, decs, stray):
+    asks = [a for a in snap["asks"] if a["bucket"] != "offer"]
+    out = ["# The asks ledger: every ask, its stage and your verdict\n", GEN,
+           "Every ask a repository of the X_eTaL family files of another, read from the askers' "
+           "files and X_eTaL's `docs/asks.toml` (the stage), joined with `data/asks.toml` here "
+           "(the user's verdict, the reason, where the work is coordinated). Edit "
+           "`data/asks.toml` to approve or decline an ask; the stage follows the askers and "
+           "upstreams. How asks move is in [process.md](process.md).\n"]
+    out.append("## The policy\n")
+    for p in snap["policies"]:
+        out.append(f'**{p["id"]}** ({p["by"]}, {p["said"]}): "{esc(p["words"])}"\n\n'
+                   f'Rule: {esc(p["rule"])}\n')
+    out.append("## Stages\n")
+    out.append(table([[m, w] for _, m, w in STAGES], ["", "Stage"]))
+    out.append("Verdicts: **approved by you**, **declined by you**, **declined by your policy** "
+               "(cites P-SMALL and where the need is met instead), **your call** (a decision waits "
+               "for you), **within policy** (no decision needed: a bug, speed, docs, tooling, or "
+               "work in a library, macro or extension; the upstream's agent plans it).\n")
+    out.append("## Totals\n")
+    vs = ["approved", "declined", "policy-declined", "your-call", ""]
+    cnt = collections.Counter((stage(a), verdict_of(a)) for a in asks)
+    rows = []
+    for k, m, w in STAGES:
+        rows.append([f"{m} {k}"] + [str(cnt[(k, v)] or "") for v in vs] + [str(sum(cnt[(k, v)] for v in vs))])
+    rows.append(["all"] + [str(sum(cnt[(k, v)] for k, _, _ in STAGES) or "") for v in vs] + [str(len(asks))])
+    out.append(table(rows, ["Stage"] + [VERDICT_WORD[v] for v in vs] + ["Total"]))
+
+    def rows_of(sel, cols):
+        r = []
+        for a in sel:
+            v = a.get("verdict") or {}
+            cells = {"stage": STAGE_MARK[stage(a)] + " " + stage(a), "asker": a["repo"], "target": a["target"],
+                     "id": f'`{a["id"]}`', "ask": esc(a["ask"], 150), "status": esc(a["status"], 70),
+                     "verdict": VERDICT_WORD[verdict_of(a)], "by": esc(v.get("by", "")),
+                     "reason": esc(v.get("reason", ""), 160), "instead": esc(v.get("instead", ""), 140),
+                     "where": esc(where(a), 90), "seen": seen.get(key(a), "")}
+            r.append([cells[c] for c in cols])
+        return r
+
+    order = lambda a: (a["target"], a["repo"], a["id"])  # noqa: E731
+    mine = sorted([a for a in asks if verdict_of(a) == "your-call"], key=order)
+    opn = [d for d in decs.get("decision", []) if d.get("state", "open") == "open"]
+    out.append(f"## Your call ({len(mine)} asks, {len(opn)} open decisions)\n")
+    out.append("Asks that wait for your verdict, and the open questions in [decisions.md](decisions.md):\n")
+    out.append(table(rows_of(mine, ["stage", "asker", "target", "id", "ask", "by", "reason"]),
+                     ["Stage", "Asker", "Asked of", "Id", "Ask", "Decision", "Why it is yours"]))
+    out.append(table([[f'[{d["id"]}](decisions.md#{d["id"].lower()})', d.get("priority", ""),
+                       esc(d["question"], 150), esc(d.get("blocks", ""), 80)] for d in opn],
+                     ["Decision", "Priority", "Question", "Blocks"]))
+
+    sel = sorted([a for a in asks if verdict_of(a) == "approved"], key=order)
+    out.append(f"## Approved by you ({len(sel)})\n")
+    out.append(table(rows_of(sel, ["stage", "asker", "target", "id", "ask", "by", "where"]),
+                     ["Stage", "Asker", "Asked of", "Id", "Ask", "Approved", "Where"]))
+
+    sel = sorted([a for a in asks if verdict_of(a) in ("declined", "policy-declined")], key=order)
+    out.append(f"## Declined by you or your policy ({len(sel)})\n")
+    out.append("The asker marks each declined (with this reason) and keeps or adopts the answer in "
+               "the last column; the upstream does not take it.\n")
+    out.append(table(rows_of(sel, ["asker", "target", "id", "ask", "status", "by", "reason", "instead"]),
+                     ["Asker", "Asked of", "Id", "Ask", "Asker's status", "By", "Reason", "Met instead by"]))
+
+    sel = sorted([a for a in asks if stage(a) == "declined" and not verdict_of(a)], key=order)
+    out.append(f"## Declined upstream or withdrawn ({len(sel)})\n")
+    out.append(table(rows_of(sel, ["asker", "target", "id", "ask", "status", "where"]),
+                     ["Asker", "Asked of", "Id", "Ask", "Asker's status", "Upstream"]))
+
+    sel = sorted([a for a in asks if stage(a) == "implemented"], key=lambda a: (a["repo"], a["target"], a["id"]))
+    out.append(f"## Implemented, not yet verified ({len(sel)})\n")
+    out.append("Landed upstream; the asker re-pins, re-runs its gates, drops the workaround and "
+               "marks the ask landed with the commit. Grouped by asker, who has to act.\n")
+    out.append(table(rows_of(sel, ["asker", "target", "id", "ask", "status", "verdict", "where"]),
+                     ["Asker", "Asked of", "Id", "Ask", "Asker's status", "Verdict", "Upstream"]))
+
+    for st, title, note in (
+            ("asked", "Asked, not yet planned", "Grouped by the repository asked, which has to plan "
+             "each one (a saga step or a queued saga) or decline it with a reason."),
+            ("planned", "Planned or in progress", "Grouped by the repository doing the work.")):
+        sel = sorted([a for a in asks if stage(a) == st and verdict_of(a) not in ("declined", "policy-declined")], key=order)
+        out.append(f"## {title} ({len(sel)})\n")
+        out.append(note + "\n")
+        by_t = collections.defaultdict(list)
+        for a in sel:
+            by_t[a["target"]].append(a)
+        for t in sorted(by_t):
+            out.append(f"### Asked of {t} ({len(by_t[t])})\n")
+            out.append(table(rows_of(by_t[t], ["asker", "id", "ask", "status", "verdict", "where", "seen"]),
+                             ["Asker", "Id", "Ask", "Asker's status", "Verdict", "Where", "First seen"]))
+
+    n = sum(stage(a) == "closed" for a in asks)
+    out.append(f"## Closed ({n})\n\nListed in [finished.md](finished.md).\n")
+    if stray:
+        out.append("## Entries in data/asks.toml that name no ask\n\nFix the asker, target or id "
+                   "(an ask renumbered or removed upstream):\n")
+        out.append(table([[v["asker"], v.get("target", "X_eTaL"), v["id"], v.get("verdict", "")] for v in stray],
+                         ["Asker", "Asked of", "Id", "Verdict"]))
+    return "\n".join(out)
+
+
 def decisions_page(decs):
     ds = decs.get("decision", [])
     out = ["# Decisions for the user\n", GEN,
@@ -378,11 +534,18 @@ def actions(snap, seen):
             elif lag and not lag.get("known"):
                 todo.append(f'- **Fix the pin** `{f}`: `{p["commit"]}` is not a commit of {p["target"]}\'s default branch.')
         for a in mine:
-            v = verdict(a)
+            v = "" if verdict_of(a) in ("declined", "policy-declined") else verdict(a)
             if v and not v.startswith("landed upstream"):
                 todo.append(f'- `{a["id"]}` ({a["target"]}): {v}. Ask: {esc(a["ask"], 120)}')
             elif v:
                 todo.append(f'- `{a["id"]}` ({a["target"]}): {v}.')
+            vd = verdict_of(a)
+            if vd in ("declined", "policy-declined") and a["bucket"] in OPEN:
+                vv = a["verdict"]
+                todo.append(f'- `{a["id"]}` ({a["target"]}): {VERDICT_WORD[vd]} ({vv.get("by", "")}): '
+                            f'{esc(vv.get("reason", ""))} Mark it declined; meet it by: {esc(vv.get("instead", "the workaround"))}')
+            elif vd == "your-call":
+                todo.append(f'- `{a["id"]}` ({a["target"]}): waits for the user ({a["verdict"].get("by", "")}); keep the workaround.')
             if a["bucket"] == "unknown":
                 todo.append(f'- `{a["id"]}` ({a["target"]}): state a status (open, taken, landed, declined).')
         for f in i.get("asks_files", []):
@@ -390,16 +553,29 @@ def actions(snap, seen):
                 todo.append(f"- `{f}`: no asks table read; use the common format (docs/process.md) or delete the file if nothing is asked.")
         if not i.get("changes"):
             todo.append("- Add a CHANGES.md (newest first, grouped by day), as X_eTaL keeps one.")
-        inbound = [a for a in asks if a["target"] == n and a["bucket"] in OPEN]
+        inbound = [a for a in asks if a["target"] == n and a["bucket"] in OPEN
+                   and verdict_of(a) not in ("declined", "policy-declined")]
+        refused = [a for a in asks if a["target"] == n and a["bucket"] in OPEN
+                   and verdict_of(a) in ("declined", "policy-declined")]
         body = [f"# {n}: what to do next\n", GEN, f'{i["about"]}. Head: {esc(i["head"])}.\n']
         body.append("## As an asker\n\n" + ("\n".join(todo) if todo else "Nothing to do.") + "\n")
         if inbound:
             body.append(f"## Asked of {n}: {len(inbound)} open\n")
             if n != "X_eTaL":
-                body.append("No inbound ledger here: take each ask into docs/plan.md (or a queued saga), "
-                            "then the asker marks it taken.\n")
+                body.append("The overview's [asks ledger](../asks.md) is the inbound record (decision D-HUB): "
+                            "take each ask into docs/plan.md (a saga step or a queued saga), or decline it with "
+                            "a reason; the asker then marks it taken or declined.\n")
+            waits = [a for a in inbound if verdict_of(a) == "your-call"]
+            if waits:
+                body.append("Waiting for the user's verdict, not to be taken yet: "
+                            + ", ".join(f'{a["repo"]} `{a["id"]}` ({a["verdict"].get("by", "")})' for a in waits) + ".\n")
             body.append(table(ask_rows(inbound, seen, with_target=False, with_verdict=False),
                               ["", "Asker", "Id", "Kind", "Ask", "Status", "First seen"]))
+        if refused:
+            body.append(f"## Asked of {n}, declined by the user or the user's policy: do not take ({len(refused)})\n")
+            body.append(table([[a["repo"], f'`{a["id"]}`', esc(a["ask"], 120), esc(a["verdict"].get("by", "")),
+                                esc(a["verdict"].get("instead", ""), 120)] for a in refused],
+                              ["Asker", "Id", "Ask", "By", "Met instead by"]))
         pages[n] = ("\n".join(body), len(todo), len(inbound))
     return pages
 
@@ -407,6 +583,7 @@ def actions(snap, seen):
 def main():
     snap, hist, feats, decs = load()
     match_ledger(snap)
+    stray = attach_verdicts(snap)
     seen = first_seen(hist)
     (DOCS / "actions").mkdir(parents=True, exist_ok=True)
     (DOCS / "status.md").write_text(status_page(snap, seen))
@@ -415,6 +592,9 @@ def main():
     (DOCS / "repos.md").write_text(repos_page(snap))
     (DOCS / "features.md").write_text(features_page(snap, feats, seen))
     (DOCS / "decisions.md").write_text(decisions_page(decs))
+    (DOCS / "asks.md").write_text(asks_page(snap, seen, decs, stray))
+    if stray:
+        print(f"WARN data/asks.toml: {len(stray)} entries name no ask (see docs/asks.md)")
     pages = actions(snap, seen)
     idx = ["# Actions, repository by repository\n", GEN,
            "What each repository's agent should do at its next session: re-pins, asks files to "

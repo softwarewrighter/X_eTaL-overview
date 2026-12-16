@@ -9,16 +9,16 @@ general libraries (Strings, Format, Random, Bits, Matrix, Equations, ...). Head:
 
 - **Re-pin X_eTaL** (`XETAL_COMMIT` is 22 commits behind, pinned 2026-12-12): unblocks X16, X23; then re-run the gates and drop the workarounds.
 - `X3` (X_eTaL): upstream ledger says partly landed: ledger stale?. Ask: Stopping with an error of one's own (an `a_ssert`, or a `[]S_IGNAL`-like raise) and catching errors (`t_ry`)
-- `X6` (X_eTaL): declined upstream: record it, redirect, or argue again. Ask: Big whole numbers (or exact rationals): Ints overflow at 64 bits (`-1 t_ake n:f_ib 93` is `error[integer-overflow]`); o…
-- `X7` (X_eTaL): declined upstream: record it, redirect, or argue again. Ask: Matrix divide (APL's domino); transpose landed (`o_\`, vendored 8eb3de2)
-- `X8` (X_eTaL): declined upstream: record it, redirect, or argue again. Ask: Number formatting with width and precision (APL's dyadic format; on the upstream wish list)
+- `X6` (X_eTaL): declined by your policy (P-SMALL): Big integers and exact rationals are new data types. Mark it declined; meet it by: A library over Int digit vectors (X_eTaL-libraries Numbers), or a Rust extension if speed needs it.
+- `X7` (X_eTaL): declined by your policy (P-SMALL): Matrix divide (APL domino) as a built-in; X_eTaL declined it too. Mark it declined; meet it by: X_eTaL-libraries Matrix (Gauss-Jordan solve, already the workaround).
+- `X8` (X_eTaL): declined by your policy (P-SMALL): Dyadic format (width and precision) as a built-in; X_eTaL declined it for now. Mark it declined; meet it by: X_eTaL-libraries Format (builds the digits now).
 - `X9` (X_eTaL): upstream ledger says partly landed: ledger stale?. Ask: `d_ecode` (and `e_ncode`) on Floats: APL's decode is Horner's rule for any numbers (`2.0 d_ecode 3 -2 1` is a type erro…
 - `X16` (X_eTaL): landed upstream: re-pin, re-run gates, close the ask.
 - `X23` (X_eTaL): landed upstream: re-pin, re-run gates, close the ask.
 
 ## Asked of X_eTaL-libraries: 38 open
 
-No inbound ledger here: take each ask into docs/plan.md (or a queued saga), then the asker marks it taken.
+The overview's [asks ledger](../asks.md) is the inbound record (decision D-HUB): take each ask into docs/plan.md (a saga step or a queued saga), or decline it with a reason; the asker then marks it taken or declined.
 
 |  | Asker | Id | Kind | Ask | Status | First seen |
 |  | ----- | -- | ---- | --- | ------ | ---------- |

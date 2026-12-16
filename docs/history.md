@@ -14,8 +14,8 @@ xychart-beta
     title "Asks opened (bars) and completed (line) per week"
     x-axis ["09-28", "10-05", "10-12", "10-19", "10-26", "11-02", "11-09", "11-16", "11-23", "11-30", "12-07", "12-14"]
     y-axis "asks" 0 --> 69
-    bar [53, 55, 15, 16, 6, 42, 9, 21, 52, 25, 64, 21]
-    line [24, 15, 6, 1, 7, 9, 12, 18, 26, 10, 11, 1]
+    bar [53, 55, 15, 16, 6, 42, 9, 21, 52, 25, 64, 22]
+    line [24, 15, 6, 1, 7, 9, 12, 18, 26, 10, 11, 7]
 ```
 
 | Week of | Opened | 🟢 Completed | 🔵 Declined or removed | Open at the end |
@@ -31,14 +31,14 @@ xychart-beta
 | 2026-11-23 | 52 | 26 | 2 | 135 |
 | 2026-11-30 | 25 | 10 | 4 | 146 |
 | 2026-12-07 | 64 | 11 | 11 | 188 |
-| 2026-12-14 | 21 | 1 | 1 | 207 |
+| 2026-12-14 | 22 | 7 | 1 | 202 |
 
 ## By asker
 
 | Asker | First ask | Last change | Asks opened | Completed | Declined/removed |
 | ----- | --------- | ----------- | ----------- | --------- | ---------------- |
 | X_eTaL-FBP | 2026-11-25 | 2026-12-06 | 5 | 1 | 1 |
-| X_eTaL-ML | 2026-10-03 | 2026-12-14 | 65 | 25 | 10 |
+| X_eTaL-ML | 2026-10-03 | 2026-12-15 | 65 | 28 | 10 |
 | X_eTaL-RET | 2026-12-01 | 2026-12-08 | 6 | 0 | 0 |
 | X_eTaL-WSL | 2026-12-13 | 2026-12-13 | 3 | 0 | 0 |
 | X_eTaL-WSP | 2026-12-12 | 2026-12-13 | 2 | 1 | 0 |
@@ -56,12 +56,12 @@ xychart-beta
 | X_eTaL-libraries | 2026-10-02 | 2026-12-12 | 24 | 19 | 0 |
 | X_eTaL-manifolds | 2026-11-06 | 2026-12-10 | 20 | 3 | 0 |
 | X_eTaL-microservices | 2026-11-25 | 2026-12-05 | 15 | 5 | 3 |
-| X_eTaL-shaders | 2026-12-15 | 2026-12-15 | 14 | 0 | 0 |
-| X_eTaL-tensors | 2026-11-28 | 2026-12-14 | 9 | 2 | 1 |
+| X_eTaL-shaders | 2026-12-15 | 2026-12-15 | 15 | 0 | 0 |
+| X_eTaL-tensors | 2026-11-28 | 2026-12-15 | 9 | 4 | 1 |
 | X_eTaL-video | 2026-11-12 | 2026-12-04 | 4 | 3 | 0 |
 | evolving-game | 2026-11-15 | 2026-12-12 | 29 | 10 | 0 |
 | reasoning-from-scratch | 2026-12-11 | 2026-12-15 | 18 | 0 | 2 |
-| try-sculta | 2026-12-07 | 2026-12-11 | 20 | 4 | 10 |
+| try-sculta | 2026-12-07 | 2026-12-15 | 20 | 5 | 10 |
 
 ## Re-pins (moves of a *_COMMIT file)
 
@@ -115,7 +115,7 @@ xychart-beta
 | X_eTaL-shaders | X_eTaL-gpu | 1 | 2026-12-15 | 2026-12-15 |
 | X_eTaL-shaders | X_eTaL-graphics | 1 | 2026-12-15 | 2026-12-15 |
 | X_eTaL-shaders | X_eTaL-libraries | 1 | 2026-12-15 | 2026-12-15 |
-| X_eTaL-tensors | X_eTaL | 4 | 2026-11-28 | 2026-12-11 |
+| X_eTaL-tensors | X_eTaL | 5 | 2026-11-28 | 2026-12-15 |
 | X_eTaL-tensors | X_eTaL-libraries | 1 | 2026-11-28 | 2026-11-28 |
 | X_eTaL-video | X_eTaL | 8 | 2026-11-12 | 2026-12-05 |
 | console-3D | X_eTaL-extensions | 1 | 2026-11-01 | 2026-11-01 |
@@ -129,7 +129,7 @@ xychart-beta
 | reasoning-from-scratch | X_eTaL-ML | 1 | 2026-12-12 | 2026-12-12 |
 | reasoning-from-scratch | X_eTaL-data-structures | 1 | 2026-12-12 | 2026-12-12 |
 | reasoning-from-scratch | X_eTaL-libraries | 1 | 2026-12-12 | 2026-12-12 |
-| try-sculta | X_eTaL-extensions | 1 | 2026-12-08 | 2026-12-08 |
+| try-sculta | X_eTaL-extensions | 2 | 2026-12-08 | 2026-12-15 |
 | try-sculta | X_eTaL-libraries | 1 | 2026-12-07 | 2026-12-07 |
 | try-sculta | X_eTaL-tensors | 1 | 2026-12-09 | 2026-12-09 |
 
@@ -153,6 +153,13 @@ xychart-beta
 
 | Date |  | Asker | Asked of | Id | Became | Ask | Commit |
 | ---- |  | ----- | -------- | -- | ------ | --- | ------ |
+| 2026-12-15 | 🟢 | try-sculta | X_eTaL-extensions | `E2` | completed | move the X_eTaL pin past `d_ata<` | `f95c42e5` |
+| 2026-12-15 | 🔴 | X_eTaL-shaders | X_eTaL-gpu | `GP9` | opened | an Int known from a shape does not mix with a Float: `{ x -> x * t_ally x }` on Floats lo… | `19979186` |
+| 2026-12-15 | 🟢 | X_eTaL-ML | reasoning | `RM1` | completed |  | `037e884e` |
+| 2026-12-15 | 🟢 | X_eTaL-ML | reasoning | `RM2` | completed |  | `037e884e` |
+| 2026-12-15 | 🟢 | X_eTaL-ML | reasoning | `RM3` | completed |  | `037e884e` |
+| 2026-12-15 | 🟢 | X_eTaL-tensors | X_eTaL | `T3` | completed | A guard whose value is a tuple, with an error (`[]S_IGNAL`, `p_anic<`) on another branch,… | `a4414d1b` |
+| 2026-12-15 | 🟢 | X_eTaL-tensors | X_eTaL | `T5` | completed | The live demo's notebook (`xetal-play`'s `notebook_to`, `Interactive::notebook`) hands ea… | `a4414d1b` |
 | 2026-12-15 | 🔴 | X_eTaL-shaders | X_eTaL-gpu | `GP8` | opened | `lower_function` told which file its text is from (and which libraries to search), as `xe… | `0a4b82f4` |
 | 2026-12-15 | 🔴 | X_eTaL-shaders | X_eTaL | `X1` | opened | a promised crate API from source to Core: parse a program, load its libraries, give each… | `7276c7aa` |
 | 2026-12-15 | 🔴 | X_eTaL-shaders | X_eTaL-gpu | `GP1` | opened | `components/lower` and `components/xir` kept building on the X_eTaL that X_eTaL-graphics… | `7276c7aa` |
@@ -186,10 +193,3 @@ xychart-beta
 | 2026-12-12 | ⚫ | reasoning-from-scratch | X_eTaL-libraries | `RL1` | removed | (probe `absent-json`) A bounded JSON reader: objects, arrays, strings with escapes includ… | `72da30f7` |
 | 2026-12-12 | 🟢 | X_eTaL-WSP | X_eTaL-libraries | `L1` | completed | Random: `r:s_amples` (the counter API, order-free) at about 0.2 ms a draw; 4,000 draws ta… | `cef46f20` |
 | 2026-12-12 | 🟢 | X_eTaL-libraries | X_eTaL | `X24` | completed | Bitwise operations on whole Int arrays (and, or, xor, not, shifts): X_eTaL has none, so a… | `891e78ba` |
-| 2026-12-12 | 🔴 | X_eTaL-libraries | X_eTaL | `X24` | opened | Bitwise operations on whole Int arrays (and, or, xor, not, shifts): X_eTaL has none, so a… | `7eebdecc` |
-| 2026-12-12 | 🟢 | X_eTaL-extensions | X_eTaL | `E11` | completed | scalar selection copies the entire array, making a clock-by-clock replay quadratic in tra… | `7263c7d7` |
-| 2026-12-12 | 🔴 | evolving-game | X_eTaL-graphics | `#1` | opened | One X_eTaL: this repository uses its siblings only at commits on one X_eTaL (rule 11, pla… | `17e09e1d` |
-| 2026-12-12 | 🔴 | evolving-game | X_eTaL-graphics | `#2` | opened | An overlay from SVG: the game's flat picture (captions, panels, the mini map, the cards w… | `17e09e1d` |
-| 2026-12-12 | 🔴 | evolving-game | X_eTaL-graphics | `#3` | opened | Events for a game: `gx:n_ext!` gives `frame`, `key NAME`, `click left X Y`, `click right… | `17e09e1d` |
-| 2026-12-12 | 🔴 | evolving-game | X_eTaL-graphics | `#4` | opened | Textures from GLBs (X_eTaL-graphics' own step 5a): the castle's pieces carry baked base c… | `17e09e1d` |
-| 2026-12-12 | 🔴 | evolving-game | X_eTaL-graphics | `#5` | opened | Clips from GLBs: the walker walks, the banners sway and the cart's wheels turn by clips i… | `17e09e1d` |

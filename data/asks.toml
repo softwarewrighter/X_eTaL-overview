@@ -1,0 +1,275 @@
+# The overview's asks ledger: the user's verdict on asks, and where each is
+# coordinated. scripts/report.py joins it with what the askers' files and
+# X_eTaL's docs/asks.toml say (data/snapshot.json) and writes docs/asks.md
+# and the action pages.
+#
+# The stage of an ask (asked, planned, implemented, closed, declined) is
+# never written here: it comes from the asker's file and the upstream's
+# ledger, so it cannot drift from them. This file holds only what the user
+# decides and what an agent coordinating the work needs to remember:
+#
+#   verdict   approved         the user approved it (say where and when)
+#             declined         the user declined it (say why)
+#             policy-declined  a policy of the user's declines it (name the
+#                              policy and where the need is met instead)
+#             your-call        the user has to decide; name the decision
+#                              (data/decisions.toml) that asks the question
+#             (absent)         within policy: no decision is needed, the
+#                              upstream's agent takes it in its own plan
+#   by        who decided: "the user, DATE" or a policy id
+#   reason    why, in words the asker can act on
+#   instead   where the need is met instead (a library, macro, extension)
+#   plan      where the work is coordinated (a saga step, a queued saga)
+#   note      anything else the coordinator must remember
+#
+# An entry names the ask by asker, target (default X_eTaL) and id, as
+# docs/status.md shows them. An agent never writes `approved` or
+# `declined` without the user's words; `policy-declined` cites a policy
+# below, and the user may overturn it by changing the entry.
+
+[[policy]]
+id = "P-SMALL"
+said = "2026-12-16"
+by = "the user"
+words = """I want to keep X_eTaL, the language, small/simple, and fix things in libraries and/or macros and/or dynamic C-ABI extensions (in Rust). (e.g., I do not want to add more data types, or more advanced typing features yet)"""
+rule = """No new data types and no more advanced typing features in X_eTaL for now. A need is met, in this order, by an existing built-in or idiom, a library (.xtl), a macro library (.xtlm), or a dynamic C-ABI extension in Rust. Bugs, speed (a runtime change with no new syntax or type), diagnostics, docs and tooling stay within the policy. A new built-in, syntax or type in X_eTaL needs the user's approval (verdict your-call)."""
+
+# --- New data types and advanced typing: declined by P-SMALL --------------
+
+[[ask]]
+asker = "X_eTaL-libraries"
+id = "X6"
+verdict = "policy-declined"
+by = "P-SMALL"
+reason = "Big integers and exact rationals are new data types."
+instead = "A library over Int digit vectors (X_eTaL-libraries Numbers), or a Rust extension if speed needs it."
+
+[[ask]]
+asker = "reasoning-from-scratch"
+target = "X_eTaL-libraries"
+id = "X6"
+verdict = "policy-declined"
+by = "P-SMALL"
+reason = "A copy of X_eTaL-libraries' X6: big integers are a new data type."
+instead = "A library over Int digit vectors, as for X_eTaL-libraries' X6."
+
+[[ask]]
+asker = "X_eTaL-demos"
+id = "#10"
+verdict = "policy-declined"
+by = "P-SMALL"
+reason = "Complex numbers are a new data type (decision D-COMPLEX, answered by this policy)."
+instead = "Two Float planes, as the demos do now; a Complex library over pairs of planes if a second asker appears."
+
+[[ask]]
+asker = "X_eTaL-fpga"
+id = "F3"
+verdict = "policy-declined"
+by = "P-SMALL"
+reason = "Sized integer types and static shapes are new types and advanced typing."
+instead = "Widths written in the program through libs/Fixed (plan A3), and shapes checked by the lowering, not the type checker."
+
+# --- Built-ins a library or extension already gives: declined by P-SMALL --
+
+[[ask]]
+asker = "X_eTaL-libraries"
+id = "X7"
+verdict = "policy-declined"
+by = "P-SMALL"
+reason = "Matrix divide (APL domino) as a built-in; X_eTaL declined it too."
+instead = "X_eTaL-libraries Matrix (Gauss-Jordan solve, already the workaround)."
+
+[[ask]]
+asker = "X_eTaL-libraries"
+id = "X8"
+verdict = "policy-declined"
+by = "P-SMALL"
+reason = "Dyadic format (width and precision) as a built-in; X_eTaL declined it for now."
+instead = "X_eTaL-libraries Format (builds the digits now)."
+
+[[ask]]
+asker = "X_eTaL-demos"
+id = "#21"
+verdict = "policy-declined"
+by = "P-SMALL"
+reason = "Sorting boxed strings needs an order on boxes, which X_eTaL leaves out (its D20, rule B16)."
+instead = "A library sorting boxed text by a key: grade a padded character matrix and select."
+
+[[ask]]
+asker = "X_eTaL-fpga"
+id = "F9"
+verdict = "policy-declined"
+by = "P-SMALL"
+reason = "Applying a function of three arguments in one line is new syntax."
+instead = "Three or more arguments as a tuple (the style guide), or a curried binding as now."
+
+[[ask]]
+asker = "X_eTaL-WSP"
+id = "X1"
+verdict = "policy-declined"
+by = "P-SMALL"
+reason = "A Float's bits as an Int is a new built-in for one domain."
+instead = "A Rust extension (X_eTaL-extensions) exposing to_bits and from_bits; X_eTaL-libraries Bits may wrap it."
+
+[[ask]]
+asker = "reasoning-from-scratch"
+id = "RX3"
+verdict = "policy-declined"
+by = "P-SMALL"
+reason = "Rename, append, remove and exists are new file built-ins."
+instead = "A files extension in X_eTaL-extensions (Rust std::fs), with the atomic replace there."
+
+# --- The accelerator IR: in an extension, not in X_eTaL (D-ACCEL) ---------
+
+[[ask]]
+asker = "X_eTaL-gpu"
+id = "G1"
+verdict = "policy-declined"
+by = "P-SMALL"
+reason = "An accelerator IR inside X_eTaL grows the core (decision D-ACCEL, answered by this policy)."
+instead = "A shared extension crate (today X_eTaL-gpu's components/xir), fed by G4's stable Core dump and G11's source-to-Core crate API, which stay asks of X_eTaL."
+
+[[ask]]
+asker = "X_eTaL-gpu"
+id = "G2"
+verdict = "policy-declined"
+by = "P-SMALL"
+reason = "Lowering Core to the accelerator IR inside X_eTaL grows the core (D-ACCEL)."
+instead = "X_eTaL-gpu's components/lower, shared with X_eTaL-fpga, over G4 and G11."
+
+[[ask]]
+asker = "X_eTaL-gpu"
+id = "G9"
+verdict = "policy-declined"
+by = "P-SMALL"
+reason = "Tuples in the lowering follow G1 and G2 out of X_eTaL."
+instead = "X_eTaL-gpu's lowering."
+
+[[ask]]
+asker = "X_eTaL-fpga"
+id = "F1"
+verdict = "policy-declined"
+by = "P-SMALL"
+reason = "As X_eTaL-gpu's G1: the accelerator IR does not go in X_eTaL (D-ACCEL)."
+instead = "The IR shared with X_eTaL-gpu, in an extension crate."
+
+[[ask]]
+asker = "X_eTaL-fpga"
+id = "F2"
+verdict = "policy-declined"
+by = "P-SMALL"
+reason = "As X_eTaL-gpu's G2 (D-ACCEL)."
+instead = "The lowering shared with X_eTaL-gpu."
+
+[[ask]]
+asker = "X_eTaL-extensions"
+id = "E12"
+verdict = "policy-declined"
+by = "P-SMALL"
+reason = "Browser GPU kernels are an accelerator backend, not the language."
+instead = "X_eTaL-gpu (a WGSL backend of the shared IR) with X_eTaL-graphics for drawing."
+
+# --- Asks the user made or approved ---------------------------------------
+
+[[ask]]
+asker = "X_eTaL-fpga"
+id = "F14"
+verdict = "approved"
+by = "the user, 2026-10-14"
+reason = "The asker records that the user asked for loops without a count. A runtime change (no new syntax or type), so within P-SMALL."
+plan = "X_eTaL step 226 (tail-calls, its ledger's AL2)"
+note = "Which form (self tail calls, general tail calls, or a library loop) is decision D-TAILCALLS."
+
+[[ask]]
+asker = "X_eTaL-algorithms"
+id = "X2"
+verdict = "approved"
+by = "the user, 2026-10-14"
+reason = "The same need as X_eTaL-fpga's F14, which the user asked for."
+plan = "X_eTaL step 226 (tail-calls)"
+
+[[ask]]
+asker = "X_eTaL-gpu"
+id = "G13"
+verdict = "approved"
+by = "the user, 2026-10-16"
+reason = "The asker records that the user asked for stronger lint-, macro- and compile-time checks."
+note = "Within P-SMALL only as lints and macro-time checks; any part that needs new types (shape types) waits, as advanced typing."
+
+[[ask]]
+asker = "X_eTaL-video"
+id = "#1"
+verdict = "approved"
+by = "the user, 2026-12-04"
+reason = "The asker records that the author asked for this lint."
+
+[[ask]]
+asker = "X_eTaL-video"
+id = "#2"
+verdict = "approved"
+by = "the user, 2026-11-28"
+reason = "The author's rule: the underline belongs on a name's first letter only."
+
+[[ask]]
+asker = "X_eTaL-fine-tuning"
+target = "X_eTaL-ML"
+id = "FM4"
+verdict = "approved"
+by = "the user, 2026-11-05"
+reason = "The asker records it as the user's order."
+
+[[ask]]
+asker = "X_eTaL-fine-tuning"
+target = "X_eTaL-ML"
+id = "FM14"
+verdict = "approved"
+by = "the user, 2026-11-14"
+reason = "The asker records the user's request: a lesson on a tiny transformer."
+
+# --- The user's call: new built-ins or notation ---------------------------
+
+[[ask]]
+asker = "X_eTaL-fpga"
+id = "F5"
+verdict = "your-call"
+by = "D-SMALL-ADDS"
+reason = "A seeded left fold and its scan are a new built-in; X_eTaL's ledger already plans it."
+
+[[ask]]
+asker = "X_eTaL-video"
+id = "#4"
+verdict = "your-call"
+by = "D-SMALL-ADDS"
+reason = "A reduce along the last axis whatever the rank is new axis notation."
+
+# --- Within policy, with a condition the upstream must keep -----------------
+
+[[ask]]
+asker = "X_eTaL-games"
+id = "#15"
+reason = "Within P-SMALL as runtime fast paths for idioms that exist."
+note = "No new built-in for raze: a library defines it, and the runtime may make the idiom fast."
+
+[[ask]]
+asker = "evolving-game"
+id = "#1"
+reason = "As X_eTaL-games' #15: a fast path, no new built-in."
+
+[[ask]]
+asker = "X_eTaL-extensions"
+id = "E1"
+reason = "The native hook is the dynamic C-ABI extension route that P-SMALL names."
+plan = "X_eTaL Saga 23 (host bindings and native packages)"
+
+[[ask]]
+asker = "X_eTaL-gpu"
+id = "G8"
+reason = "The native hook with binary arrays: the route P-SMALL names."
+plan = "X_eTaL Saga 23"
+
+[[ask]]
+asker = "X_eTaL-extensions"
+id = "E4"
+verdict = "your-call"
+by = "D-SMALL-ADDS"
+reason = "The part left (a monotonic or CPU clock, APL's quad AI) is a new built-in; the wall time (`[]TS`) landed in v0.1.0."

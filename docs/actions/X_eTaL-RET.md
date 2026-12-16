@@ -8,7 +8,7 @@ RET study (on tensors). Head: fbf948c 2026-12-15 chore: complete Saga 7 step 8 (
 ## As an asker
 
 - **Re-pin X_eTaL-libraries** (`LIBRARIES_COMMIT` is 8 commits behind, pinned 2026-12-06); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL-tensors** (`TENSORS_COMMIT` is 11 commits behind, pinned 2026-12-11); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL-tensors** (`TENSORS_COMMIT` is 13 commits behind, pinned 2026-12-11); then re-run the gates and drop the workarounds.
 - **Re-pin X_eTaL** (`XETAL_COMMIT` is 34 commits behind, pinned 2026-12-11); then re-run the gates and drop the workarounds.
 - `X1` (X_eTaL): not in X_eTaL's ledger. Ask: A faster matrix product. `'+ '* i_nner` runs at about 100 ns per multiply-add (X_eTaL's own `bench/inner.xtl`: a 64 by…
 - `X2` (X_eTaL): not in X_eTaL's ledger. Ask: A memory store that keeps bytes. `xetal_store::Memory`, the store a host without a file system installs, keeps text onl…

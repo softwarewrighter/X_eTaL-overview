@@ -5,7 +5,17 @@
 
 Questions the agents cannot settle themselves: a language choice, a policy, a scope call. Each says who raised it, the context, the options and a recommendation. Answer by editing `data/decisions.toml` (state, answer, date) or tell an agent the answer; the agent records it there and in the repository it governs (for the language: X_eTaL's docs/lang-choices.md).
 
-## Open (8)
+## Open (5)
+
+| Id | Priority | Question | Raised by | Blocks |
+| -- | -------- | -------- | --------- | ------ |
+| [D-TAILCALLS](#d-tailcalls) | P2 | Proper tail calls (constant stack for self-calls in tail position) in the evaluator? | X_eTaL-algorithms (X2), X_eTaL-fpga (F14, 'asked by the user 2026-10-14') | loops without a count |
+| [D-TEXT-BYTES](#d-text-bytes) | P2 | Text questions still open in lang-choices section 15: normalization beyond literals, and a compact in-memory form for character arrays. | X_eTaL (lang-choices section 15) | X_eTaL-libraries X16 ([]U_CHAR beyond ASCII) indirectly |
+| [D-GRAPHICS-QUESTIONS](#d-graphics-questions) | P1 | X_eTaL-graphics' six questions to X_eTaL-extensions (G1-G8): supported third-party hosts, a registration hook, continuous drawing, API-chan… | X_eTaL-graphics | X_eTaL-graphics Saga 3+, evolving-game's 3D asks, try-sculta |
+| [D-ONE-XETAL](#d-one-xetal) | P1 | Should every sibling be required to sit on one X_eTaL commit (a family-wide pin train), or may pins drift? | evolving-game (#1 to X_eTaL-graphics: 'One X_eTaL', its rule D11) | repositories that combine two siblings pinned at different X_eTaL commits |
+| [D-SMALL-ADDS](#d-small-adds) | P2 | Three asks want a new built-in or notation in X_eTaL. Approve or decline each (policy P-SMALL leaves new built-ins to you). | X_eTaL-overview (policy P-SMALL, 2026-12-16) | X_eTaL-fpga F5, X_eTaL-video #4, X_eTaL-extensions E4 |
+
+## Answered (4)
 
 | Id | Priority | Question | Raised by | Blocks |
 | -- | -------- | -------- | --------- | ------ |
@@ -13,21 +23,12 @@ Questions the agents cannot settle themselves: a language choice, a policy, a sc
 | [D-DECLINED-OPEN](#d-declined-open) | P1 | Asks X_eTaL declined that the askers still list as open: close them as declined, or reopen upstream? | X_eTaL-overview | X_eTaL-libraries X6, X7, X8 (and similar rows) |
 | [D-COMPLEX](#d-complex) | P2 | Complex numbers: build them (X_eTaL Saga 31), and as a built-in type or through the type-extension mechanism? | X_eTaL (lang-choices section 15); asked by X_eTaL-demos (mandelbrot, julia) | X_eTaL-demos #10; FFT work |
 | [D-ACCEL](#d-accel) | P1 | Where does the accelerator IR live: in X_eTaL (components/accel) or in an extension repository, with X_eTaL only giving a stable Core dump? | X_eTaL-gpu (G1, G2, G4, G6) and X_eTaL-fpga (F1, F2, F4, F7) | 8 asks across two repositories, most marked blocked |
-| [D-TAILCALLS](#d-tailcalls) | P2 | Proper tail calls (constant stack for self-calls in tail position) in the evaluator? | X_eTaL-algorithms (X2), X_eTaL-fpga (F14, 'asked by the user 2026-10-14') | loops without a count |
-| [D-TEXT-BYTES](#d-text-bytes) | P2 | Text questions still open in lang-choices section 15: normalization beyond literals, and a compact in-memory form for character arrays. | X_eTaL (lang-choices section 15) | X_eTaL-libraries X16 ([]U_CHAR beyond ASCII) indirectly |
-| [D-GRAPHICS-QUESTIONS](#d-graphics-questions) | P1 | X_eTaL-graphics' six questions to X_eTaL-extensions (G1-G8): supported third-party hosts, a registration hook, continuous drawing, API-chan… | X_eTaL-graphics | X_eTaL-graphics Saga 3+, evolving-game's 3D asks, try-sculta |
-| [D-ONE-XETAL](#d-one-xetal) | P1 | Should every sibling be required to sit on one X_eTaL commit (a family-wide pin train), or may pins drift? | evolving-game (#1 to X_eTaL-graphics: 'One X_eTaL', its rule D11) | repositories that combine two siblings pinned at different X_eTaL commits |
-
-## Answered (0)
-
-| Id | Priority | Question | Raised by | Blocks |
-| -- | -------- | -------- | --------- | ------ |
 
 ### D-HUB
 
 **Is X_eTaL-overview the canonical inbound ledger for every upstream except X_eTaL?**
 
-State: open · priority P0 · raised by X_eTaL-overview (initial analysis, 2026-12-13) · blocks: every non-X_eTaL upstream's triage
+State: answered · priority P0 · raised by X_eTaL-overview (initial analysis, 2026-12-13) · blocks: every non-X_eTaL upstream's triage
 
 Context: Only X_eTaL keeps an inbound ledger (docs/asks.toml, repros run by its gate). X_eTaL-libraries, -extensions, -ML, -gpu, -graphics, -tensors, -FBP, -fine-tuning, -manifolds, -data-structures and -algorithms have none: the asker's file is the only record, and several askers note they keep it "by hand at each re-pin". About 90 open asks target these repositories.
 
@@ -39,11 +40,13 @@ Options:
 
 Recommendation: A for X_eTaL-libraries and X_eTaL-extensions (most inbound asks, real repros possible), B for the rest until they have enough asks to justify it. X_eTaL stays the language upstream; this repository is the coordination hub, not a code upstream.
 
+Answer (2026-12-16): Yes, for the overall status (the user, 2026-12-16: "The overview repo is the place where you can maintain the overall status of asks"). The overview keeps data/asks.toml (verdicts, plans) and docs/asks.md; X_eTaL keeps its own docs/asks.toml, which the overview reads. Per-upstream inbound ledgers (option A) are not required.
+
 ### D-DECLINED-OPEN
 
 **Asks X_eTaL declined that the askers still list as open: close them as declined, or reopen upstream?**
 
-State: open · priority P1 · raised by X_eTaL-overview (docs/status.md, disagreements) · blocks: X_eTaL-libraries X6, X7, X8 (and similar rows)
+State: answered · priority P1 · raised by X_eTaL-overview (docs/status.md, disagreements) · blocks: X_eTaL-libraries X6, X7, X8 (and similar rows)
 
 Context: X_eTaL's ledger declines (or defers to the wish list) big integers (X6), matrix divide / domino (X7) and dyadic format (X8); X_eTaL-libraries keeps them "open" with workarounds (Floats; Gauss-Jordan in Matrix; Format builds digits). All three can live in libraries (Matrix's solve, Format), and big integers fit the type-extension mechanism planned for complex numbers.
 
@@ -54,11 +57,13 @@ Options:
 
 Recommendation: A: consistent with keeping the base language small. Revisit big integers only together with complex numbers (D-COMPLEX).
 
+Answer (2026-12-16): A, by the user's policy P-SMALL (2026-12-16: keep the language small, fix things in libraries, macros and Rust extensions). X6, X7 and X8 are policy-declined in data/asks.toml with the library that meets each; the askers mark them declined.
+
 ### D-COMPLEX
 
 **Complex numbers: build them (X_eTaL Saga 31), and as a built-in type or through the type-extension mechanism?**
 
-State: open · priority P2 · raised by X_eTaL (lang-choices section 15); asked by X_eTaL-demos (mandelbrot, julia) (X_eTaL docs/lang-choices.md section 15, docs/plan.md Saga 31 (undecided)) · blocks: X_eTaL-demos #10; FFT work
+State: answered · priority P2 · raised by X_eTaL (lang-choices section 15); asked by X_eTaL-demos (mandelbrot, julia) (X_eTaL docs/lang-choices.md section 15, docs/plan.md Saga 31 (undecided)) · blocks: X_eTaL-demos #10; FFT work
 
 Context: The literal `3j4` is reserved (a lex error today). The demos use two Float planes as the workaround, which works. lang-choices lists complex numbers 'via the same type-extension mechanism' as an option.
 
@@ -70,11 +75,13 @@ Options:
 
 Recommendation: A until a second asker needs it; if built, B, which also answers big integers.
 
+Answer (2026-12-16): A, by the user's policy P-SMALL (2026-12-16: "I do not want to add more data types"). Not now; the two-plane workaround stays, a library if a second asker appears.
+
 ### D-ACCEL
 
 **Where does the accelerator IR live: in X_eTaL (components/accel) or in an extension repository, with X_eTaL only giving a stable Core dump?**
 
-State: open · priority P1 · raised by X_eTaL-gpu (G1, G2, G4, G6) and X_eTaL-fpga (F1, F2, F4, F7) (their docs/xetal-asks.md) · blocks: 8 asks across two repositories, most marked blocked
+State: answered · priority P1 · raised by X_eTaL-gpu (G1, G2, G4, G6) and X_eTaL-fpga (F1, F2, F4, F7) (their docs/xetal-asks.md) · blocks: 8 asks across two repositories, most marked blocked
 
 Context: Both ask the same: a typed dataflow IR, lowering from Core, a stable `xetal core` dump, and target selection on the command line. Putting the IR in X_eTaL grows the core; putting it in an extension needs only a stable Core contract (G4/F4) and a crate API from source to Core (G11).
 
@@ -84,6 +91,8 @@ Options:
 - B: X_eTaL owns the IR and the lowering.
 
 Recommendation: A: it keeps the language small and lets GPU and FPGA share one IR without a language release per change.
+
+Answer (2026-12-16): A, by the user's policy P-SMALL (2026-12-16: fix things in "dynamic C-ABI extensions (in Rust)"). The IR and lowering live in an extension crate; X_eTaL gives the stable Core dump (G4, F4) and the source-to-Core crate API (G11).
 
 ### D-TAILCALLS
 
@@ -146,3 +155,22 @@ Options:
 - C: X_eTaL tags releases more often; siblings pin tags.
 
 Recommendation: C with A as its process: a tag every week or two, and the overview tracks who is on it.
+
+### D-SMALL-ADDS
+
+**Three asks want a new built-in or notation in X_eTaL. Approve or decline each (policy P-SMALL leaves new built-ins to you).**
+
+State: open · priority P2 · raised by X_eTaL-overview (policy P-SMALL, 2026-12-16) (data/asks.toml, verdict your-call) · blocks: X_eTaL-fpga F5, X_eTaL-video #4, X_eTaL-extensions E4
+
+Context: F5 (X_eTaL-fpga): a seeded left fold, and a left scan of its states, to run a state machine over its inputs (`s0 'm:s_tep f_old inputs`); r_/ is a right fold of one type and p_ower takes no input per step. X_eTaL's ledger already plans it (F5). #4 (X_eTaL-video): a reduce along the last axis whatever the rank (`'+ r_/_2` fails on a vector), so one function serves a vector and a matrix. E4 (X_eTaL-extensions): what is left of the time ask, a monotonic or CPU clock (APL's quad AI) for timing runs; the wall time `[]TS` landed.
+
+Options:
+
+- F5 approve: a fold is core array vocabulary and X_eTaL already plans it.
+- F5 decline: a library fold over p_ower with an index into the inputs (slower, no new built-in).
+- #4 approve: a last-axis subscript (for example a negative axis) on the reductions.
+- #4 decline: the caller reshapes a vector to one row first (a library helper).
+- E4 approve: a clock quad in X_eTaL.
+- E4 decline: a clock in a Rust extension (X_eTaL-extensions), as P-SMALL prefers.
+
+Recommendation: Approve F5 (planned upstream, a general fold the library form makes slow and opaque). Decline #4 (a reshape in a library helper does it; axis notation is surface the language does not need). Decline E4 in the base: a clock is host I/O that a Rust extension gives.
