@@ -5,6 +5,8 @@
 
 training LLMs to write X_eTaL (no .xtl files or asks yet). Head: d60cc90 2026-11-17 Match README title to train-xetal repository.
 
+**Stale**: no commit since 2026-11-17; this repository's place in the queue is on [the stale page](../stale.md).
+
 ## As an asker
 
 - Add a CHANGES.md (newest first, grouped by day), as X_eTaL keeps one.

@@ -1,5 +1,5 @@
 {
- "mirrored_at": "2026-12-17T21:11:16Z",
+ "mirrored_at": "2026-12-17T21:43:27Z",
  "repos": {
   "X_eTaL": {
    "tier": "core",
@@ -307,7 +307,7 @@
    "about": "graphics host and operations",
    "gh": "softwarewrighter/X_eTaL-graphics",
    "mirrored": true,
-   "head": "ef5e89c 2026-12-16 docs: Forma is now Sculta (try-forma is try-sculta)",
+   "head": "82bd851 2026-12-17 chore: agentrail: Saga 5 step 12 (skinning) complete",
    "pins": {
     "EXTENSIONS_COMMIT": {
      "target": "X_eTaL-extensions",
@@ -334,12 +334,12 @@
    "saga": {
     "name": "realistic",
     "status": "active",
-    "current_step": 12,
-    "current_slug": "012-skinning",
+    "current_step": 13,
+    "current_slug": "013-castle",
     "steps": 16
    },
-   "changes": "2026-12-16",
-   "xtl_files": 16
+   "changes": "2026-12-17",
+   "xtl_files": 18
   },
   "X_eTaL-shaders": {
    "tier": "extension",
@@ -362,7 +362,7 @@
      "commit": "e6f670253aa2d9f1e944ae51e86f3a16c2684164",
      "lag": {
       "known": true,
-      "behind": 3,
+      "behind": 5,
       "date": "2026-12-14"
      }
     },
@@ -689,7 +689,7 @@
    "about": "video production in X_eTaL",
    "gh": "softwarewrighter/X_eTaL-video",
    "mirrored": true,
-   "head": "349ea0d 2026-12-17 lesson: al-16-args-tool, Array Languages episode 20, A Command-Line Tool in X_eTaL",
+   "head": "8ae7cd3 2026-12-17 chore: saga, al-16-args-tool done, al-17-tuples begun",
    "pins": {
     "XETAL_COMMIT": {
      "target": "X_eTaL",
@@ -707,9 +707,9 @@
    "saga": {
     "name": "al-05-idioms",
     "status": "active",
-    "current_step": 28,
-    "current_slug": "028-al-16-args-tool",
-    "steps": 28
+    "current_step": 29,
+    "current_slug": "029-al-17-tuples",
+    "steps": 29
    },
    "changes": "2026-12-17",
    "xtl_files": 60
@@ -884,7 +884,7 @@
    "about": "weight-space learning: populations of trained networks as data (new 2026-12-13)",
    "gh": "softwarewrighter/X_eTaL-WSL",
    "mirrored": true,
-   "head": "33d3272 2026-12-16 chore: complete step 001-scaffold (scaffold, pins, gate green on Arch and in a fresh clone)",
+   "head": "e2f1b01 2026-12-17 chore: complete step 002-papers (the specification, twelve papers read at source)",
    "pins": {
     "EXTENSIONS_COMMIT": {
      "target": "X_eTaL-extensions",
@@ -911,11 +911,11 @@
    "saga": {
     "name": "foundations",
     "status": "active",
-    "current_step": 2,
-    "current_slug": "002-papers",
+    "current_step": 3,
+    "current_slug": "003-bench",
     "steps": 6
    },
-   "changes": "2026-12-16",
+   "changes": "2026-12-17",
    "xtl_files": 4
   },
   "X_eTaL-circuits": {
@@ -1082,7 +1082,7 @@
    "about": "an evolving game (sw-fun; not cloned on every machine)",
    "gh": "sw-fun/evolving-game",
    "mirrored": true,
-   "head": "0e09e68 2026-12-15 saga: maintenance 086 complete",
+   "head": "a1e918e 2026-12-17 saga: maintenance 087 complete",
    "pins": {
     "EXTENSIONS_COMMIT": {
      "target": "X_eTaL-extensions",
@@ -1143,7 +1143,7 @@
    "about": "Sculta (formerly Forma) experiments on X_eTaL-graphics; try-forma until 2026-12-15",
    "gh": "softwarewrighter/try-sculta",
    "mirrored": true,
-   "head": "2f0851c 2026-12-16 step video-clips: complete",
+   "head": "a0d2b43 2026-12-17 step readme-and-vertical-clips: complete",
    "pins": {
     "EXTENSIONS_COMMIT": {
      "target": "X_eTaL-extensions",
@@ -1180,10 +1180,10 @@
    ],
    "saga": {
     "name": "xetal-to-forma",
-    "status": "active",
-    "current_step": 28,
-    "current_slug": "028-video-clips",
-    "steps": 28
+    "status": "completed",
+    "current_step": 29,
+    "current_slug": "029-readme-and-vertical-clips",
+    "steps": 30
    },
    "changes": null,
    "xtl_files": 77
@@ -6755,11 +6755,11 @@
   },
   {
    "id": "E1",
-   "status": "not filed",
+   "status": "open; relayed by the user",
    "bucket": "blocked",
    "flags": [],
    "kind": "",
-   "ask": "a `sculta` extension: run Sculta on a script, return its report",
+   "ask": "a `sculta` extension: run Sculta on a script and return what it built",
    "needed_by": "",
    "workaround": "",
    "theme": "",
@@ -6770,12 +6770,12 @@
   },
   {
    "id": "E2",
-   "status": "done without being filed: X_eTaL c8b09e7a since 7263c7d7",
+   "status": "done: X_eTaL c8b09e7a since X_eTaL-extensions 7263c7d7; nothing to do",
    "bucket": "landed",
    "flags": [],
    "kind": "",
    "ask": "move the X_eTaL pin past `d_ata<`",
-   "needed_by": "nothing yet: waits on E1",
+   "needed_by": "",
    "workaround": "",
    "theme": "",
    "positional": false,

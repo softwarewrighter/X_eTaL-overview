@@ -5,6 +5,8 @@
 
 snowflow demo ported to X_eTaL. Head: 6745f49 2026-11-14 saga: complete fine deformable snow layer milestone.
 
+**Stale**: no commit since 2026-11-14; this repository's place in the queue is on [the stale page](../stale.md).
+
 ## As an asker
 
 - `docs/xetal-asks.md`: no asks table read; use the common format (docs/process.md) or delete the file if nothing is asked.

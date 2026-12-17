@@ -149,7 +149,7 @@ Still listed in an asker's file. Once a completed ask's workaround is gone at th
 | 🟢 | evolving-game | X_eTaL-extensions | `#7` | feature | The look, terrain: `terrain(name, nums(corners, 3), ints(triangles, 3), nums(colors, 3))`, a mesh the program worked out (smooth ground from the map's heights)… | landed | 2026-11-16 |  |
 | 🟢 | evolving-game | X_eTaL-extensions | `#8` | feature | The look, materials: a piece's `.glb` drawn with the materials it carries (base color, roughness and normal textures), not recolored; and in `Bpy.xtl`, a way t… | landed | 2026-11-16 |  |
 | 🟢 | evolving-game | X_eTaL-extensions | `#9` | feature | The look, water: `water(nums(corners, 3), ints(triangles, 3), flow, color)`: a surface that moves along its flow and reflects the sky, foam where it meets othe… | landed | 2026-11-16 |  |
-| 🟢 | try-sculta | X_eTaL-extensions | `E2` |  | move the X_eTaL pin past `d_ata<` | done without being filed: X_eTaL c8b09e7a since 7263c7d7 | 2026-12-09 |  |
+| 🟢 | try-sculta | X_eTaL-extensions | `E2` |  | move the X_eTaL pin past `d_ata<` | done: X_eTaL c8b09e7a since X_eTaL-extensions 7263c7d7; nothing to do | 2026-12-09 |  |
 | 🟢 | X_eTaL-ML | X_eTaL-fine-tuning | `FM1` |  |  | landed (step fine-tuning-asks) | 2026-11-05 |  |
 | 🟢 | X_eTaL-ML | X_eTaL-fine-tuning | `FM13` |  |  | landed (step hc-lib, 2026-11-25) | 2026-11-25 |  |
 | 🟢 | X_eTaL-ML | X_eTaL-fine-tuning | `FM2` |  |  | landed (step fine-tuning-asks) | 2026-11-05 |  |

@@ -33,6 +33,7 @@ the dashboard's Graph tab shows the same picture.
 | Page | What it shows |
 | ---- | ------------- |
 | [docs/asks.md](docs/asks.md) | The asks ledger: every ask's stage (asked, planned, implemented, closed, declined) and your verdict (approved, declined, declined by your policy, your call), with the policy that keeps the language small |
+| [docs/stale.md](docs/stale.md) | Repositories with no commit for a week that still have open asks, and the asks to address in order: who re-pins, then what X_eTaL changes, then what the other siblings change |
 | [docs/status.md](docs/status.md) | Every open ask, 🔴 blocked · 🟡 in progress · 🟢 completed · 🔵 declined, by the repository asked; who asks whom; where an asker's file and X_eTaL's ledger disagree |
 | [docs/features.md](docs/features.md) | The asks grouped into features, each planned, in progress or finished |
 | [docs/decisions.md](docs/decisions.md) | Questions for the user, with context, options and a recommendation |

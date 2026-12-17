@@ -27,6 +27,8 @@ Bring `docs/asks.toml` in line (the verdicts are in the overview's data/asks.tom
 
 ## Asked of X_eTaL: 68 open
 
+Waiting for the user's verdict, not to be taken yet: X_eTaL-fpga `F4` (D-ACCEL follow-on (F1, F2 declined)), X_eTaL-fpga `F7` (D-ACCEL follow-on (F1, F2 declined)).
+
 |  | Asker | Id | Kind | Ask | Status | First seen |
 |  | ----- | -- | ---- | --- | ------ | ---------- |
 | 🔴 | X_eTaL-libraries | `X16` | feature | `[]U_CHAR` beyond ASCII: it takes codes 0 to 127 (`[]U_CHAR 200` is `error[domain]`), so text outside ASCII cannot be made from codes, nor its case changed | open (upstream ledger at bcdd353: planned, deferred with Unicode text; `[]U_CHAR 233` sti… | 2026-10-05 |

@@ -8,7 +8,7 @@ shaders written in X_eTaL, compiled to WGSL (new 2026-12-15; planned, nothing bu
 ## As an asker
 
 - **Re-pin X_eTaL-gpu** (`GPU_COMMIT` is 6 commits behind, pinned 2026-12-03); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL-graphics** (`GRAPHICS_COMMIT` is 3 commits behind, pinned 2026-12-14); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL-graphics** (`GRAPHICS_COMMIT` is 5 commits behind, pinned 2026-12-14); then re-run the gates and drop the workarounds.
 - **Re-pin X_eTaL-libraries** (`LIBRARIES_COMMIT` is 15 commits behind, pinned 2026-12-12); then re-run the gates and drop the workarounds.
 - **Re-pin X_eTaL** (`XETAL_COMMIT` is 53 commits behind, pinned 2026-12-11); then re-run the gates and drop the workarounds.
   - breaking since your pin, step 233, 2026-12-16: **a function name's underline goes on its first letter**. a function name underlined on a later letter (`u:ab_c`, a parameter `step_`) is error[bad-name], and the message gives the right spelling. Before moving the pin, run `xetal lint --fix FILE` with the xetal you are pinned to (2dd88be0 or later): it renames the name everywhere. The lint `underline-not-first` is gone from this version.

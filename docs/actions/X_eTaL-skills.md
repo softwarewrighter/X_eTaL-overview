@@ -5,6 +5,8 @@
 
 agent skills for writing X_eTaL. Head: 9a94800 2026-12-08 1st.
 
+**Stale**: no commit since 2026-12-08; this repository's place in the queue is on [the stale page](../stale.md).
+
 ## As an asker
 
 - Add a CHANGES.md (newest first, grouped by day), as X_eTaL keeps one.

@@ -20,7 +20,7 @@ What each repository's agent should do at its next session: re-pins, asks files 
 | [X_eTaL-demos](X_eTaL-demos.md) | 12 | 0 |
 | [X_eTaL-extensions](X_eTaL-extensions.md) | 12 | 24 |
 | [X_eTaL-fine-tuning](X_eTaL-fine-tuning.md) | 3 | 1 |
-| [X_eTaL-fpga](X_eTaL-fpga.md) | 17 | 0 |
+| [X_eTaL-fpga](X_eTaL-fpga.md) | 19 | 0 |
 | [X_eTaL-games](X_eTaL-games.md) | 8 | 0 |
 | [X_eTaL-gpu](X_eTaL-gpu.md) | 12 | 14 |
 | [X_eTaL-graphics](X_eTaL-graphics.md) | 13 | 14 |

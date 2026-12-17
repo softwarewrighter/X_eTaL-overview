@@ -5,6 +5,8 @@
 
 microservices on FBP. Head: 4f95443 2026-12-07 chore: saga step studio-grid complete; site/dist ignored.
 
+**Stale**: no commit since 2026-12-07; this repository's place in the queue is on [the stale page](../stale.md).
+
 ## As an asker
 
 - **Re-pin X_eTaL** (`XETAL_COMMIT` is 116 commits behind, pinned 2026-12-05); then re-run the gates and drop the workarounds.

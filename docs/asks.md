@@ -27,19 +27,21 @@ Verdicts: **approved by you**, **declined by you**, **declined by your policy** 
 
 | Stage | approved by you | declined by you | declined by your policy | your call | within policy | Total |
 | ----- | --------------- | --------------- | ----------------------- | --------- | ------------- | ----- |
-| 📝 asked | 3 |  |  |  | 119 | 122 |
+| 📝 asked | 3 |  |  | 2 | 117 | 122 |
 | 📅 planned | 3 |  |  |  | 46 | 49 |
 | 🔧 implemented | 1 |  |  |  | 13 | 14 |
 | ✅ closed | 1 |  |  |  | 147 | 148 |
 | ⛔ declined |  | 2 | 16 |  | 17 | 35 |
-| all | 8 | 2 | 16 |  | 342 | 368 |
+| all | 8 | 2 | 16 | 2 | 340 | 368 |
 
-## Your call (0 asks, 4 open decisions)
+## Your call (2 asks, 4 open decisions)
 
 Asks that wait for your verdict, and the open questions in [decisions.md](decisions.md):
 
 | Stage | Asker | Asked of | Id | Ask | Decision | Why it is yours |
 | ----- | ----- | -------- | -- | --- | -------- | --------------- |
+| 📝 asked | X_eTaL-fpga | X_eTaL | `F4` | **A stable Core IR dump** as the contract until F1 and F2 exist (G4): `xetal core FILE` prints s-expressions (`(let b (app2 #* 2 a))`), undocumented… | D-ACCEL follow-on (F1, F2 declined) |  |
+| 📝 asked | X_eTaL-fpga | X_eTaL | `F7` | **Target selection at the command line** (research7 section 11: `xetal build --target verilog FILE`, `xetal explain --device fpga FILE`), a compiler… | D-ACCEL follow-on (F1, F2 declined) |  |
 
 | Decision | Priority | Question | Blocks |
 | -------- | -------- | -------- | ------ |
@@ -149,8 +151,8 @@ Grouped by the repository asked, which has to plan each one (a saga step or a qu
 | X_eTaL-fpga | `F12` | **`xetal doc --out` names a library's pages by its path as found, so an absolute `XETAL_PATH` puts the build machine's directories in page names and… | open | within policy | X_eTaL ledger F12: new | 2026-10-08 |
 | X_eTaL-fpga | `F13` | **`f_ormat` of a tuple** (and through it the Check library's `k:i_s`): at the pin, `f_ormat (1, 2)` is "expected an array, found a tuple", though TU6… | open | within policy | X_eTaL ledger F13: new | 2026-10-08 |
 | X_eTaL-fpga | `F14` | **Loops without a count: proper tail calls, or a loop until a condition holds** (asked by the user, 2026-10-14). Measured at the d284a8c pin: a tail-… | open | approved by you | X_eTaL step 226 (tail-calls, its ledger's AL2); X_eTaL ledger F14: new | 2026-10-14 |
-| X_eTaL-fpga | `F4` | **A stable Core IR dump** as the contract until F1 and F2 exist (G4): `xetal core FILE` prints s-expressions (`(let b (app2 #* 2 a))`), undocumented… | open (blocker) | within policy | X_eTaL ledger F4: new | 2026-10-06 |
-| X_eTaL-fpga | `F7` | **Target selection at the command line** (research7 section 11: `xetal build --target verilog FILE`, `xetal explain --device fpga FILE`), a compiler… | open | within policy | X_eTaL ledger F7: new | 2026-10-06 |
+| X_eTaL-fpga | `F4` | **A stable Core IR dump** as the contract until F1 and F2 exist (G4): `xetal core FILE` prints s-expressions (`(let b (app2 #* 2 a))`), undocumented… | open (blocker) | your call | X_eTaL ledger F4: new | 2026-10-06 |
+| X_eTaL-fpga | `F7` | **Target selection at the command line** (research7 section 11: `xetal build --target verilog FILE`, `xetal explain --device fpga FILE`), a compiler… | open | your call | X_eTaL ledger F7: new | 2026-10-06 |
 | X_eTaL-games | `#11` | Star Trek's scripted game went from 15 ms (f823212) to 39 ms at 512b3ee (v0.1.0) and 42 ms at 75e6a5c; its terminal game from 16 to 41 ms, its page f… | open | within policy |  | 2026-10-07 |
 | X_eTaL-games | `#15` | Fast paths for a few array idioms the games lean on (one request, from the capitals map and the sudoku solver at 75e6a5c; requests, not defects, to w… | open | within policy |  | 2026-10-07 |
 | X_eTaL-gpu | `G10` | **Declare the minimum Rust version** (found on Arch, 2026-10-12): building pinned 1998414 with rustc 1.88 fails at `xetal-prim-types/src/sig.rs:57`,… | open | within policy | X_eTaL ledger GPU10: new | 2026-10-12 |
@@ -220,7 +222,7 @@ Grouped by the repository asked, which has to plan each one (a saga step or a qu
 | reasoning-from-scratch | `RE2` | A byte-level BPE tokenizer from a Hugging Face `tokenizer.json`, including its NFC normalizer and added control tokens: Text to Int ids, ids to Text | not yet taken | within policy |  | 2026-12-11 |
 | reasoning-from-scratch | `RE3` | Generic dense kernels: matrix product and matrix-vector product in f32 accumulation, portable (Accelerate on macOS, a portable or OpenBLAS path on Li… | not yet taken | within policy |  | 2026-12-11 |
 | reasoning-from-scratch | `RE4` | Resident tensors: handles to native arrays (ABI v1 reserves handle tags) so weights and the KV cache load once and RE3's kernels take handles instead… | not yet taken | within policy |  | 2026-12-11 |
-| try-sculta | `E1` | a `sculta` extension: run Sculta on a script, return its report | not filed | within policy |  | 2026-12-09 |
+| try-sculta | `E1` | a `sculta` extension: run Sculta on a script and return what it built | open; relayed by the user | within policy |  | 2026-12-09 |
 
 ### Asked of X_eTaL-fine-tuning (1)
 

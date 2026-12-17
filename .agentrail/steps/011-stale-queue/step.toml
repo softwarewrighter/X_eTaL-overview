@@ -1,0 +1,8 @@
+number = 11
+slug = "stale-queue"
+status = "in-progress"
+description = "A regenerating page of stale repositories (no commit for a week) with open as..."
+role = "production"
+context_files = []
+created_at = "2026-12-17T23:08:05"
+commits = []

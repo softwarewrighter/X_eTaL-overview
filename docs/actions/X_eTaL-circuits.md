@@ -5,6 +5,8 @@
 
 circuit (interpretability) studies. Head: 2136d3a 2026-12-04 chore: archive Saga 3 (circuit-discovery).
 
+**Stale**: no commit since 2026-12-04; this repository's place in the queue is on [the stale page](../stale.md).
+
 ## As an asker
 
 - **Re-pin X_eTaL** (`XETAL_COMMIT` is 246 commits behind, pinned 2026-11-29); then re-run the gates and drop the workarounds.

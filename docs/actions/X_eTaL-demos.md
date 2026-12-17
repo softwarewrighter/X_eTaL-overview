@@ -5,6 +5,8 @@
 
 demonstration programs. Head: aa7c166 2026-12-03 build: pin Rust in rust-toolchain.toml; just warnings, just toolchain-bump.
 
+**Stale**: no commit since 2026-12-03; this repository's place in the queue is on [the stale page](../stale.md).
+
 ## As an asker
 
 - **Re-pin X_eTaL-libraries** (`LIBRARIES_COMMIT` is 34 commits behind, pinned 2026-11-29); then re-run the gates and drop the workarounds.

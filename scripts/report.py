@@ -17,6 +17,7 @@ import tomllib
 from pathlib import Path
 
 import dag
+import stale
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -721,9 +722,17 @@ def main():
     (DOCS / "features.md").write_text(features_page(snap, feats, seen))
     (DOCS / "decisions.md").write_text(decisions_page(decs))
     (DOCS / "asks.md").write_text(asks_page(snap, seen, decs, stray))
+    stale_txt, stale_names = stale.page(snap)
+    (DOCS / "stale.md").write_text(stale_txt)
     if stray:
         print(f"WARN data/asks.toml: {len(stray)} entries name no ask (see docs/asks.md)")
     pages = actions(snap, seen)
+    for n in stale_names:
+        if n in pages:
+            txt, t, i = pages[n]
+            note = (f"**Stale**: no commit since {stale.head_date(snap['repos'][n])}; "
+                    "this repository's place in the queue is on [the stale page](../stale.md).\n")
+            pages[n] = (txt.replace("## As an asker\n", note + "\n## As an asker\n", 1), t, i)
     idx = ["# Actions, repository by repository\n", GEN,
            "What each repository's agent should do at its next session: re-pins, asks files to "
            "update, asks to take. An agent starting work in a sibling reads its page here first.\n",

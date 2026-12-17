@@ -399,7 +399,7 @@ The largest cluster of open asks, from many askers; X_eTaL's Saga 22 (vector ker
 | 🔴 | reasoning-from-scratch | X_eTaL | `RX4` | feature | A way for `[]X_GET` (and `d_ata<`) to read a relative path from the working directory, as `[]N_GET` and `[]N_PUT` do: today a relative path is found beside the… | not yet taken | 2026-12-17 |
 | 🔴 | X_eTaL-WSL | X_eTaL-extensions | `E3` | pin | X_eTaL-extensions moves `XETAL_COMMIT` to b43a5346 (2026-12-12, "bits") or later, so `xetal-x` -- the X_eTaL CLI at its pin -- has Bits (B34) and Byte (T12) as… | not yet taken | 2026-12-16 |
 | 🔴 | reasoning-from-scratch | X_eTaL-extensions | `RE2` | feature | A byte-level BPE tokenizer from a Hugging Face `tokenizer.json`, including its NFC normalizer and added control tokens: Text to Int ids, ids to Text | not yet taken | 2026-12-11 |
-| 🔴 | try-sculta | X_eTaL-extensions | `E1` |  | a `sculta` extension: run Sculta on a script, return its report | not filed | 2026-12-09 |
+| 🔴 | try-sculta | X_eTaL-extensions | `E1` |  | a `sculta` extension: run Sculta on a script and return what it built | open; relayed by the user | 2026-12-09 |
 | 🔴 | X_eTaL-manifolds | X_eTaL-fine-tuning | `GF2` | docs | `docs/new-eyes.md`, the checklist a page is written and read against: its general part (the reader's assumed knowledge, plain explanations, a worked calculatio… | not yet taken (nothing in X_eTaL-fine-tuning 8c3f245 or X_eTaL-ML 2d23a96 answers it); no… | 2026-11-06 |
 | 🔴 | X_eTaL-circuits | X_eTaL-gpu | `G2` | note | Captures written here are f32, axes `layer head query key`, row-major, rank 4, so they can be bound as they are (`gp:b_indFile`, f32 widening to a declared f64… | not yet taken | 2026-11-18 |
 | 🔴 | X_eTaL-shaders | X_eTaL-gpu | `GP8` | feature | `lower_function` told which file its text is from (and which libraries to search), as `xetal_program::load_with` is. Today it loads under the name `gp:a_ccel<`… | not yet taken | 2026-12-15 |
@@ -470,7 +470,7 @@ The largest cluster of open asks, from many askers; X_eTaL's Saga 22 (vector ker
 | 🟢 | X_eTaL-algorithms | X_eTaL-data-structures | `DS2` |  | Binary heap / priority queue of (Float priority, Int item) | available there (Heap; in the pinned commit, not used here until Saga 3) | 2026-11-28 |
 | 🟢 | X_eTaL-algorithms | X_eTaL-data-structures | `DS3` |  | Union-find (disjoint sets) | available there (UnionFind; pinned, not used here until Saga 3) | 2026-11-28 |
 | 🟢 | X_eTaL-algorithms | X_eTaL-data-structures | `DS4` |  | Graph representations and conversions | available there (GraphCSR; pinned, not used here until Saga 3) | 2026-11-28 |
-| 🟢 | try-sculta | X_eTaL-extensions | `E2` |  | move the X_eTaL pin past `d_ata<` | done without being filed: X_eTaL c8b09e7a since 7263c7d7 | 2026-12-09 |
+| 🟢 | try-sculta | X_eTaL-extensions | `E2` |  | move the X_eTaL pin past `d_ata<` | done: X_eTaL c8b09e7a since X_eTaL-extensions 7263c7d7; nothing to do | 2026-12-09 |
 | 🟢 | X_eTaL-ML | X_eTaL-fine-tuning | `FM1` |  |  | landed (step fine-tuning-asks) | 2026-11-05 |
 | 🟢 | X_eTaL-ML | X_eTaL-fine-tuning | `FM2` |  |  | landed (step fine-tuning-asks) | 2026-11-05 |
 | 🟢 | X_eTaL-ML | X_eTaL-fine-tuning | `FM3` |  |  | landed (step fine-tuning-asks) | 2026-11-05 |

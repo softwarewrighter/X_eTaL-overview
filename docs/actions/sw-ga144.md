@@ -5,6 +5,8 @@
 
 GA144 work (a couple of .xtl). Head: 502eaff 2026-12-02 Record torus verification and changelog.
 
+**Stale**: no commit since 2026-12-02; this repository's place in the queue is on [the stale page](../stale.md).
+
 ## As an asker
 
 Nothing to do.

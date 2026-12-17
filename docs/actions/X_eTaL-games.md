@@ -5,6 +5,8 @@
 
 games. Head: c3df064 2026-12-03 build: pin Rust in rust-toolchain.toml; just warnings, just toolchain-bump.
 
+**Stale**: no commit since 2026-12-03; this repository's place in the queue is on [the stale page](../stale.md).
+
 ## As an asker
 
 - **Re-pin X_eTaL** (`XETAL_COMMIT` is 246 commits behind, pinned 2026-11-29): unblocks #12; then re-run the gates and drop the workarounds.

@@ -151,6 +151,13 @@ repository does about it, shown on that repository's action page.
   joined data as JSON) into `pages/`, and `scripts/publish.sh` makes it
   the only commit of the `gh-pages` branch. `pages/` is never tracked
   on main. Publish after each refresh that changes the pages.
+- `scripts/stale.py` (called by `report.py`) writes `docs/stale.md`:
+  repositories with no commit for seven days that still have open asks,
+  and one queue of the asks to address. The stale repositories re-pin
+  first (upstream ones first by the pin graph), since that verifies work
+  already done; then X_eTaL's asks (approved, bugs, speed, docs,
+  features); then the other siblings'; then the asks waiting for the
+  user. A stale repository's actions page links to it.
 - `scripts/dag.py` (called by `report.py`) draws `docs/dag.svg`, the
   family as a graph with X_eTaL at the root: layered by the longest chain
   of pins, edges implied by a longer path left out, pins a decision drops

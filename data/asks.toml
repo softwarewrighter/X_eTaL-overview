@@ -316,3 +316,21 @@ target = "X_eTaL-graphics"
 id = "GR4"
 plan = "X_eTaL-graphics' agent (2026-12-17): ours to take (point the plan at X_eTaL-shaders)"
 note = "Taken without X_eTaL-graphics depending on X_eTaL-shaders: compiled shaders are handed over as files (no Cargo link); the interface files describe X_eTaL-graphics' pipelines, so they live there and X_eTaL-shaders reads them at its pin; tests that draw its shaders live in X_eTaL-shaders."
+
+# F4 and F7 serve F1 and F2 (the accelerator IR and lowering in X_eTaL),
+# which P-SMALL declined (D-ACCEL); whether they fall with them is the
+# user's call. The overview recommends declining them too: the IR lives
+# in an extension crate, and target selection belongs to that crate's CLI.
+[[ask]]
+asker = "X_eTaL-fpga"
+id = "F4"
+verdict = "your-call"
+by = "D-ACCEL follow-on (F1, F2 declined)"
+note = "A stable Core IR dump as the contract until F1 and F2 exist; with them declined, recommend declining (the extension crate owns the IR)."
+
+[[ask]]
+asker = "X_eTaL-fpga"
+id = "F7"
+verdict = "your-call"
+by = "D-ACCEL follow-on (F1, F2 declined)"
+note = "Target selection at the command line needs F2 (declined); recommend declining (xetal-fpga's own CLI selects the target)."

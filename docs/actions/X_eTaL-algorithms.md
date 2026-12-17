@@ -5,6 +5,8 @@
 
 algorithm libraries over the data structures. Head: 846f907 2026-12-05 vendor: pin X_eTaL-data-structures at a71bd79 (from 9ebb068).
 
+**Stale**: no commit since 2026-12-05; this repository's place in the queue is on [the stale page](../stale.md).
+
 ## As an asker
 
 - **Re-pin X_eTaL-data-structures** (`DATA_STRUCTURES_COMMIT` is 8 commits behind, pinned 2026-12-05); then re-run the gates and drop the workarounds.

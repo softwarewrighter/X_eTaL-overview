@@ -5,6 +5,8 @@
 
 idiom mining over the family's code. Head: a7af614 2026-12-07 step site: complete; publish begun.
 
+**Stale**: no commit since 2026-12-07; this repository's place in the queue is on [the stale page](../stale.md).
+
 ## As an asker
 
 - **Re-pin X_eTaL-libraries** (`LIBRARIES_COMMIT` is 23 commits behind, pinned 2026-12-06); then re-run the gates and drop the workarounds.

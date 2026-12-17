@@ -1,0 +1,1 @@
+A regenerating page of stale repositories (no commit for a week) with open asks, and the prioritized queue of asks to address: who re-pins, what X_eTaL changes, what the siblings change, what waits for the user (docs/stale.md from scripts/stale.py).

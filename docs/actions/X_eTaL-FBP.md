@@ -5,6 +5,8 @@
 
 flow-based programming. Head: 62795a7 2026-12-06 chore: complete Saga 2 step 5 (records); ledger names 7f4d1cd.
 
+**Stale**: no commit since 2026-12-06; this repository's place in the queue is on [the stale page](../stale.md).
+
 ## As an asker
 
 - **Re-pin X_eTaL-libraries** (`LIBRARIES_COMMIT` is 39 commits behind, pinned 2026-11-15); then re-run the gates and drop the workarounds.
