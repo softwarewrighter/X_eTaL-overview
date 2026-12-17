@@ -18,8 +18,9 @@ if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then
 fi
 rm -rf pages
 .venv/bin/python scripts/site.py
-index=$(mktemp)
-trap 'rm -f "$index"' EXIT
+tmp=$(mktemp -d)
+index=$tmp/index   # a path git creates (an empty file is not an index)
+trap 'rm -rf "$tmp"' EXIT
 export GIT_INDEX_FILE=$index
 git --work-tree=pages add -A -f .
 tree=$(git write-tree)
