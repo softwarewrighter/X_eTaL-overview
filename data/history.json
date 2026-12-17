@@ -1905,6 +1905,28 @@
   },
   {
    "repo": "X_eTaL-shaders",
+   "target": "X_eTaL-gpu",
+   "id": "GP10",
+   "date": "2026-12-17T15:09:37-08:00",
+   "commit": "5564a6fa",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "a function that calls itself (`l:f_ := { x -> l:f_ x }`, or two that call each other) overflows the lowering's stack and ends the whole process, where its docum",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-shaders",
+   "target": "X_eTaL-gpu",
+   "id": "GP11",
+   "date": "2026-12-17T15:09:37-08:00",
+   "commit": "5564a6fa",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "a guard whose condition is an array (`{ x -> x > 0.5 ? x` newline `0.0 }` on a vector) lowers to a `select` item by item, where the evaluator says `not-a-scalar",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-shaders",
    "target": "X_eTaL-graphics",
    "id": "GR1",
    "date": "2026-12-15T13:13:20-08:00",
@@ -3006,17 +3028,6 @@
   {
    "repo": "X_eTaL-ML",
    "target": "X_eTaL",
-   "id": "E3",
-   "date": "2026-10-23T07:29:48-07:00",
-   "commit": "235ee83e",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "The caller's functions by name: `D(z[k])` and `eps_theta(z[k], t, c)` are refused (`d_ecode is not a function of an equation (exp, log, sqrt, abs, max, min)`). ",
-   "first": false
-  },
-  {
-   "repo": "X_eTaL-ML",
-   "target": "X_eTaL",
    "id": "E2",
    "date": "2026-10-23T07:29:48-07:00",
    "commit": "235ee83e",
@@ -3034,6 +3045,17 @@
    "bucket": "removed",
    "status": "removed from the asks file",
    "ask": "A descending range, `sum t:=T..1 | dz[t-1]`, is not refused by the reader: the expansion dies with `error[domain]: a count cannot be -1` at the call, which name",
+   "first": false
+  },
+  {
+   "repo": "X_eTaL-ML",
+   "target": "X_eTaL",
+   "id": "E3",
+   "date": "2026-10-23T07:29:48-07:00",
+   "commit": "235ee83e",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "The caller's functions by name: `D(z[k])` and `eps_theta(z[k], t, c)` are refused (`d_ecode is not a function of an equation (exp, log, sqrt, abs, max, min)`). ",
    "first": false
   },
   {
@@ -4841,6 +4863,39 @@
    "first": false
   },
   {
+   "repo": "X_eTaL-demos",
+   "target": "X_eTaL",
+   "id": "#1",
+   "date": "2026-12-17T23:44:23+00:00",
+   "commit": "db4c0849",
+   "bucket": "declined",
+   "status": "dropped (not reproduced, 2026-12-17: on one quiet Linux machine, the same reference-loop time, X_eTaL 1998414 against cb",
+   "ask": "`just bench-check` at the bcdd353 pin, against docs/bench.json (recorded at 1998414): `1 o_-_2 x` on a 512 x 512 Float matrix (16 times) is about 1.6x slower (+",
+   "first": false
+  },
+  {
+   "repo": "X_eTaL-demos",
+   "target": "X_eTaL",
+   "id": "#10",
+   "date": "2026-12-17T23:44:23+00:00",
+   "commit": "db4c0849",
+   "bucket": "declined",
+   "status": "declined (the user's policy, 2026-12-16: no new data types in X_eTaL; X_eTaL D5)",
+   "ask": "Complex numbers",
+   "first": false
+  },
+  {
+   "repo": "X_eTaL-demos",
+   "target": "X_eTaL",
+   "id": "#21",
+   "date": "2026-12-17T23:44:23+00:00",
+   "commit": "db4c0849",
+   "bucket": "declined",
+   "status": "declined (X_eTaL D20, B16: boxes are not ordered; the user's policy, 2026-12-16)",
+   "ask": "`s_ort` (and `g_rade`) of a list of boxed strings: `expected a number or Char, found Box Char`; `u_nique` and `m_atch` take boxes, sorting does not",
+   "first": false
+  },
+  {
    "repo": "X_eTaL-games",
    "target": "X_eTaL",
    "id": "#1",
@@ -5741,6 +5796,28 @@
    "status": "open",
    "ask": "A reduce along the last axis whatever the rank: `'+ r_/_2 x` is `error[axis]` when `x` is a vector, so a function written for a vector of frames (a matrix of co",
    "first": true
+  },
+  {
+   "repo": "X_eTaL-video",
+   "target": "X_eTaL",
+   "id": "#2",
+   "date": "2026-12-17T15:16:40-08:00",
+   "commit": "ec5a4137",
+   "bucket": "landed",
+   "status": "landed",
+   "ask": "A lint for an applied group around a function name: `(r_ev)_ 1 2 3` and `('r_ev)_ 1 2 3` are a longer way to write `r_ev 1 2 3`, and no lint group reports them ",
+   "first": false
+  },
+  {
+   "repo": "X_eTaL-video",
+   "target": "X_eTaL",
+   "id": "#5",
+   "date": "2026-12-17T15:16:40-08:00",
+   "commit": "ec5a4137",
+   "bucket": "landed",
+   "status": "landed",
+   "ask": "A reduce along the last axis whatever the rank: `'+ r_/_2 x` is `error[axis]` when `x` is a vector, so a function written for a vector of frames (a matrix of co",
+   "first": false
   },
   {
    "repo": "X_eTaL-microservices",
@@ -7153,17 +7230,6 @@
   {
    "repo": "try-sculta",
    "target": "X_eTaL-graphics",
-   "id": "T4",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "skinning",
-   "first": false
-  },
-  {
-   "repo": "try-sculta",
-   "target": "X_eTaL-graphics",
    "id": "T3",
    "date": "2026-12-11T14:09:53-08:00",
    "commit": "cc93af80",
@@ -7175,34 +7241,12 @@
   {
    "repo": "try-sculta",
    "target": "X_eTaL-graphics",
-   "id": "T6",
+   "id": "T4",
    "date": "2026-12-11T14:09:53-08:00",
    "commit": "cc93af80",
    "bucket": "removed",
    "status": "removed from the asks file",
-   "ask": "metallic, roughness, alpha",
-   "first": false
-  },
-  {
-   "repo": "try-sculta",
-   "target": "X_eTaL-graphics",
-   "id": "T1",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "instance rows with a full transform",
-   "first": false
-  },
-  {
-   "repo": "try-sculta",
-   "target": "X_eTaL-graphics",
-   "id": "T7",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "pins with `d_ata<` and `[]ARGS`",
+   "ask": "skinning",
    "first": false
   },
   {
@@ -7219,12 +7263,12 @@
   {
    "repo": "try-sculta",
    "target": "X_eTaL-graphics",
-   "id": "T8",
+   "id": "T1",
    "date": "2026-12-11T14:09:53-08:00",
    "commit": "cc93af80",
    "bucket": "removed",
    "status": "removed from the asks file",
-   "ask": "light-giving materials",
+   "ask": "instance rows with a full transform",
    "first": false
   },
   {
@@ -7236,6 +7280,39 @@
    "bucket": "removed",
    "status": "removed from the asks file",
    "ask": "meshes over 65,536 vertices",
+   "first": false
+  },
+  {
+   "repo": "try-sculta",
+   "target": "X_eTaL-graphics",
+   "id": "T6",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "metallic, roughness, alpha",
+   "first": false
+  },
+  {
+   "repo": "try-sculta",
+   "target": "X_eTaL-graphics",
+   "id": "T7",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "pins with `d_ata<` and `[]ARGS`",
+   "first": false
+  },
+  {
+   "repo": "try-sculta",
+   "target": "X_eTaL-graphics",
+   "id": "T8",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "light-giving materials",
    "first": false
   },
   {
@@ -8179,6 +8256,13 @@
   },
   {
    "repo": "X_eTaL-demos",
+   "pin": "LIBRARIES_COMMIT",
+   "target": "X_eTaL-libraries",
+   "date": "2026-12-17T23:44:22+00:00",
+   "commit": "891cc1bab3c908f82e7f24f06269d43e2a57f21a"
+  },
+  {
+   "repo": "X_eTaL-demos",
    "pin": "XETAL_COMMIT",
    "target": "X_eTaL",
    "date": "2026-10-04T23:55:20-07:00",
@@ -8218,6 +8302,13 @@
    "target": "X_eTaL",
    "date": "2026-11-29T20:09:14+00:00",
    "commit": "bcdd3530491d7277014cd650c65fa644c01e339c"
+  },
+  {
+   "repo": "X_eTaL-demos",
+   "pin": "XETAL_COMMIT",
+   "target": "X_eTaL",
+   "date": "2026-12-17T23:44:22+00:00",
+   "commit": "cb58b3dea6c5f51994a481161c6137242adab760"
   },
   {
    "repo": "X_eTaL-games",

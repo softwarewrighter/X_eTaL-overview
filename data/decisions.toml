@@ -172,3 +172,27 @@ recommendation = "A, and adopt the rules: a pin graph that is a DAG lets every r
 "X_eTaL-fpga" = "Take X_eTaL-extensions' handover (the Blender extension's run of your Verilog under iverilog) once it asks (the user, D-PIN-CYCLE)."
 "X_eTaL-graphics" = "Never pin X_eTaL-shaders (the user, D-PIN-CYCLE): compiled shaders come as files; keep the interface files (flat-v1, surface-v1, instanced-v1, ...) here for X_eTaL-shaders to read at its pin; a test drawing its shaders lives there, or is copied here as data."
 "X_eTaL-shaders" = "Pin X_eTaL-gpu and X_eTaL-graphics, never the reverse (the user, D-PIN-CYCLE); read X_eTaL-graphics' interface files at your pin and keep the tests that draw your shaders through its renderer."
+
+[[decision]]
+id = "D-FLOAT-SCAN"
+state = "open"
+priority = "P2"
+question = "May a scan of Floats with a built-in operand run in one pass (linear), when its rounding then differs from the definition's?"
+raised_by = "X_eTaL-demos (#5; X_eTaL's ledger D15)"
+raised_in = "X_eTaL-demos docs/xetal-asks.md"
+blocks = "long Float scans (64 by 4096 took 14.5 s); the last open speed ask of X_eTaL-demos with a bounded fix"
+context = "Item k of a scan is the reduce (a right fold) of the first k items, so `'+ s_\\` of Floats is a1 + (a2 + (... + ak)) for every k: quadratic, and exact to the definition. An Int scan is already linear (integer + and * are associative). A one-pass Float scan adds left to right, so its last digits can differ from the definition's; APL implementations accept that. A runtime change only: no syntax, no type."
+options = ["A: one pass for + and * on Floats; the reference says the rounding may differ from the right fold's.", "B: one pass only when asked (a library function, e.g. a running sum in a Numbers library).", "C: keep the exact definition; long Float scans stay slow."]
+recommendation = "A: the definition's rounding is not something a program can rely on usefully, and every array language makes this trade."
+
+[[decision]]
+id = "D-HOST-BINDINGS"
+state = "open"
+priority = "P2"
+question = "The API for binding host arrays into an xetal-play run and reading results back without text (X_eTaL's Saga 23 starts with this decision)."
+raised_by = "X_eTaL-demos (#8; ledger D3), X_eTaL-fpga (F10), X_eTaL-ML (M5), X_eTaL-gpu (G5), X_eTaL-extensions (E1)"
+raised_in = "their asks files; X_eTaL docs/plan.md Saga 23"
+blocks = "every live page that keeps state between frames writes it as literal matrices and parses printed lines"
+context = "Pages pass state in as program text and read it back from printed r_avel lines. Saga 23 plans host bindings and a session object reusing the REPL's, starting with decisions with the user. No language change: a Rust API around the evaluator."
+options = ["A: a plain host value (shape plus Int, Float, Bool or Char items) bound to top-level names before a run, and named results read after it.", "B: A plus a session kept between runs (the REPL's), so a page steps a state without re-running the program.", "C: wait for the native-package work (E1) and design both at once, as Saga 23 plans."]
+recommendation = "B, in two steps (A first): it serves the demos now and is the session F10, M5 and G5 ask for."

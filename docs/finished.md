@@ -5,7 +5,7 @@
 
 Still listed in an asker's file. Once a completed ask's workaround is gone at the asker's pin, the asker may move it to a history section; a declined one keeps its reason.
 
-## 🔵 Declined (18)
+## 🔵 Declined (21)
 
 |  | Asker | Asked of | Id | Kind | Ask | Status | First seen | Check |
 |  | ----- | -------- | -- | ---- | --- | ------ | ---------- | ----- |
@@ -13,6 +13,9 @@ Still listed in an asker's file. Once a completed ask's workaround is gone at th
 | 🔵 | X_eTaL-ML | X_eTaL | `M12` | feature | Shapes in types: a matrix's type is `Float`, so code can be well-typed and shape-wrong (a spec saying 4 outputs against a 3-column weight array ran and answere… | declined | 2026-10-05 |  |
 | 🔵 | X_eTaL-algorithms | X_eTaL | `X4` | feature | Asked: `n_wise` with a comparison over Floats or Chars (`2 '<= n_wise v`, is each neighbor pair in order?), refused at type check because `n_wise` is `(a -> a… | dropped, 2026-12-01: not a language change | 2026-12-01 |  |
 | 🔵 | X_eTaL-data-structures | X_eTaL | `DS1` | feature | Recursive types, so a SICP cons list of nested pairs could be built to any depth | dropped (2026-11-28, by the policy above) | 2026-11-28 |  |
+| 🔵 | X_eTaL-demos | X_eTaL | `#1` | speed (regres… | `just bench-check` at the bcdd353 pin, against docs/bench.json (recorded at 1998414): `1 o_-_2 x` on a 512 x 512 Float matrix (16 times) is about 1.6x slower (… | dropped (not reproduced, 2026-12-17: on one quiet Linux machine, the same reference-loop… | 2026-10-01 |  |
+| 🔵 | X_eTaL-demos | X_eTaL | `#10` | feature | Complex numbers | declined (the user's policy, 2026-12-16: no new data types in X_eTaL; X_eTaL D5) | 2026-10-02 | upstream says planned |
+| 🔵 | X_eTaL-demos | X_eTaL | `#21` | feature | `s_ort` (and `g_rade`) of a list of boxed strings: `expected a number or Char, found Box Char`; `u_nique` and `m_atch` take boxes, sorting does not | declined (X_eTaL D20, B16: boxes are not ordered; the user's policy, 2026-12-16) | 2026-10-07 |  |
 | 🔵 | X_eTaL-games | X_eTaL | `#6` | feature | Named dyadic trains (still so at f823212): `u:s_ign := [> - <]` is monadic only, so a dyadic fork must be written inline in a lambda (`{ t g -> t [< - >] g }`)… | dropped | 2026-10-04 |  |
 | 🔵 | X_eTaL-gpu | X_eTaL | `G3` | feature | **Shapes known statically** (X_eTaL-ML's M12 asked the same for shape-correctness): the lowering needs each array's shape at compile time, at least for a funct… | declined by X_eTaL (GPU3: T7, array types are rank-erased and shapes are checked at run t… | 2026-10-06 |  |
 | 🔵 | X_eTaL-tensors | X_eTaL | `T1` | question | A comparison's result has an open numeric type (`(Num b, Truthy b)`), so a shape computed with one infers a result type the caller must fix: `p + (p = 1) * q -… | dropped: declined upstream (2026-12-11, X_eTaL step 274's note: the `m_ax`/`m_in` form st… | 2026-11-28 |  |
@@ -28,7 +31,7 @@ Still listed in an asker's file. Once a completed ask's workaround is gone at th
 | 🔵 | X_eTaL-ML | X_eTaL-fine-tuning | `FM9` |  |  | not planned | 2026-11-05 |  |
 | 🔵 | reasoning-from-scratch | X_eTaL-libraries | `X6` | feature | Big integers or exact rationals (filed by X_eTaL-libraries with X_eTaL; declined for now, wish list after launch) | declined | 2026-12-11 |  |
 
-## 🟢 Completed (151)
+## 🟢 Completed (153)
 
 |  | Asker | Asked of | Id | Kind | Ask | Status | First seen | Check |
 |  | ----- | -------- | -- | ---- | --- | ------ | ---------- | ----- |
@@ -56,9 +59,9 @@ Still listed in an asker's file. Once a completed ask's workaround is gone at th
 | 🟢 | X_eTaL-demos | X_eTaL | `#16` | bug | A vendored build reported the outer repo's commit as its own | landed (4a31ba9; moot since 2026-10-05) | 2026-10-05 |  |
 | 🟢 | X_eTaL-demos | X_eTaL | `#17` | feature | `xetal-play`: a page's own macro library and the expansion: no way to give a run a library of the page's own (`.xtl` or `.xtlm`), nor to get the program after… | landed (X_eTaL D16: step 087, `xetal_play::add_library` and `xetal_play::expanded`; the s… | 2026-10-05 |  |
 | 🟢 | X_eTaL-demos | X_eTaL | `#18` | bug | `xetal run --context CTX FILE` reads standard input twice: FILE's `[]R_EAD` runs once silently and again for the shown run (with input `hello`, `world` the pro… | landed (X_eTaL D17: step 087; checked at bcdd353: `--context` reads standard input once) | 2026-10-05 |  |
-| 🟢 | X_eTaL-demos | X_eTaL | `#19` | feature | End of input: `[]R_EAD @` at the end of standard input fails (`error[io]: []R_EAD: no more input`) and nothing can test for it or recover, so a program cannot… | landed (X_eTaL D18: `[]T_RAP` with `[]R_ECOVER` recovers at the end of input, checked at… | 2026-10-05 |  |
+| 🟢 | X_eTaL-demos | X_eTaL | `#19` | feature | End of input: `[]R_EAD @` at the end of standard input fails (`error[io]: []R_EAD: no more input`) and nothing can test for it or recover, so a program cannot… | landed (X_eTaL D18: `[]T_RAP` with `[]R_ECOVER` recovers at the end of input; used at cb5… | 2026-10-05 |  |
 | 🟢 | X_eTaL-demos | X_eTaL | `#2` | speed (regres… | `t_able` and `i_nner` were 2.7x and 1.5x slower at abb8274 than at 06d39fa (and `i_nner` 20% slower again at 081fb3f); at 1c1617e they are faster than ever: ag… | landed (Saga 30: 16b710d, 8456e45) | 2026-10-01 |  |
-| 🟢 | X_eTaL-demos | X_eTaL | `#20` | feature | Program arguments: `xetal run FILE` takes nothing after the file, and a program cannot read its arguments | landed in X_eTaL, not yet at this pin (X_eTaL D19: QD10, step 248, 27387883; `[]ARGS` hol… | 2026-10-05 |  |
+| 🟢 | X_eTaL-demos | X_eTaL | `#20` | feature | Program arguments: `xetal run FILE` takes nothing after the file, and a program cannot read its arguments | landed (X_eTaL D19: QD10, step 248, 27387883; `[]ARGS` holds the words after FILE as boxe… | 2026-10-05 |  |
 | 🟢 | X_eTaL-demos | X_eTaL | `#22` | bug | The `deprecated-private` lint (PN2) now warns on a bare top-level function of a macro library too, not only an ordinary one; X_eTaL's own `lib/Combinators.xtlm… | landed (24ec3bae, D127; checked at 1998414) | 2026-11-29 |  |
 | 🟢 | X_eTaL-demos | X_eTaL | `#3` | bug | Reading a long strand of Int literals took quadratic time (8000 Ints: 2.1 s; now 0.00 s) | landed (abb8274) | 2026-10-01 |  |
 | 🟢 | X_eTaL-demos | X_eTaL | `#6` | speed | `i_nner` (matrix product) cost about 370 ns per multiply-add; at 1c1617e the bench's (32 x 256) by (256 x 32) product takes 29 ms, 7x faster | landed (Saga 30) | 2026-10-01 |  |
@@ -116,8 +119,10 @@ Still listed in an asker's file. Once a completed ask's workaround is gone at th
 | 🟢 | X_eTaL-tensors | X_eTaL | `T4` | feature | A rounding built-in: at bcdd353 `r_ound 2.5` was `error[unknown-builtin]`; `f_loor` and `c_eiling` existed. Quantization rounds to the nearest integer, and ML… | landed at 63421ce (X_eTaL step 274; found at bcdd353) | 2026-11-29 |  |
 | 🟢 | X_eTaL-tensors | X_eTaL | `T5` | feature | The live demo's notebook (`xetal-play`'s `notebook_to`, `Interactive::notebook`) hands each statement's source and output but not the top-level bindings it mad… | landed at d02110b (X_eTaL step 276, D247; found at bcdd353) | 2026-11-30 |  |
 | 🟢 | X_eTaL-video | X_eTaL | `#1` | bug | Reading standard input from a pipe failed after the old pin: `printf "a\\n" \| xetal run f.xtl`, where f.xtl is `[]N_GET "/dev/stdin"`, gave `error[io]: []N_GE… | landed | 2026-11-12 |  |
+| 🟢 | X_eTaL-video | X_eTaL | `#2` | feature | A lint for an applied group around a function name: `(r_ev)_ 1 2 3` and `('r_ev)_ 1 2 3` are a longer way to write `r_ev 1 2 3`, and no lint group reports them… | landed | 2026-11-28 |  |
 | 🟢 | X_eTaL-video | X_eTaL | `#3` | bug | The underline belongs on a name's first letter only (the author, 2026-11-28), but a later letter was accepted: `u:ab_c := { _r }` ran, drawn with the b underli… | landed | 2026-11-28 |  |
 | 🟢 | X_eTaL-video | X_eTaL | `#4` | bug | A code string standing alone was not parsed: `t_ally c"1 + (2"` ran and gave 6, though a code string is declared to hold X_eTaL (ST5). Landed in X_eTaL step 22… | landed | 2026-12-04 |  |
+| 🟢 | X_eTaL-video | X_eTaL | `#5` | feature | A reduce along the last axis whatever the rank: `'+ r_/_2 x` is `error[axis]` when `x` is a vector, so a function written for a vector of frames (a matrix of c… | landed | 2026-12-17 |  |
 | 🟢 | X_eTaL-microservices | X_eTaL-FBP | `#1` | interface | A first library to pin: at 1ebd5bf (2026-11-24) X_eTaL-FBP held only its research. Landed: Connections (bde3435), pinned here at 45af750 (2026-11-27). Networks… | landed | 2026-11-25 |  |
 | 🟢 | X_eTaL-microservices | X_eTaL-FBP | `#3` | interface | The network as data: processes, ports and connections readable as tables (process, component; connection: from process, from port, to process, to port, capacit… | landed | 2026-11-25 |  |
 | 🟢 | X_eTaL-microservices | X_eTaL-FBP | `#6` | interface | A deterministic scheduler on virtual time (integer ticks), the same inputs giving the same run. Landed in the Scheduler (`sc:`): one contract for every compone… | landed | 2026-11-25 |  |

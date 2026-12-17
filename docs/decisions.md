@@ -5,7 +5,7 @@
 
 Questions the agents cannot settle themselves: a language choice, a policy, a scope call. Each says who raised it, the context, the options and a recommendation. Answer by editing `data/decisions.toml` (state, answer, date) or tell an agent the answer; the agent records it there and in the repository it governs (for the language: X_eTaL's docs/lang-choices.md).
 
-## Open (4)
+## Open (6)
 
 | Id | Priority | Question | Raised by | Blocks |
 | -- | -------- | -------- | --------- | ------ |
@@ -13,6 +13,8 @@ Questions the agents cannot settle themselves: a language choice, a policy, a sc
 | [D-TEXT-BYTES](#d-text-bytes) | P2 | Text questions still open in lang-choices section 15: normalization beyond literals, and a compact in-memory form for character arrays. | X_eTaL (lang-choices section 15) | X_eTaL-libraries X16 ([]U_CHAR beyond ASCII) indirectly |
 | [D-GRAPHICS-QUESTIONS](#d-graphics-questions) | P1 | X_eTaL-graphics' six questions to X_eTaL-extensions (G1-G8): supported third-party hosts, a registration hook, continuous drawing, API-chan… | X_eTaL-graphics | X_eTaL-graphics Saga 3+, evolving-game's 3D asks, try-sculta |
 | [D-ONE-XETAL](#d-one-xetal) | P1 | Should every sibling be required to sit on one X_eTaL commit (a family-wide pin train), or may pins drift? | evolving-game (#1 to X_eTaL-graphics: 'One X_eTaL', its rule D11) | repositories that combine two siblings pinned at different X_eTaL commits |
+| [D-FLOAT-SCAN](#d-float-scan) | P2 | May a scan of Floats with a built-in operand run in one pass (linear), when its rounding then differs from the definition's? | X_eTaL-demos (#5; X_eTaL's ledger D15) | long Float scans (64 by 4096 took 14.5 s); the last open speed ask of X_eTaL-demos with a bounded fix |
+| [D-HOST-BINDINGS](#d-host-bindings) | P2 | The API for binding host arrays into an xetal-play run and reading results back without text (X_eTaL's Saga 23 starts with this decision). | X_eTaL-demos (#8; ledger D3), X_eTaL-fpga (F10), X_eTaL-ML (M5), X_eTaL-gpu (G5), X_eTaL-extensions (E1) | every live page that keeps state between frames writes it as literal matrices and parses printed lines |
 
 ## Answered (6)
 
@@ -196,3 +198,35 @@ Options:
 Recommendation: A, and adopt the rules: a pin graph that is a DAG lets every repository re-pin from the bottom up, which a family pin train needs. The overview now reports any pin cycle on docs/repos.md and on the action pages of the repositories in it.
 
 Answer (2026-12-17): The user took the recommendation (A and the rules). X_eTaL-extensions drops GPU_COMMIT and FPGA_COMMIT; what it uses from each (the gpu library code that scripts/libraries.sh fetches, the Blender gpu-core tool, the Blender extension's run of X_eTaL-fpga's Verilog under iverilog) moves into that repository. X_eTaL-gpu never pins X_eTaL-graphics or X_eTaL-shaders (shared needs go as asks); X_eTaL-graphics never pins X_eTaL-shaders (compiled shaders are handed over as files, the interface files live in X_eTaL-graphics, tests drawing X_eTaL-shaders' shaders live there or are copied into graphics as data).
+
+### D-FLOAT-SCAN
+
+**May a scan of Floats with a built-in operand run in one pass (linear), when its rounding then differs from the definition's?**
+
+State: open · priority P2 · raised by X_eTaL-demos (#5; X_eTaL's ledger D15) (X_eTaL-demos docs/xetal-asks.md) · blocks: long Float scans (64 by 4096 took 14.5 s); the last open speed ask of X_eTaL-demos with a bounded fix
+
+Context: Item k of a scan is the reduce (a right fold) of the first k items, so `'+ s_\` of Floats is a1 + (a2 + (... + ak)) for every k: quadratic, and exact to the definition. An Int scan is already linear (integer + and * are associative). A one-pass Float scan adds left to right, so its last digits can differ from the definition's; APL implementations accept that. A runtime change only: no syntax, no type.
+
+Options:
+
+- A: one pass for + and * on Floats; the reference says the rounding may differ from the right fold's.
+- B: one pass only when asked (a library function, e.g. a running sum in a Numbers library).
+- C: keep the exact definition; long Float scans stay slow.
+
+Recommendation: A: the definition's rounding is not something a program can rely on usefully, and every array language makes this trade.
+
+### D-HOST-BINDINGS
+
+**The API for binding host arrays into an xetal-play run and reading results back without text (X_eTaL's Saga 23 starts with this decision).**
+
+State: open · priority P2 · raised by X_eTaL-demos (#8; ledger D3), X_eTaL-fpga (F10), X_eTaL-ML (M5), X_eTaL-gpu (G5), X_eTaL-extensions (E1) (their asks files; X_eTaL docs/plan.md Saga 23) · blocks: every live page that keeps state between frames writes it as literal matrices and parses printed lines
+
+Context: Pages pass state in as program text and read it back from printed r_avel lines. Saga 23 plans host bindings and a session object reusing the REPL's, starting with decisions with the user. No language change: a Rust API around the evaluator.
+
+Options:
+
+- A: a plain host value (shape plus Int, Float, Bool or Char items) bound to top-level names before a run, and named results read after it.
+- B: A plus a session kept between runs (the REPL's), so a page steps a state without re-running the program.
+- C: wait for the native-package work (E1) and design both at once, as Saga 23 plans.
+
+Recommendation: B, in two steps (A first): it serves the demos now and is the session F10, M5 and G5 ask for.

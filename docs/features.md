@@ -9,22 +9,22 @@ Asks grouped into the features they serve (data/features.toml: patterns over the
 
 | Feature | Phase | Where it belongs | Asks | Asked of |
 | ------- | ----- | ---------------- | ---- | -------- |
-| [Accelerator IR and lowering (GPU, FPGA)](#accelerator-ir-and-lowering-gpu-fpga) | blocked | extension (X_eTaL-gpu / -fpga), with a stable Core dump from X_eTaL | 🔴8 🟡3 🟢1 | X_eTaL, X_eTaL-gpu |
+| [Accelerator IR and lowering (GPU, FPGA)](#accelerator-ir-and-lowering-gpu-fpga) | blocked | extension (X_eTaL-gpu / -fpga), with a stable Core dump from X_eTaL | 🔴9 🟡3 🟢1 | X_eTaL, X_eTaL-gpu |
 | [Array files (XTLARR01, safetensors)](#array-files-xtlarr01-safetensors) | blocked | extension (X_eTaL-extensions' xetal-arrayfile) | 🔴5 | X_eTaL-extensions, X_eTaL-gpu |
-| [Diagnostics, lints, docs of the contract](#diagnostics-lints-docs-of-the-contract) | blocked | X_eTaL tooling | 🔴11 🟡2 🟢15 ⚪1 | X_eTaL, X_eTaL-extensions, X_eTaL-libraries |
+| [Diagnostics, lints, docs of the contract](#diagnostics-lints-docs-of-the-contract) | blocked | X_eTaL tooling | 🔴9 🟡2 🟢17 ⚪1 | X_eTaL, X_eTaL-extensions, X_eTaL-libraries |
 | [Graphics host and scenes](#graphics-host-and-scenes) | blocked | extension (X_eTaL-graphics, X_eTaL-extensions' bridge) | 🔴15 🟡2 🟢10 🔵2 ⚪5 | X_eTaL, X_eTaL-FBP, X_eTaL-ML, X_eTaL-extensions, X_eTaL-gpu, X_eTaL-graphics, X_eTaL-libraries |
 | [Host bindings: arrays in and out, in-process API, native hook](#host-bindings-arrays-in-and-out-in-process-api-native-hook) | blocked | X_eTaL host crates (Saga 23), then extensions | 🔴5 🟡5 🟢3 | X_eTaL, X_eTaL-gpu |
 | [Library odds and ends (Random, Strings, Graphs, Check, Plot)](#library-odds-and-ends-random-strings-graphs-check-plot) | blocked | general libraries (X_eTaL-libraries) | 🔴6 🟢3 | X_eTaL, X_eTaL-FBP, X_eTaL-libraries |
 | [Loops and tail calls](#loops-and-tail-calls) | blocked | X_eTaL runtime (no new syntax) | 🔴5 🟡2 🟢4 | X_eTaL, X_eTaL-ML, X_eTaL-graphics |
 | [ML libraries and studies](#ml-libraries-and-studies) | blocked | domain library (X_eTaL-ML) | 🔴8 🟡3 | X_eTaL-ML, X_eTaL-gpu |
 | [Mathematics libraries (Matrix, Trig, Special, Equations, Geometry)](#mathematics-libraries-matrix-trig-special-equations-geometry) | blocked | general libraries (X_eTaL-libraries) | 🔴18 🟡11 🟢10 🔵4 🎁1 | X_eTaL, X_eTaL-FBP, X_eTaL-ML, X_eTaL-extensions, X_eTaL-libraries, X_eTaL-tensors |
-| [Numbers: big ints, complex, bits, formatting](#numbers-big-ints-complex-bits-formatting) | blocked | mostly libraries; complex numbers via the type-extension mechanism | 🔴6 🟢1 | X_eTaL |
+| [Numbers: big ints, complex, bits, formatting](#numbers-big-ints-complex-bits-formatting) | blocked | mostly libraries; complex numbers via the type-extension mechanism | 🔴5 🟢1 🔵1 | X_eTaL |
 | [Pages, terminal, notebook, playground](#pages-terminal-notebook-playground) | blocked | X_eTaL web crates | 🔴2 🟡1 | X_eTaL |
 | [Shaders: X_eTaL to WGSL](#shaders-xetal-to-wgsl) | blocked | extension (X_eTaL-shaders, on X_eTaL-gpu's lowering and X_eTaL-graphics' pipelines) | 🔴13 | X_eTaL, X_eTaL-gpu, X_eTaL-graphics, X_eTaL-libraries |
-| [Speed: kernels, matrix product, scans](#speed-kernels-matrix-product-scans) | blocked | X_eTaL runtime (no language change) | 🔴17 🟡7 🟢9 🔵1 | X_eTaL, X_eTaL-extensions, X_eTaL-libraries |
-| [Text: Unicode, boxed strings, joins](#text-unicode-boxed-strings-joins) | blocked | X_eTaL (text model D221) and Strings library | 🔴6 | X_eTaL |
+| [Speed: kernels, matrix product, scans](#speed-kernels-matrix-product-scans) | blocked | X_eTaL runtime (no language change) | 🔴16 🟡7 🟢9 🔵2 | X_eTaL, X_eTaL-extensions, X_eTaL-libraries |
+| [Text: Unicode, boxed strings, joins](#text-unicode-boxed-strings-joins) | blocked | X_eTaL (text model D221) and Strings library | 🔴5 🔵1 | X_eTaL |
 | [Type checker bugs (Never, generalization)](#type-checker-bugs-never-generalization) | blocked | X_eTaL type checker (bugs: always accepted) | 🔴6 🟡3 🟢5 🔵1 | X_eTaL, X_eTaL-FBP, X_eTaL-extensions, X_eTaL-libraries |
-| [Unsorted](#unsorted) | blocked |  | 🔴13 🟡2 🟢89 🔵10 ⚪3 🎁1 | X_eTaL, X_eTaL-FBP, X_eTaL-ML, X_eTaL-algorithms, X_eTaL-data-structures, X_eTaL-extensions, X_eTaL-fine-tuning, X_eTaL-gpu, X_eTaL-graphics, X_eTaL-libraries, X_eTaL-manifolds, X_eTaL-tensors, reasoning |
+| [Unsorted](#unsorted) | blocked |  | 🔴14 🟡2 🟢89 🔵10 ⚪3 🎁1 | X_eTaL, X_eTaL-FBP, X_eTaL-ML, X_eTaL-algorithms, X_eTaL-data-structures, X_eTaL-extensions, X_eTaL-fine-tuning, X_eTaL-gpu, X_eTaL-graphics, X_eTaL-libraries, X_eTaL-manifolds, X_eTaL-tensors, reasoning |
 | [Data structures and algorithms](#data-structures-and-algorithms) | planned | general libraries (data-structures / algorithms) | 🟡2 ⚪1 | X_eTaL-algorithms, X_eTaL-data-structures |
 | [Flow-based programming contracts](#flow-based-programming-contracts) | in progress | domain library (X_eTaL-FBP) | 🟡2 🟢1 | X_eTaL-FBP |
 
@@ -44,6 +44,7 @@ X_eTaL-gpu and X_eTaL-fpga ask for the same four things (G1/F1, G2/F2, G4/F4, G6
 | 🔴 | X_eTaL-fpga | X_eTaL | `F7` | feature | **Target selection at the command line** (research7 section 11: `xetal build --target verilog FILE`, `xetal explain --device fpga FILE`), a compiler and build… | open | 2026-10-06 |
 | 🔴 | X_eTaL-gpu | X_eTaL | `G4` | feature | **A stable Core IR dump** as the contract until G1 and G2 exist: `xetal core FILE` prints s-expressions (`(let b (app2 #* 2 a))`), undocumented and unversioned… | open (blocker; now the form this repo's lowering reads, 2026-10-13) | 2026-10-06 |
 | 🔴 | X_eTaL-gpu | X_eTaL | `G6` | feature | **Device selection at the command line** (research7 section 11: `xetal run --target opencl FILE`), a compiler and runtime concern, not language semantics; a ba… | open | 2026-10-06 |
+| 🔴 | X_eTaL-shaders | X_eTaL-gpu | `GP10` | bug | a function that calls itself (`l:f_ := { x -> l:f_ x }`, or two that call each other) overflows the lowering's stack and ends the whole process, where its docu… | not yet taken | 2026-12-17 |
 | 🟡 | X_eTaL-gpu | X_eTaL | `G1` | feature | **An accelerator IR in X_eTaL** (`components/accel/xetal-accel-ir`, research7 section 2 and "What belongs in XIR"): a typed dataflow DAG of Input, Const, eleme… | filed (X_eTaL's ledger GPU1: new, not yet planned, as of 27b3fd0, 2026-10-12) | 2026-10-06 |
 | 🟡 | X_eTaL-gpu | X_eTaL | `G2` | feature | **Core to accelerator IR lowering** (`xetal-accel-lower`, research7 "accelerator extraction"): given a typed Core program (or one top-level function), either t… | filed (GPU2: new, not yet planned; needs GPU1) | 2026-10-06 |
 | 🟡 | X_eTaL-ML | X_eTaL-gpu | `GA6` |  | The accelerator IR, the lowering from X_eTaL's Core to it, and shapes known statically | in progress there, provisionally (X_eTaL-gpu's A4b, 2026-10-13: G1 and G2 stayed unplanne… | 2026-10-12 |
@@ -74,14 +75,12 @@ X_eTaL-gpu and X_eTaL-fpga ask for the same four things (G1/F1, G2/F2, G4/F4, G6
 | 🔴 | X_eTaL-gpu | X_eTaL | `G10` | docs | **Declare the minimum Rust version** (found on Arch, 2026-10-12): building pinned 1998414 with rustc 1.88 fails at `xetal-prim-types/src/sig.rs:57`, an `if let… | open | 2026-10-12 |
 | 🔴 | X_eTaL-gpu | X_eTaL | `G12` | docs | **The macro contract stated** (MC10, `docs/combinators-macros-and-trains.md`: a macro is an ordinary function from source text to source text): this repo's `gp… | open | 2026-10-13 |
 | 🔴 | X_eTaL-microservices | X_eTaL | `X1` | feature (diag… | X1. Say why a name cannot be applied. At 0e0787a, `f := { m -> m + 1 }` then `r := { m -> f m }` stops at `f m` with error[adjacent-values], "two values side b… | open | 2026-12-05 |
-| 🔴 | X_eTaL-video | X_eTaL | `#2` | feature | A lint for an applied group around a function name: `(r_ev)_ 1 2 3` and `('r_ev)_ 1 2 3` are a longer way to write `r_ev 1 2 3`, and no lint group reports them… | open | 2026-11-28 |
-| 🔴 | X_eTaL-video | X_eTaL | `#5` | feature | A reduce along the last axis whatever the rank: `'+ r_/_2 x` is `error[axis]` when `x` is a vector, so a function written for a vector of frames (a matrix of c… | open | 2026-12-17 |
 | 🔴 | reasoning-from-scratch | X_eTaL | `RX2` | bug | `xetal fmt` fully parenthesizes a long right-to-left chain, and past 64 levels its own output no longer parses (error[too-deep]), which breaks `parse(fmt(parse… | not yet taken | 2026-12-13 |
 | 🔴 | X_eTaL-tensors | X_eTaL-libraries | `L1` | fix | Check's `ch:i_s` (and `ch:n_ear`, `ch:t_est` around them) on tuples: `(1 2, 3.5) ch:i_s (1 2, 3.5)` is `error[type-mismatch]: expected an array, found a tuple`… | open | 2026-11-29 |
 | 🟡 | X_eTaL-ML | X_eTaL | `M15` | feature | `xetal doc --out` names every site "X_eTaL doc" (the page titles, the sidebar's heading): a sibling's site cannot say whose it is; asked: a `--title` option (X… | planned | 2026-10-08 |
 | 🟡 | X_eTaL-ML | X_eTaL | `M18` | feature | A code string's escapes and X_eTaL's backslash names: `o_\\` in `c"..."` is `error[bad-string]: unknown escape`; asked: the linter or the error points to `c#".… | planned | 2026-10-19 |
 | 🟢 | X_eTaL-FBP | X_eTaL | `X2` | feature | `w_ithout` (APL2's without) and `e_nlist` (APL2's enlist, the raze of a box of boxes); both were `error[unknown-builtin]` at the earlier pin 04c4c84 | landed (bcdd353; decided upstream 2026-11-24 as B22 and B23) | 2026-11-27 |
-| 🟢 | X_eTaL-demos | X_eTaL | `#19` | feature | End of input: `[]R_EAD @` at the end of standard input fails (`error[io]: []R_EAD: no more input`) and nothing can test for it or recover, so a program cannot… | landed (X_eTaL D18: `[]T_RAP` with `[]R_ECOVER` recovers at the end of input, checked at… | 2026-10-05 |
+| 🟢 | X_eTaL-demos | X_eTaL | `#19` | feature | End of input: `[]R_EAD @` at the end of standard input fails (`error[io]: []R_EAD: no more input`) and nothing can test for it or recover, so a program cannot… | landed (X_eTaL D18: `[]T_RAP` with `[]R_ECOVER` recovers at the end of input; used at cb5… | 2026-10-05 |
 | 🟢 | X_eTaL-demos | X_eTaL | `#22` | bug | The `deprecated-private` lint (PN2) now warns on a bare top-level function of a macro library too, not only an ordinary one; X_eTaL's own `lib/Combinators.xtlm… | landed (24ec3bae, D127; checked at 1998414) | 2026-11-29 |
 | 🟢 | X_eTaL-extensions | X_eTaL | `E9` | bug | `xetal type` (and so `xetal doc`) infers different types for the same file from run to run: free type variables or `Int` for the same tuple part, extra `Num e`… | appears fixed (re-checked 2026-11-15 at X_eTaL 8c49bd8: Endless.xtl without its workaroun… | 2026-10-09 |
 | 🟢 | X_eTaL-extensions | X_eTaL | `E10` | bug | `xetal doc` lists the hidden value a top-level tuple pattern binds -- `(a, b) := pair` shows a value `%1` (drawn in the error color) beside `a` and `b`, on the… | landed (re-checked 2026-11-15 at X_eTaL 8c49bd8: `xetal doc --json` of `(a, b) := pair` l… | 2026-10-09 |
@@ -92,7 +91,9 @@ X_eTaL-gpu and X_eTaL-fpga ask for the same four things (G1/F1, G2/F2, G4/F4, G6
 | 🟢 | X_eTaL-libraries | X_eTaL | `X20` | bug | The `redundant-lambda` lint suggests a quote no one can write: `'{ a b -> a ^ b }` is told "write `'^`", but `'^` is `error[bad-exponent]` (a touching `^` is a… | landed (X_eTaL D146, vendored 76c4833; not in X_eTaL's ledger) | 2026-10-12 |
 | 🟢 | X_eTaL-tensors | X_eTaL | `T4` | feature | A rounding built-in: at bcdd353 `r_ound 2.5` was `error[unknown-builtin]`; `f_loor` and `c_eiling` existed. Quantization rounds to the nearest integer, and ML… | landed at 63421ce (X_eTaL step 274; found at bcdd353) | 2026-11-29 |
 | 🟢 | X_eTaL-video | X_eTaL | `#1` | bug | Reading standard input from a pipe failed after the old pin: `printf "a\\n" \| xetal run f.xtl`, where f.xtl is `[]N_GET "/dev/stdin"`, gave `error[io]: []N_GE… | landed | 2026-11-12 |
+| 🟢 | X_eTaL-video | X_eTaL | `#2` | feature | A lint for an applied group around a function name: `(r_ev)_ 1 2 3` and `('r_ev)_ 1 2 3` are a longer way to write `r_ev 1 2 3`, and no lint group reports them… | landed | 2026-11-28 |
 | 🟢 | X_eTaL-video | X_eTaL | `#3` | bug | The underline belongs on a name's first letter only (the author, 2026-11-28), but a later letter was accepted: `u:ab_c := { _r }` ran, drawn with the b underli… | landed | 2026-11-28 |
+| 🟢 | X_eTaL-video | X_eTaL | `#5` | feature | A reduce along the last axis whatever the rank: `'+ r_/_2 x` is `error[axis]` when `x` is a vector, so a function written for a vector of frames (a matrix of c… | landed | 2026-12-17 |
 | 🟢 | X_eTaL-ML | X_eTaL-libraries | `E1` | bug | A descending range, `sum t:=T..1 \| dz[t-1]`, is not refused by the reader: the expansion dies with `error[domain]: a count cannot be -1` at the call, which na… | landed | 2026-10-23 |
 | 🟢 | X_eTaL-microservices | X_eTaL-libraries | `L2` | bug | L2. Strings' `p_adRight` (and `p_adLeft`) on an empty text: at c7e812e `3 t:p_adRight ""` stops with error[empty] (`(n m_ax t_ally t) t_ake t` takes from an em… | landed | 2026-11-28 |
 | ⚪ | X_eTaL-graphics | X_eTaL-extensions | `G8` |  | add `[lints] workspace = true` to crates/xetal-x/Cargo.toml (and any other member the lint names). |  | 2026-12-02 |
@@ -270,12 +271,12 @@ Several of these were declined by X_eTaL but stay open in the askers' files (see
 |  | Asker | Asked of | Id | Kind | Ask | Status | First seen |
 |  | ----- | -------- | -- | ---- | --- | ------ | ---------- |
 | 🔴 | X_eTaL-WSP | X_eTaL | `X1` | feature | X_eTaL: a Float's bits as an Int and back (as Rust's `to_bits` and `from_bits`), for exact fault injection in any bit and for checking bit-identical results | not yet taken | 2026-12-13 |
-| 🔴 | X_eTaL-demos | X_eTaL | `#10` | feature | Complex numbers (planned upstream) | open (X_eTaL D5: planned, Saga 31; `1j2` still bad-number at bcdd353) | 2026-10-02 |
 | 🔴 | X_eTaL-fpga | X_eTaL | `F8` | docs | **`e_ncode` of a negative number is unspecified**: at the pinned commit `2 2 2 2 e_ncode -1` is `1 1 1 1` and `-3` gives `1 1 0 1`, the two's complement residu… | open | 2026-10-06 |
 | 🔴 | X_eTaL-libraries | X_eTaL | `X6` | feature | Big whole numbers (or exact rationals): Ints overflow at 64 bits (`-1 t_ake n:f_ib 93` is `error[integer-overflow]`); on the upstream wish list | open (upstream ledger at bcdd353: declined for now, wish list after the launch; `2 ^ 70`… | 2026-10-02 |
 | 🔴 | X_eTaL-libraries | X_eTaL | `X7` | feature | Matrix divide (APL's domino); transpose landed (`o_\`, vendored 8eb3de2) | open (upstream ledger at bcdd353: declined, not planned) | 2026-10-02 |
 | 🔴 | X_eTaL-libraries | X_eTaL | `X8` | feature | Number formatting with width and precision (APL's dyadic format; on the upstream wish list) | open (upstream ledger at bcdd353: declined for now, wish list after the launch; `8 2 f_or… | 2026-10-03 |
 | 🟢 | X_eTaL-libraries | X_eTaL | `X9` | feature | `d_ecode` (and `e_ncode`) on Floats: APL's decode is Horner's rule for any numbers (`2.0 d_ecode 3 -2 1` is a type error today) | landed (512b3ee, v0.1.0: `d_ecode` is `Num a => a -> a -> a`, Horner on any numbers; upst… | 2026-10-03 |
+| 🔵 | X_eTaL-demos | X_eTaL | `#10` | feature | Complex numbers | declined (the user's policy, 2026-12-16: no new data types in X_eTaL; X_eTaL D5) | 2026-10-02 |
 
 ## Pages, terminal, notebook, playground
 
@@ -322,7 +323,6 @@ The largest cluster of open asks, from many askers; X_eTaL's Saga 22 (vector ker
 | 🔴 | X_eTaL-data-structures | X_eTaL | `DS3` | speed | Reuse an array's storage when nothing else holds it, for `a_mend` and for extending by `c_at`: today each copies the whole array, so a push or one amend is O(n… | open, a priority; one ask with X_eTaL-algorithms' X1 (the same text in both files, below) | 2026-11-28 |
 | 🔴 | X_eTaL-data-structures | X_eTaL | `DS4` | speed (bug?) | Reading one item costs the whole array: `i s_elect v` and `f_irst v` on a stored vector (built by `a_mend`, `c_at`, `g_rade`, arithmetic, ...) take time propor… | open (X_eTaL-algorithms cites it, not filed twice) | 2026-11-29 |
 | 🔴 | X_eTaL-data-structures | X_eTaL | `DS5` | speed | A scan of Floats takes O(n^2): `'+ s_\ f_loat r_ange n` takes 0.73 s at n = 2000 and 56 s at 16000 (Ints: 0.18 s at 16000), apparently every running sum comput… | open | 2026-12-05 |
-| 🔴 | X_eTaL-demos | X_eTaL | `#1` | speed (regres… | `just bench-check` at the bcdd353 pin, against docs/bench.json (recorded at 1998414): `1 o_-_2 x` on a 512 x 512 Float matrix (16 times) is about 1.6x slower (… | open (filed 2026-11-29, to confirm on a quiet machine) | 2026-10-01 |
 | 🔴 | X_eTaL-extensions | X_eTaL | `E12` | speed | array kernels on the browser's GPU: an element-wise program over a large array (a stencil by rotates, a function of a coordinate grid) lowered through XIR to W… | open (found 2026-11-14 at X_eTaL d284a8c; for X_eTaL-gpu as much as X_eTaL) | 2026-11-14 |
 | 🔴 | X_eTaL-games | X_eTaL | `#8` | performance | `i_nner` on numeric matrices costs about 100 ns per multiply-add at 512b3ee: a 27 by 81 by 9 product (`units '+ '* i_nner onehot`) takes 1.9 ms (still so at 75… | open | 2026-10-04 |
 | 🔴 | X_eTaL-games | X_eTaL | `#11` | performance | Star Trek's scripted game went from 15 ms (f823212) to 39 ms at 512b3ee (v0.1.0) and 42 ms at 75e6a5c; its terminal game from 16 to 41 ms, its page from 1059 t… | open | 2026-10-07 |
@@ -350,6 +350,7 @@ The largest cluster of open asks, from many askers; X_eTaL's Saga 22 (vector ker
 | 🟢 | X_eTaL-extensions | X_eTaL | `E11` | speed | scalar selection copies the entire array, making a clock-by-clock replay quadratic in trace length | landed (X_eTaL c8b09e7, its steps 259 and 265: a built-in shares the array it reads, and… | 2026-11-04 |
 | 🟢 | X_eTaL-games | X_eTaL | `#22` | bug | `t_able` and `i_nner` slower since the higher-order built-ins became kernels (X_eTaL saga 30): robot chase 1.7 times slower (26 to 44 ms) between 39938f3 and 7… | landed | 2026-11-15 |
 | 🟢 | X_eTaL-libraries | X_eTaL | `X24` | speed | Bitwise operations on whole Int arrays (and, or, xor, not, shifts): X_eTaL has none, so a library emulates them, and Bits' `b:x_or` (63 bit columns per number,… | landed (X_eTaL b43a5346, step 278, B34/D248: b_itAnd, b_itOr, b_itXor, b_itNot, s_hiftLef… | 2026-12-12 |
+| 🔵 | X_eTaL-demos | X_eTaL | `#1` | speed (regres… | `just bench-check` at the bcdd353 pin, against docs/bench.json (recorded at 1998414): `1 o_-_2 x` on a 512 x 512 Float matrix (16 times) is about 1.6x slower (… | dropped (not reproduced, 2026-12-17: on one quiet Linux machine, the same reference-loop… | 2026-10-01 |
 | 🔵 | X_eTaL-gpu | X_eTaL | `G3` | feature | **Shapes known statically** (X_eTaL-ML's M12 asked the same for shape-correctness): the lowering needs each array's shape at compile time, at least for a funct… | declined by X_eTaL (GPU3: T7, array types are rank-erased and shapes are checked at run t… | 2026-10-06 |
 
 ## Text: Unicode, boxed strings, joins
@@ -358,12 +359,12 @@ The largest cluster of open asks, from many askers; X_eTaL's Saga 22 (vector ker
 
 |  | Asker | Asked of | Id | Kind | Ask | Status | First seen |
 |  | ----- | -------- | -- | ---- | --- | ------ | ---------- |
-| 🔴 | X_eTaL-demos | X_eTaL | `#21` | feature | `s_ort` (and `g_rade`) of a list of boxed strings: `expected a number or Char, found Box Char`; `u_nique` and `m_atch` take boxes, sorting does not | open (X_eTaL D20: declined for now, B16: boxes are not ordered) | 2026-10-07 |
 | 🔴 | X_eTaL-fpga | X_eTaL | `F13` | feature | **`f_ormat` of a tuple** (and through it the Check library's `k:i_s`): at the pin, `f_ormat (1, 2)` is "expected an array, found a tuple", though TU6 defines h… | open | 2026-10-08 |
 | 🔴 | X_eTaL-games | X_eTaL | `#12` | feature | Numbers in data files: `[]L_IST` and `[]T_ABLE` give strings only, so a table of coordinates is written as strings and parsed in X_eTaL; X_eTaL's planned `.xtl… | open | 2026-10-07 |
 | 🔴 | X_eTaL-libraries | X_eTaL | `X16` | feature | `[]U_CHAR` beyond ASCII: it takes codes 0 to 127 (`[]U_CHAR 200` is `error[domain]`), so text outside ASCII cannot be made from codes, nor its case changed | open (upstream ledger at bcdd353: planned, deferred with Unicode text; `[]U_CHAR 233` sti… | 2026-10-05 |
 | 🔴 | X_eTaL-libraries | X_eTaL | `X23` | bug | An empty result typed `Char` that is a numeric empty at run time: `f_ormat` of an empty number vector (typed `a -> Char`), `e_nlist` of no boxes, and `0 t_ake… | open | 2026-12-03 |
 | 🔴 | evolving-game | X_eTaL | `#1` | performance | A built-in join of boxed texts (raze), and cheaper copying of long texts | open | 2026-11-23 |
+| 🔵 | X_eTaL-demos | X_eTaL | `#21` | feature | `s_ort` (and `g_rade`) of a list of boxed strings: `expected a number or Char, found Box Char`; `u_nique` and `m_atch` take boxes, sorting does not | declined (X_eTaL D20, B16: boxes are not ordered; the user's policy, 2026-12-16) | 2026-10-07 |
 
 ## Type checker bugs (Never, generalization)
 
@@ -404,6 +405,7 @@ The largest cluster of open asks, from many askers; X_eTaL's Saga 22 (vector ker
 | 🔴 | X_eTaL-circuits | X_eTaL-gpu | `G2` | note | Captures written here are f32, axes `layer head query key`, row-major, rank 4, so they can be bound as they are (`gp:b_indFile`, f32 widening to a declared f64… | not yet taken | 2026-11-18 |
 | 🔴 | X_eTaL-shaders | X_eTaL-gpu | `GP8` | feature | `lower_function` told which file its text is from (and which libraries to search), as `xetal_program::load_with` is. Today it loads under the name `gp:a_ccel<`… | not yet taken | 2026-12-15 |
 | 🔴 | X_eTaL-shaders | X_eTaL-gpu | `GP9` | bug | an Int known from a shape does not mix with a Float: `{ x -> x * t_ally x }` on Floats lowers (the Int becomes a Float constant), where the evaluator says `typ… | not yet taken | 2026-12-15 |
+| 🔴 | X_eTaL-shaders | X_eTaL-gpu | `GP11` | bug | a guard whose condition is an array (`{ x -> x > 0.5 ? x` newline `0.0 }` on a vector) lowers to a `select` item by item, where the evaluator says `not-a-scala… | not yet taken | 2026-12-17 |
 | 🔴 | evolving-game | X_eTaL-graphics | `#1` | pins | One X_eTaL: this repository uses its siblings only at commits on one X_eTaL (rule 11, plan D11). X_eTaL-graphics pins X_eTaL c8b09e7a, 292 commits ahead of thi… | open | 2026-12-12 |
 | 🔴 | X_eTaL-ML | X_eTaL-manifolds | `GM2` |  |  | waiting | 2026-11-06 |
 | 🟡 | X_eTaL-ML | X_eTaL | `M14` | bug | `xetal_play::run` collects a run's `[]S_HOW` pictures in state shared across threads (`xetal_store::take_shown()`), so two runs at once take each other's pictu… | planned | 2026-10-07 |
@@ -427,7 +429,7 @@ The largest cluster of open asks, from many askers; X_eTaL's Saga 22 (vector ker
 | 🟢 | X_eTaL-demos | X_eTaL | `#15` | bug | A condition bound to a name could not be used in arithmetic (`a := 1 2 > 0` then `1 * a`, `f_loat a` or `'+ r_/ a`); a bound condition now stays Bool and conve… | landed (ffd5526) | 2026-10-03 |
 | 🟢 | X_eTaL-demos | X_eTaL | `#16` | bug | A vendored build reported the outer repo's commit as its own | landed (4a31ba9; moot since 2026-10-05) | 2026-10-05 |
 | 🟢 | X_eTaL-demos | X_eTaL | `#18` | bug | `xetal run --context CTX FILE` reads standard input twice: FILE's `[]R_EAD` runs once silently and again for the shown run (with input `hello`, `world` the pro… | landed (X_eTaL D17: step 087; checked at bcdd353: `--context` reads standard input once) | 2026-10-05 |
-| 🟢 | X_eTaL-demos | X_eTaL | `#20` | feature | Program arguments: `xetal run FILE` takes nothing after the file, and a program cannot read its arguments | landed in X_eTaL, not yet at this pin (X_eTaL D19: QD10, step 248, 27387883; `[]ARGS` hol… | 2026-10-05 |
+| 🟢 | X_eTaL-demos | X_eTaL | `#20` | feature | Program arguments: `xetal run FILE` takes nothing after the file, and a program cannot read its arguments | landed (X_eTaL D19: QD10, step 248, 27387883; `[]ARGS` holds the words after FILE as boxe… | 2026-10-05 |
 | 🟢 | X_eTaL-extensions | X_eTaL | `E2` | feature | `.xtlm` macro libraries (MC10-MC13, X_eTaL Saga 19); same as `../X_eTaL-libraries` ask X1 | landed (vendored X_eTaL f823212) | 2026-10-02 |
 | 🟢 | X_eTaL-extensions | X_eTaL | `E3` | feature | the CLI as a library: a host entry point (`xetal_cli::run_with(args, store)` or similar) so a host can be `xetal` with its own store | landed (X_eTaL 8c49bd8: the crate `xetal-command`, steps 145 and 165) | 2026-10-02 |
 | 🟢 | X_eTaL-extensions | X_eTaL | `E5` | feature | an error raised inside a library function also names the program line that called it (a call trace) | landed (X_eTaL 8c49bd8, D166: the facade's line, then "called from the program here" with… | 2026-10-03 |

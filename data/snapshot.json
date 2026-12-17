@@ -1,19 +1,19 @@
 {
- "mirrored_at": "2026-12-17T21:43:27Z",
+ "mirrored_at": "2026-12-17T23:47:40Z",
  "repos": {
   "X_eTaL": {
    "tier": "core",
    "about": "the language: lexer, parser, types, evaluator, CLI, live demo; keeps the inbound asks ledger docs/asks.toml",
    "gh": "softwarewrighter/X_eTaL",
    "mirrored": true,
-   "head": "cb58b3de 2026-12-17 Merge pull request #228 from softwarewrighter/pr/needless-apply",
+   "head": "6ce09a6b 2026-12-17 Merge pull request #230 from softwarewrighter/pr/saga-order",
    "pins": {},
    "asks_files": [],
    "saga": {
     "name": "web-playground",
     "status": "active",
-    "current_step": 113,
-    "current_slug": "113-editors-expanded-view",
+    "current_step": 277,
+    "current_slug": "277-notebook-bindings-page",
     "steps": 287
    },
    "changes": "2026-12-17",
@@ -31,7 +31,7 @@
      "commit": "13d763f217038285e6645fa9dcde8447034c412f",
      "lag": {
       "known": true,
-      "behind": 9,
+      "behind": 13,
       "date": "2026-12-16"
      }
     }
@@ -70,7 +70,7 @@
      "commit": "b43a5346a1fa5f433c9c2943c5cf2e960109ecac",
      "lag": {
       "known": true,
-      "behind": 34,
+      "behind": 38,
       "date": "2026-12-12"
      }
     }
@@ -120,7 +120,7 @@
      "commit": "7d726a48a1cf73bcc2b8acb8aad50d3eec0e8271",
      "lag": {
       "known": true,
-      "behind": 112,
+      "behind": 116,
       "date": "2026-12-05"
      }
     }
@@ -160,7 +160,7 @@
      "commit": "d02110b8bdadf4ed380f9286b9d295a1849ad18c",
      "lag": {
       "known": true,
-      "behind": 12,
+      "behind": 16,
       "date": "2026-12-14"
      }
     }
@@ -200,7 +200,7 @@
      "commit": "3910b5e20f6d0951892143d787a1215b8c16c1fe",
      "lag": {
       "known": true,
-      "behind": 90,
+      "behind": 91,
       "date": "2026-10-14"
      }
     },
@@ -227,7 +227,7 @@
      "commit": "c8b09e7aa79a8cf7b58fdd257e3568a559cba6d0",
      "lag": {
       "known": true,
-      "behind": 53,
+      "behind": 57,
       "date": "2026-12-11"
      }
     }
@@ -250,14 +250,14 @@
    "about": "GPU acceleration",
    "gh": "softwarewrighter/X_eTaL-gpu",
    "mirrored": true,
-   "head": "0ff181c 2026-12-17 chore: close steps 069-mojo-runtime-threads and 070-underline-names",
+   "head": "d8d65d1 2026-12-17 docs: ask RL12, the underline rename without RL7; the pin move waits for it",
    "pins": {
     "XETAL_COMMIT": {
      "target": "X_eTaL",
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 246,
+      "behind": 250,
       "date": "2026-11-29"
      }
     },
@@ -323,7 +323,7 @@
      "commit": "c8b09e7aa79a8cf7b58fdd257e3568a559cba6d0",
      "lag": {
       "known": true,
-      "behind": 53,
+      "behind": 57,
       "date": "2026-12-11"
      }
     }
@@ -346,14 +346,14 @@
    "about": "shaders written in X_eTaL, compiled to WGSL (new 2026-12-15; planned, nothing built yet)",
    "gh": "softwarewrighter/X_eTaL-shaders",
    "mirrored": true,
-   "head": "e88bcb3 2026-12-16 chore: complete Saga 1 step 4 (live-demo)",
+   "head": "25de279 2026-12-17 chore: complete Saga 1 step 5 (cli)",
    "pins": {
     "GPU_COMMIT": {
      "target": "X_eTaL-gpu",
      "commit": "9766314f63350d678f34dedbbc87f7be229ed48f",
      "lag": {
       "known": true,
-      "behind": 6,
+      "behind": 7,
       "date": "2026-12-03"
      }
     },
@@ -380,7 +380,7 @@
      "commit": "c8b09e7aa79a8cf7b58fdd257e3568a559cba6d0",
      "lag": {
       "known": true,
-      "behind": 53,
+      "behind": 57,
       "date": "2026-12-11"
      }
     }
@@ -394,12 +394,12 @@
    "saga": {
     "name": "proof",
     "status": "active",
-    "current_step": 5,
-    "current_slug": "005-cli",
+    "current_step": 6,
+    "current_slug": "006-interface",
     "steps": 8
    },
-   "changes": "2026-12-16",
-   "xtl_files": 45
+   "changes": "2026-12-17",
+   "xtl_files": 49
   },
   "X_eTaL-fpga": {
    "tier": "extension",
@@ -413,7 +413,7 @@
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 246,
+      "behind": 250,
       "date": "2026-11-29"
      }
     },
@@ -461,7 +461,7 @@
      "commit": "b43a5346a1fa5f433c9c2943c5cf2e960109ecac",
      "lag": {
       "known": true,
-      "behind": 34,
+      "behind": 38,
       "date": "2026-12-12"
      }
     },
@@ -514,7 +514,7 @@
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 246,
+      "behind": 250,
       "date": "2026-11-29"
      }
     }
@@ -619,24 +619,24 @@
    "about": "demonstration programs",
    "gh": "softwarewrighter/X_eTaL-demos",
    "mirrored": true,
-   "head": "aa7c166 2026-12-03 build: pin Rust in rust-toolchain.toml; just warnings, just toolchain-bump",
+   "head": "149e443 2026-12-17 saga: step 9 (xetal-bump-latest) complete",
    "pins": {
     "LIBRARIES_COMMIT": {
      "target": "X_eTaL-libraries",
-     "commit": "1973e9b22d913c883320b514c01279016e7fd435",
+     "commit": "891cc1bab3c908f82e7f24f06269d43e2a57f21a",
      "lag": {
       "known": true,
-      "behind": 34,
-      "date": "2026-11-29"
+      "behind": 0,
+      "date": "2026-12-17"
      }
     },
     "XETAL_COMMIT": {
      "target": "X_eTaL",
-     "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
+     "commit": "cb58b3dea6c5f51994a481161c6137242adab760",
      "lag": {
       "known": true,
-      "behind": 246,
-      "date": "2026-11-29"
+      "behind": 4,
+      "date": "2026-12-17"
      }
     }
    },
@@ -647,9 +647,9 @@
    "saga": {
     "name": "tuples-retrofit",
     "status": "active",
-    "current_step": 8,
-    "current_slug": "008-d19-args-landed",
-    "steps": 8
+    "current_step": 9,
+    "current_slug": "009-xetal-bump-latest",
+    "steps": 9
    },
    "changes": null,
    "xtl_files": 27
@@ -666,7 +666,7 @@
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 246,
+      "behind": 250,
       "date": "2026-11-29"
      }
     }
@@ -689,14 +689,14 @@
    "about": "video production in X_eTaL",
    "gh": "softwarewrighter/X_eTaL-video",
    "mirrored": true,
-   "head": "8ae7cd3 2026-12-17 chore: saga, al-16-args-tool done, al-17-tuples begun",
+   "head": "ec5a413 2026-12-17 asks: needless-apply lint and last-axis reduce landed (X_eTaL 2c48b28b)",
    "pins": {
     "XETAL_COMMIT": {
      "target": "X_eTaL",
      "commit": "530594b88c04101a66b088994d31732aef6b76d4",
      "lag": {
       "known": true,
-      "behind": 3,
+      "behind": 7,
       "date": "2026-12-17"
      }
     }
@@ -726,7 +726,7 @@
      "commit": "0e0787a1a090807da1a77f1c9f6d59fbbd154547",
      "lag": {
       "known": true,
-      "behind": 116,
+      "behind": 120,
       "date": "2026-12-05"
      }
     },
@@ -777,7 +777,7 @@
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 246,
+      "behind": 250,
       "date": "2026-11-29"
      }
     },
@@ -834,7 +834,7 @@
      "commit": "8e3dd8165b412972af7eb2ac165afcfda3892ea9",
      "lag": {
       "known": true,
-      "behind": 46,
+      "behind": 50,
       "date": "2026-12-11"
      }
     }
@@ -930,7 +930,7 @@
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 246,
+      "behind": 250,
       "date": "2026-11-29"
      }
     },
@@ -975,7 +975,7 @@
      "commit": "915a0756a8f73e6710aca4efad9ab521f8048178",
      "lag": {
       "known": true,
-      "behind": 87,
+      "behind": 91,
       "date": "2026-12-06"
      }
     }
@@ -1005,7 +1005,7 @@
      "commit": "d1ba8a22a06ebe1493bd0c4f636c7d540e200805",
      "lag": {
       "known": true,
-      "behind": 59,
+      "behind": 63,
       "date": "2026-12-08"
      }
     },
@@ -1116,7 +1116,7 @@
      "commit": "8c49bd809ebeabd72658bf5a9091e5424c1e09e2",
      "lag": {
       "known": true,
-      "behind": 345,
+      "behind": 349,
       "date": "2026-11-15"
      }
     }
@@ -1266,7 +1266,7 @@
      "commit": "d284a8cb226a2681dc99adbf364c8444ad34c6a2",
      "lag": {
       "known": true,
-      "behind": 628,
+      "behind": 632,
       "date": "2026-10-08"
      }
     },
@@ -2903,7 +2903,37 @@
    "kind": "bug",
    "ask": "an Int known from a shape does not mix with a Float: `{ x -> x * t_ally x }` on Floats lowers (the Int becomes a Float constant), where the evaluator says `type-mismatch`",
    "needed_by": "the evaluator is our specification, and here the compiler accepts what it refuses; the profile cannot see it, as the program holds only the Float",
-   "workaround": "documented as an exception in docs/shader-profile.md; the CLI can run the evaluator beside it (Saga 3)",
+   "workaround": "the program is checked by X_eTaL's own `xetal-types` before it is lowered (crates/shader-lower/src/source.rs)",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-gpu",
+   "file": "docs/xetal-gpu-asks.md",
+   "repo": "X_eTaL-shaders"
+  },
+  {
+   "id": "GP10",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "bug",
+   "ask": "a function that calls itself (`l:f_ := { x -> l:f_ x }`, or two that call each other) overflows the lowering's stack and ends the whole process, where its documentation says recursion is refused; so does a chain of about 8000 nested operations",
+   "needed_by": "no input should crash `xetal-shader`, nor a page that compiles in the browser (Saga 5)",
+   "workaround": "a cycle among the functions used is found in Core first, and their size is limited to 10,000 operations (crates/shader-lower/src/source.rs)",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-gpu",
+   "file": "docs/xetal-gpu-asks.md",
+   "repo": "X_eTaL-shaders"
+  },
+  {
+   "id": "GP11",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "bug",
+   "ask": "a guard whose condition is an array (`{ x -> x > 0.5 ? x` newline `0.0 }` on a vector) lowers to a `select` item by item, where the evaluator says `not-a-scalar: a condition must be a single value`",
+   "needed_by": "the compiler accepts what the specification refuses",
+   "workaround": "refused in the profile (crates/shader-profile/src/edges.rs), and with it the first position of `w_here`, which uses the same operation",
    "theme": "",
    "positional": false,
    "target": "X_eTaL-gpu",
@@ -4793,13 +4823,13 @@
   },
   {
    "id": "#1",
-   "status": "open (filed 2026-11-29, to confirm on a quiet machine)",
-   "bucket": "blocked",
+   "status": "dropped (not reproduced, 2026-12-17: on one quiet Linux machine, the same reference-loop time, X_eTaL 1998414 against cb58b3de: rotate 448 and 456 ms, reduce 271 and 187, transpose 185 and 162, scan 415 and 462, elementwise 221 and 257; 1998414 itself reads 51% to 84% slower than docs/bench.json there, so that baseline holds for the machine it was recorded on)",
+   "bucket": "declined",
    "flags": [],
    "kind": "speed (regression?)",
    "ask": "`just bench-check` at the bcdd353 pin, against docs/bench.json (recorded at 1998414): `1 o_-_2 x` on a 512 x 512 Float matrix (16 times) is about 1.6x slower (+62%, +73% in two runs), `'+ r_/_2 x` about 1.3x (+32%, +38%), `'+ s_\\_2` and elementwise +15% to +20%; the pages' own programs are within 15% (langtons-ant 42% faster). Measured with a load average near 8 on 4 cores (other builds running), so the smaller ratios may be noise; the bench's built-in programs now bind `y!` (bound-once rule) where they rebound `y`",
    "needed_by": "the showcase built-ins (tools/bench)",
-   "workaround": "none: the pin is kept (the user asked for the move); docs/bench.json not rewritten",
+   "workaround": "none needed; docs/bench.json not rewritten (recorded on the author's machine, where `just bench-check` is meant to run)",
    "theme": "",
    "positional": true,
    "target": "X_eTaL",
@@ -4928,11 +4958,11 @@
   },
   {
    "id": "#10",
-   "status": "open (X_eTaL D5: planned, Saga 31; `1j2` still bad-number at bcdd353)",
-   "bucket": "blocked",
+   "status": "declined (the user's policy, 2026-12-16: no new data types in X_eTaL; X_eTaL D5)",
+   "bucket": "declined",
    "flags": [],
    "kind": "feature",
-   "ask": "Complex numbers (planned upstream)",
+   "ask": "Complex numbers",
    "needed_by": "mandelbrot, julia",
    "workaround": "two Float planes (or two numbers) for the real and imaginary parts",
    "theme": "",
@@ -5054,7 +5084,7 @@
    "kind": "bug",
    "ask": "`xetal run --context CTX FILE` reads standard input twice: FILE's `[]R_EAD` runs once silently and again for the shown run (with input `hello`, `world` the program `l := []R_EAD @` then `l` prints `world`; with one line it fails: no more input)",
    "needed_by": "xetal-pipes (it would carry the stage's arguments)",
-   "workaround": "a copy of the stage with the arguments' line put in front",
+   "workaround": "moot: the stages read `[]ARGS`",
    "theme": "",
    "positional": true,
    "target": "X_eTaL",
@@ -5063,13 +5093,13 @@
   },
   {
    "id": "#19",
-   "status": "landed (X_eTaL D18: `[]T_RAP` with `[]R_ECOVER` recovers at the end of input, checked at bcdd353; xetal-pipes keeps its end line for now)",
+   "status": "landed (X_eTaL D18: `[]T_RAP` with `[]R_ECOVER` recovers at the end of input; used at cb58b3de)",
    "bucket": "landed",
    "flags": [],
    "kind": "feature",
    "ask": "End of input: `[]R_EAD @` at the end of standard input fails (`error[io]: []R_EAD: no more input`) and nothing can test for it or recover, so a program cannot read a stream of unknown length",
    "needed_by": "xetal-pipes (every stage reads standard input)",
-   "workaround": "the stage's wrapper appends an end line after the input; the stage reads until it",
+   "workaround": "removed: `Pipes.xtl` traps the io error at the end of input; the wrapper's end line is gone",
    "theme": "",
    "positional": true,
    "target": "X_eTaL",
@@ -5078,13 +5108,13 @@
   },
   {
    "id": "#20",
-   "status": "landed in X_eTaL, not yet at this pin (X_eTaL D19: QD10, step 248, 27387883; `[]ARGS` holds the words after FILE as boxed texts, verbatim; xetal's own options go before FILE; empty without a file; the workaround stays until `XETAL_COMMIT` moves past it)",
+   "status": "landed (X_eTaL D19: QD10, step 248, 27387883; `[]ARGS` holds the words after FILE as boxed texts; verified at cb58b3de)",
    "bucket": "landed",
    "flags": [],
    "kind": "feature",
    "ask": "Program arguments: `xetal run FILE` takes nothing after the file, and a program cannot read its arguments",
    "needed_by": "xetal-pipes (`head -n 3`, `grep NEEDLE`, `cat FILE`)",
-   "workaround": "the wrapper runs a copy of the stage with `args := \"...\"` put in front, its library found through `XETAL_PATH` (`--context` reads standard input twice, below)",
+   "workaround": "removed: each stage reads `[]ARGS` (`p:a_rgs`, one argument per line); the wrapper runs the stage itself, no copy",
    "theme": "",
    "positional": true,
    "target": "X_eTaL",
@@ -5093,8 +5123,8 @@
   },
   {
    "id": "#21",
-   "status": "open (X_eTaL D20: declined for now, B16: boxes are not ordered)",
-   "bucket": "blocked",
+   "status": "declined (X_eTaL D20, B16: boxes are not ordered; the user's policy, 2026-12-16)",
+   "bucket": "declined",
    "flags": [],
    "kind": "feature",
    "ask": "`s_ort` (and `g_rade`) of a list of boxed strings: `expected a number or Char, found Box Char`; `u_nique` and `m_atch` take boxes, sorting does not",
@@ -5485,11 +5515,11 @@
   },
   {
    "id": "#2",
-   "status": "open",
-   "bucket": "blocked",
+   "status": "landed",
+   "bucket": "landed",
    "flags": [],
    "kind": "feature",
-   "ask": "A lint for an applied group around a function name: `(r_ev)_ 1 2 3` and `('r_ev)_ 1 2 3` are a longer way to write `r_ev 1 2 3`, and no lint group reports them (all five enabled with -W, at 095b39d8); a fix would rewrite them as `r_ev 1 2 3`, as `redundant-lambda` rewrites `'{ x -> n_eg x }` as `'n_eg`. `(f)_ x` for a plain variable `f` is the way to apply a held function and is not affected (the author asked, 2026-12-04)",
+   "ask": "A lint for an applied group around a function name: `(r_ev)_ 1 2 3` and `('r_ev)_ 1 2 3` are a longer way to write `r_ev 1 2 3`, and no lint group reports them (all five enabled with -W, at 095b39d8); a fix would rewrite them as `r_ev 1 2 3`, as `redundant-lambda` rewrites `'{ x -> n_eg x }` as `'n_eg`. `(f)_ x` for a plain variable `f` is the way to apply a held function and is not affected (the author asked, 2026-12-04). Landed in X_eTaL 2c48b28b (D255, ask V5): the lint `needless-apply` (complexity, warn, with a fix); not yet in the pin (530594b8)",
    "needed_by": "al-09-functions (the applying scene shows `(r_ev)_` as the long way round)",
    "workaround": "none: the episode calls it a longer way to write reverse",
    "theme": "",
@@ -5530,13 +5560,13 @@
   },
   {
    "id": "#5",
-   "status": "open",
-   "bucket": "blocked",
+   "status": "landed",
+   "bucket": "landed",
    "flags": [],
    "kind": "feature",
-   "ask": "A reduce along the last axis whatever the rank: `'+ r_/_2 x` is `error[axis]` when `x` is a vector, so a function written for a vector of frames (a matrix of comparisons, reduced along axis 2) fails for one frame (`'+ r_/_2 5 '>= t_able 90 240 300`: axis 2 does not exist in an argument of rank 1)",
+   "ask": "A reduce along the last axis whatever the rank: `'+ r_/_2 x` is `error[axis]` when `x` is a vector, so a function written for a vector of frames (a matrix of comparisons, reduced along axis 2) fails for one frame (`'+ r_/_2 5 '>= t_able 90 240 300`: axis 2 does not exist in an argument of rank 1). Landed with no change to X_eTaL (2c48b28b, ask V3): the rank form reduces the last axis at any rank, `1 '{ '+ r_/ _r } r_ank x` (6 15 for `2 3 r_eshape r_ange 6`, 8 for `3 1 4`, checked at the pin), and the reference now shows it",
    "needed_by": "Timeline (`l:s_cene`: one frame or many)",
-   "workaround": "`e_ach` over the frames, each reduced as a vector",
+   "workaround": "`e_ach` over the frames, each reduced as a vector (the rank form can replace it)",
    "theme": "",
    "positional": true,
    "target": "X_eTaL",

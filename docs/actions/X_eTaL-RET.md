@@ -9,7 +9,7 @@ RET study (on tensors). Head: fbf948c 2026-12-15 chore: complete Saga 7 step 8 (
 
 - **Re-pin X_eTaL-libraries** (`LIBRARIES_COMMIT` is 23 commits behind, pinned 2026-12-06); then re-run the gates and drop the workarounds.
 - **Re-pin X_eTaL-tensors** (`TENSORS_COMMIT` is 17 commits behind, pinned 2026-12-11); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL** (`XETAL_COMMIT` is 46 commits behind, pinned 2026-12-11); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL** (`XETAL_COMMIT` is 50 commits behind, pinned 2026-12-11); then re-run the gates and drop the workarounds.
   - breaking since your pin, step 233, 2026-12-16: **a function name's underline goes on its first letter**. a function name underlined on a later letter (`u:ab_c`, a parameter `step_`) is error[bad-name], and the message gives the right spelling. Before moving the pin, run `xetal lint --fix FILE` with the xetal you are pinned to (2dd88be0 or later): it renames the name everywhere. The lint `underline-not-first` is gone from this version.
 - `X1` (X_eTaL): not in X_eTaL's ledger. Ask: A faster matrix product. `'+ '* i_nner` runs at about 100 ns per multiply-add (X_eTaL's own `bench/inner.xtl`: a 64 by…
 - `X2` (X_eTaL): not in X_eTaL's ledger. Ask: A memory store that keeps bytes. `xetal_store::Memory`, the store a host without a file system installs, keeps text onl…

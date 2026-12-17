@@ -8,7 +8,7 @@ tensor libraries and notebooks. Head: a686b9d 2026-12-17 chore: complete Saga 2 
 ## As an asker
 
 - **Re-pin X_eTaL-libraries** (`LIBRARIES_COMMIT` is 39 commits behind, pinned 2026-11-15); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL** (`XETAL_COMMIT` is 12 commits behind, pinned 2026-12-14); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL** (`XETAL_COMMIT` is 16 commits behind, pinned 2026-12-14); then re-run the gates and drop the workarounds.
   - breaking since your pin, step 233, 2026-12-16: **a function name's underline goes on its first letter**. a function name underlined on a later letter (`u:ab_c`, a parameter `step_`) is error[bad-name], and the message gives the right spelling. Before moving the pin, run `xetal lint --fix FILE` with the xetal you are pinned to (2dd88be0 or later): it renames the name everywhere. The lint `underline-not-first` is gone from this version.
 - `T6` (X_eTaL): not in X_eTaL's ledger. Ask: `r_ank` over no cells gives a result without the cells' axes: `s_hape 1 'r_ev r_ank 0 2 r_eshape 1` is `0`, not `0 2`,…
 

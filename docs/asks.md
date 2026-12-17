@@ -27,14 +27,14 @@ Verdicts: **approved by you**, **declined by you**, **declined by your policy** 
 
 | Stage | approved by you | declined by you | declined by your policy | your call | within policy | Total |
 | ----- | --------------- | --------------- | ----------------------- | --------- | ------------- | ----- |
-| 📝 asked | 3 |  |  | 2 | 117 | 122 |
+| 📝 asked | 3 |  |  | 2 | 118 | 123 |
 | 📅 planned | 3 |  |  |  | 46 | 49 |
-| 🔧 implemented | 1 |  |  |  | 13 | 14 |
-| ✅ closed | 1 |  |  |  | 147 | 148 |
-| ⛔ declined |  | 2 | 16 |  | 17 | 35 |
-| all | 8 | 2 | 16 | 2 | 340 | 368 |
+| 🔧 implemented |  |  |  |  | 11 | 11 |
+| ✅ closed | 2 |  |  |  | 149 | 151 |
+| ⛔ declined |  | 2 | 16 |  | 18 | 36 |
+| all | 8 | 2 | 16 | 2 | 342 | 370 |
 
-## Your call (2 asks, 4 open decisions)
+## Your call (2 asks, 6 open decisions)
 
 Asks that wait for your verdict, and the open questions in [decisions.md](decisions.md):
 
@@ -49,6 +49,8 @@ Asks that wait for your verdict, and the open questions in [decisions.md](decisi
 | [D-TEXT-BYTES](decisions.md#d-text-bytes) | P2 | Text questions still open in lang-choices section 15: normalization beyond literals, and a compact in-memory form for character arrays. | X_eTaL-libraries X16 ([]U_CHAR beyond ASCII) indirectly |
 | [D-GRAPHICS-QUESTIONS](decisions.md#d-graphics-questions) | P1 | X_eTaL-graphics' six questions to X_eTaL-extensions (G1-G8): supported third-party hosts, a registration hook, continuous drawing, API-change notices… | X_eTaL-graphics Saga 3+, evolving-game's 3D asks, try-sculta |
 | [D-ONE-XETAL](decisions.md#d-one-xetal) | P1 | Should every sibling be required to sit on one X_eTaL commit (a family-wide pin train), or may pins drift? | repositories that combine two siblings pinned at different X_eTaL commits |
+| [D-FLOAT-SCAN](decisions.md#d-float-scan) | P2 | May a scan of Floats with a built-in operand run in one pass (linear), when its rounding then differs from the definition's? | long Float scans (64 by 4096 took 14.5 s); the last open speed ask of X_eTaL-de… |
+| [D-HOST-BINDINGS](decisions.md#d-host-bindings) | P2 | The API for binding host arrays into an xetal-play run and reading results back without text (X_eTaL's Saga 23 starts with this decision). | every live page that keeps state between frames writes it as literal matrices a… |
 
 ## Approved by you (8)
 
@@ -59,7 +61,7 @@ Asks that wait for your verdict, and the open questions in [decisions.md](decisi
 | 📅 planned | X_eTaL-fpga | X_eTaL | `F5` | **A seeded left fold, and a left scan of the states** (a state machine's run: `s0 'm:s_tep f_old inputs`, the state a vector, the inputs scalars). `r… | the user, 2026-12-16 (D-SMALL-ADDS) | X_eTaL's ledger F5 (planned); X_eTaL ledger F5: planned |
 | 📝 asked | X_eTaL-gpu | X_eTaL | `G13` | **Stronger lint-time, macro-time and compile-time checks**, so that what this repository now catches at run time (on the host before an upload, or on… | the user, 2026-10-16 | X_eTaL ledger GPU13: new |
 | ✅ closed | X_eTaL-video | X_eTaL | `#1` | Reading standard input from a pipe failed after the old pin: `printf "a\\n" \| xetal run f.xtl`, where f.xtl is `[]N_GET "/dev/stdin"`, gave `error[i… | the user, 2026-12-04 | X_eTaL ledger V4: landed |
-| 🔧 implemented | X_eTaL-video | X_eTaL | `#2` | A lint for an applied group around a function name: `(r_ev)_ 1 2 3` and `('r_ev)_ 1 2 3` are a longer way to write `r_ev 1 2 3`, and no lint group re… | the user, 2026-11-28 | X_eTaL ledger V5: landed |
+| ✅ closed | X_eTaL-video | X_eTaL | `#2` | A lint for an applied group around a function name: `(r_ev)_ 1 2 3` and `('r_ev)_ 1 2 3` are a longer way to write `r_ev 1 2 3`, and no lint group re… | the user, 2026-11-28 | X_eTaL ledger V5: landed |
 | 📝 asked | X_eTaL-fine-tuning | X_eTaL-ML | `FM14` | A tiny transformer a page can run: X_eTaL-ML's micro-gpt as an importable library (its model as data, a forward pass over a short sequence, its loss;… | the user, 2026-11-14 |  |
 | 📅 planned | X_eTaL-fine-tuning | X_eTaL-ML | `FM4` | QLoRA (the NF4 codebook, double quantization, an adapter on a quantized base) and VeRA are X_eTaL-ML's Saga 6 steps quant-nf4, qlora and vera, not bu… | the user, 2026-11-05 |  |
 
@@ -70,8 +72,8 @@ The asker marks each declined (with this reason) and keeps or adopts the answer 
 | Asker | Asked of | Id | Ask | Asker's status | By | Reason | Met instead by |
 | ----- | -------- | -- | --- | -------------- | -- | ------ | -------------- |
 | X_eTaL-WSP | X_eTaL | `X1` | X_eTaL: a Float's bits as an Int and back (as Rust's `to_bits` and `from_bits`), for exact fault injection in any bit and for checking bit-identical… | not yet taken | P-SMALL | A Float's bits as an Int is a new built-in for one domain. | A Rust extension (X_eTaL-extensions) exposing to_bits and from_bits; X_eTaL-libraries Bits may wrap it. |
-| X_eTaL-demos | X_eTaL | `#10` | Complex numbers (planned upstream) | open (X_eTaL D5: planned, Saga 31; `1j2` still bad-number at bcdd353) | P-SMALL | Complex numbers are a new data type (decision D-COMPLEX, answered by this policy). | Two Float planes, as the demos do now; a Complex library over pairs of planes if a second asker appears. |
-| X_eTaL-demos | X_eTaL | `#21` | `s_ort` (and `g_rade`) of a list of boxed strings: `expected a number or Char, found Box Char`; `u_nique` and `m_atch` take boxes, sorting does not | open (X_eTaL D20: declined for now, B16: boxes are not ordered) | P-SMALL | Sorting boxed strings needs an order on boxes, which X_eTaL leaves out (its D20, rule B16). | A library sorting boxed text by a key: grade a padded character matrix and select. |
+| X_eTaL-demos | X_eTaL | `#10` | Complex numbers | declined (the user's policy, 2026-12-16: no new data types in X_eTaL;… | P-SMALL | Complex numbers are a new data type (decision D-COMPLEX, answered by this policy). | Two Float planes, as the demos do now; a Complex library over pairs of planes if a second asker appears. |
+| X_eTaL-demos | X_eTaL | `#21` | `s_ort` (and `g_rade`) of a list of boxed strings: `expected a number or Char, found Box Char`; `u_nique` and `m_atch` take boxes, sorting does not | declined (X_eTaL D20, B16: boxes are not ordered; the user's policy,… | P-SMALL | Sorting boxed strings needs an order on boxes, which X_eTaL leaves out (its D20, rule B16). | A library sorting boxed text by a key: grade a padded character matrix and select. |
 | X_eTaL-extensions | X_eTaL | `E12` | array kernels on the browser's GPU: an element-wise program over a large array (a stencil by rotates, a function of a coordinate grid) lowered throug… | open (found 2026-11-14 at X_eTaL d284a8c; for X_eTaL-gpu as much as X… | P-SMALL | Browser GPU kernels are an accelerator backend, not the language. | X_eTaL-gpu (a WGSL backend of the shared IR) with X_eTaL-graphics for drawing. |
 | X_eTaL-extensions | X_eTaL | `E4` | the time: a quad giving the current time (APL's quad TS) and a monotonic or CPU clock (quad AI) | partly landed (X_eTaL v0.1.0: `[]TS`, the time as year month day hour… | the user, 2026-12-16 (D-SMALL-ADDS) | What is left (a monotonic or CPU clock) is host I/O, not language; the wall time `[]TS` landed. | A clock in a Rust extension (X_eTaL-extensions). |
 | X_eTaL-fpga | X_eTaL | `F1` | **An accelerator IR in X_eTaL** (research7 section 2, "What belongs in XIR", and "Step 2" of PoC 1; X_eTaL-gpu's G1): a typed dataflow DAG of Input,… | open (blocker) | P-SMALL | As X_eTaL-gpu's G1: the accelerator IR does not go in X_eTaL (D-ACCEL). | The IR shared with X_eTaL-gpu, in an extension crate. |
@@ -88,7 +90,7 @@ The asker marks each declined (with this reason) and keeps or adopts the answer 
 | reasoning-from-scratch | X_eTaL | `RX3` | File operations beyond whole-file write: rename a file (atomic replace on the same file system: write a temporary file, then rename it over the targe… | not yet taken | P-SMALL | Rename, append, remove and exists are new file built-ins. | A files extension in X_eTaL-extensions (Rust std::fs), with the atomic replace there. |
 | reasoning-from-scratch | X_eTaL-libraries | `X6` | Big integers or exact rationals (filed by X_eTaL-libraries with X_eTaL; declined for now, wish list after launch) | declined | P-SMALL | A copy of X_eTaL-libraries' X6: big integers are a new data type. | A library over Int digit vectors, as for X_eTaL-libraries' X6. |
 
-## Declined upstream or withdrawn (17)
+## Declined upstream or withdrawn (18)
 
 | Asker | Asked of | Id | Ask | Asker's status | Upstream |
 | ----- | -------- | -- | --- | -------------- | -------- |
@@ -96,6 +98,7 @@ The asker marks each declined (with this reason) and keeps or adopts the answer 
 | X_eTaL-ML | X_eTaL | `M12` | Shapes in types: a matrix's type is `Float`, so code can be well-typed and shape-wrong (a spec saying 4 outputs against a 3-column weight array ran a… | declined | X_eTaL ledger M12: declined |
 | X_eTaL-algorithms | X_eTaL | `X4` | Asked: `n_wise` with a comparison over Floats or Chars (`2 '<= n_wise v`, is each neighbor pair in order?), refused at type check because `n_wise` is… | dropped, 2026-12-01: not a language change |  |
 | X_eTaL-data-structures | X_eTaL | `DS1` | Recursive types, so a SICP cons list of nested pairs could be built to any depth | dropped (2026-11-28, by the policy above) | X_eTaL ledger DS1: declined |
+| X_eTaL-demos | X_eTaL | `#1` | `just bench-check` at the bcdd353 pin, against docs/bench.json (recorded at 1998414): `1 o_-_2 x` on a 512 x 512 Float matrix (16 times) is about 1.6… | dropped (not reproduced, 2026-12-17: on one quiet Linux machine, the… |  |
 | X_eTaL-games | X_eTaL | `#6` | Named dyadic trains (still so at f823212): `u:s_ign := [> - <]` is monadic only, so a dyadic fork must be written inline in a lambda (`{ t g -> t [<… | dropped |  |
 | X_eTaL-gpu | X_eTaL | `G3` | **Shapes known statically** (X_eTaL-ML's M12 asked the same for shape-correctness): the lowering needs each array's shape at compile time, at least f… | declined by X_eTaL (GPU3: T7, array types are rank-erased and shapes… | X_eTaL ledger GPU3: declined |
 | X_eTaL-tensors | X_eTaL | `T1` | A comparison's result has an open numeric type (`(Num b, Truthy b)`), so a shape computed with one infers a result type the caller must fix: `p + (p… | dropped: declined upstream (2026-12-11, X_eTaL step 274's note: the `… | X_eTaL ledger T1: declined |
@@ -110,7 +113,7 @@ The asker marks each declined (with this reason) and keeps or adopts the answer 
 | X_eTaL-ML | X_eTaL-fine-tuning | `FM8` |  | not planned |  |
 | X_eTaL-ML | X_eTaL-fine-tuning | `FM9` |  | not planned |  |
 
-## Implemented, not yet verified (14)
+## Implemented, not yet verified (11)
 
 Landed upstream; the asker re-pins, re-runs its gates, drops the workaround and marks the ask landed with the commit. Grouped by asker, who has to act.
 
@@ -119,7 +122,6 @@ Landed upstream; the asker re-pins, re-runs its gates, drops the workaround and 
 | X_eTaL-algorithms | X_eTaL | `X1` | An in-place update when the array has one owner, for `a_mend` and for appending by `c_at`: today every `v a_mend (i, x)` copies the whole array, also… | landed upstream 2026-12-05 (X_eTaL b9b39ee8, its step 225, D236; its… | within policy |  |
 | X_eTaL-data-structures | X_eTaL | `DS3` | Reuse an array's storage when nothing else holds it, for `a_mend` and for extending by `c_at`: today each copies the whole array, so a push or one am… | open, a priority; one ask with X_eTaL-algorithms' X1 (the same text i… | within policy | X_eTaL ledger DS3: landed |
 | X_eTaL-data-structures | X_eTaL | `DS4` | Reading one item costs the whole array: `i s_elect v` and `f_irst v` on a stored vector (built by `a_mend`, `c_at`, `g_rade`, arithmetic, ...) take t… | open (X_eTaL-algorithms cites it, not filed twice) | within policy | X_eTaL ledger DS4: landed |
-| X_eTaL-demos | X_eTaL | `#20` | Program arguments: `xetal run FILE` takes nothing after the file, and a program cannot read its arguments | landed in X_eTaL, not yet at this pin (X_eTaL D19: QD10, step 248, 27… | within policy | X_eTaL ledger D19: landed |
 | X_eTaL-extensions | X_eTaL | `E14` | a notice when the evaluator's public Rust types change: X_eTaL step 202 (D211) added `Value::Range` (a lazy `r_ange n` or `o_ffsets n`) to `xetal_val… | open again (X_eTaL's ledger marks it landed, 2026-11-29: changes to `… | within policy | X_eTaL ledger E14: landed |
 | X_eTaL-fpga | X_eTaL | `F11` | **X_eTaL commits its generated site to `main`**: `pages/` (the live demo's HTML, its wasm, the `xetal doc` site) is built locally and committed, and… | open | within policy | X_eTaL ledger F11: landed |
 | X_eTaL-fpga | X_eTaL | `F6` | **Typed, shaped data files in and out** (narrowed 2026-10-07, `docs/calc-approaches.md` section 3). Input is covered today: literals, `@ i_nclude< "f… | open (planned upstream, not blocking) | within policy | X_eTaL ledger F6: landed |
@@ -127,15 +129,13 @@ Landed upstream; the asker re-pins, re-runs its gates, drops the workaround and 
 | X_eTaL-libraries | X_eTaL | `X16` | `[]U_CHAR` beyond ASCII: it takes codes 0 to 127 (`[]U_CHAR 200` is `error[domain]`), so text outside ASCII cannot be made from codes, nor its case c… | open (upstream ledger at bcdd353: planned, deferred with Unicode text… | within policy | X_eTaL ledger X16: landed |
 | X_eTaL-libraries | X_eTaL | `X23` | An empty result typed `Char` that is a numeric empty at run time: `f_ormat` of an empty number vector (typed `a -> Char`), `e_nlist` of no boxes, and… | open | within policy | X_eTaL ledger X23: landed |
 | X_eTaL-shaders | X_eTaL-gpu | `GP8` | `lower_function` told which file its text is from (and which libraries to search), as `xetal_program::load_with` is. Today it loads under the name `g… | not yet taken | within policy | landed in X_eTaL-gpu 58691b5 (2026-12-16): lower_function_in, a function of a program fil… |
-| X_eTaL-video | X_eTaL | `#2` | A lint for an applied group around a function name: `(r_ev)_ 1 2 3` and `('r_ev)_ 1 2 3` are a longer way to write `r_ev 1 2 3`, and no lint group re… | open | approved by you | X_eTaL ledger V5: landed |
-| X_eTaL-video | X_eTaL | `#5` | A reduce along the last axis whatever the rank: `'+ r_/_2 x` is `error[axis]` when `x` is a vector, so a function written for a vector of frames (a m… | open | within policy | X_eTaL ledger V3: landed |
 | reasoning-from-scratch | X_eTaL | `RX1` | Read a file's bytes as an Int vector (0 to 255), with an offset and a length, so a range of a large binary file can be read without loading it whole | not yet taken | within policy | X_eTaL ledger RX1: landed |
 
-## Asked, not yet planned (122)
+## Asked, not yet planned (123)
 
 Grouped by the repository asked, which has to plan each one (a saga step or a queued saga) or decline it with a reason.
 
-### Asked of X_eTaL (32)
+### Asked of X_eTaL (31)
 
 | Asker | Id | Ask | Asker's status | Verdict | Where | First seen |
 | ----- | -- | --- | -------------- | ------- | ----- | ---------- |
@@ -146,7 +146,6 @@ Grouped by the repository asked, which has to plan each one (a saga step or a qu
 | X_eTaL-RET | `X2` | A memory store that keeps bytes. `xetal_store::Memory`, the store a host without a file system installs, keeps text only: `put_bytes` refuses bytes t… | open (found 2026-12-08, at dec771e; not landed at 15bfe83 or at 8e3dd… | within policy |  | 2026-12-08 |
 | X_eTaL-WSL | `X1` | X_eTaL Saga 22 (vector kernels; its ask M16): a kernel for `'+ '* i_nner` on Float matrices; this repository adds its numbers (training a zoo member)… | not yet taken; to be measured (Saga 1 step 3) | within policy |  | 2026-12-13 |
 | X_eTaL-data-structures | `DS5` | A scan of Floats takes O(n^2): `'+ s_\ f_loat r_ange n` takes 0.73 s at n = 2000 and 56 s at 16000 (Ints: 0.18 s at 16000), apparently every running… | open | within policy |  | 2026-12-05 |
-| X_eTaL-demos | `#1` | `just bench-check` at the bcdd353 pin, against docs/bench.json (recorded at 1998414): `1 o_-_2 x` on a 512 x 512 Float matrix (16 times) is about 1.6… | open (filed 2026-11-29, to confirm on a quiet machine) | within policy |  | 2026-10-01 |
 | X_eTaL-extensions | `E13` | a fix for `rebind` (a name is bound once, M1): `xetal lint --fix` or `xetal migrate` rewriting the sure cases -- an effect result nothing reads to `_… | open (found 2026-11-15 at X_eTaL 8c49bd8) | within policy | X_eTaL ledger E13: new | 2026-11-15 |
 | X_eTaL-fpga | `F12` | **`xetal doc --out` names a library's pages by its path as found, so an absolute `XETAL_PATH` puts the build machine's directories in page names and… | open | within policy | X_eTaL ledger F12: new | 2026-10-08 |
 | X_eTaL-fpga | `F13` | **`f_ormat` of a tuple** (and through it the Check library's `k:i_s`): at the pin, `f_ormat (1, 2)` is "expected an array, found a tuple", though TU6… | open | within policy | X_eTaL ledger F13: new | 2026-10-08 |
@@ -230,13 +229,15 @@ Grouped by the repository asked, which has to plan each one (a saga step or a qu
 | ----- | -- | --- | -------------- | ------- | ----- | ---------- |
 | X_eTaL-manifolds | `GF2` | `docs/new-eyes.md`, the checklist a page is written and read against: its general part (the reader's assumed knowledge, plain explanations, a worked… | not yet taken (nothing in X_eTaL-fine-tuning 8c3f245 or X_eTaL-ML 2d2… | within policy |  | 2026-11-06 |
 
-### Asked of X_eTaL-gpu (10)
+### Asked of X_eTaL-gpu (12)
 
 | Asker | Id | Ask | Asker's status | Verdict | Where | First seen |
 | ----- | -- | --- | -------------- | ------- | ----- | ---------- |
 | X_eTaL-circuits | `G1` | When X_eTaL-extensions' shared array-file crate (ask X2 there) lands, use it in place of `components/xir/src/binary.rs`, at that repository's next mo… | not yet taken (waits for X2) | within policy |  | 2026-11-18 |
 | X_eTaL-circuits | `G2` | Captures written here are f32, axes `layer head query key`, row-major, rank 4, so they can be bound as they are (`gp:b_indFile`, f32 widening to a de… | not yet taken | within policy |  | 2026-11-18 |
 | X_eTaL-shaders | `GP1` | `components/lower` and `components/xir` kept building on the X_eTaL that X_eTaL-graphics and X_eTaL-extensions pin (c8b09e7a today: it does), and the… | not yet taken | within policy |  | 2026-12-15 |
+| X_eTaL-shaders | `GP10` | a function that calls itself (`l:f_ := { x -> l:f_ x }`, or two that call each other) overflows the lowering's stack and ends the whole process, wher… | not yet taken | within policy |  | 2026-12-17 |
+| X_eTaL-shaders | `GP11` | a guard whose condition is an array (`{ x -> x > 0.5 ? x` newline `0.0 }` on a vector) lowers to a `select` item by item, where the evaluator says `n… | not yet taken | within policy |  | 2026-12-17 |
 | X_eTaL-shaders | `GP2` | a tuple result as several program outputs: `{ p c -> ((p c_at 0.0 1.0), c) }` is refused with "the function gives a tuple, which the device cannot re… | not yet taken (its own G9 asks X_eTaL the same) | within policy |  | 2026-12-15 |
 | X_eTaL-shaders | `GP3` | map operations for `a_tan`, `t_anh`, `e_rf` and `c_eiling`: each refused as "outside the subset the device runs" | not yet taken | within policy |  | 2026-12-15 |
 | X_eTaL-shaders | `GP4` | an opaque operation: a named function the caller registers, with its result type, kept in XIR as a call and given meaning by the backend (texture sam… | not yet taken | within policy |  | 2026-12-15 |
@@ -400,6 +401,6 @@ Grouped by the repository doing the work.
 | X_eTaL-fine-tuning | `FL2` | Matrix has the product, determinant, solve and inverse, but no spectrum. Asked: the eigenvalues and eigenvectors of a symmetric matrix and, from them… | planned | within policy |  | 2026-11-05 |
 | X_eTaL-fine-tuning | `FL3` | Subspace geometry in Matrix (`docs/research4.txt`; with FL2): the projection of a vector or a matrix's rows onto the span of some rows, and what is l… | planned | within policy |  | 2026-11-05 |
 
-## Closed (148)
+## Closed (151)
 
 Listed in [finished.md](finished.md).

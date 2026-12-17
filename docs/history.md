@@ -14,8 +14,8 @@ xychart-beta
     title "Asks opened (bars) and completed (line) per week"
     x-axis ["09-28", "10-05", "10-12", "10-19", "10-26", "11-02", "11-09", "11-16", "11-23", "11-30", "12-07", "12-14"]
     y-axis "asks" 0 --> 69
-    bar [53, 55, 15, 16, 6, 42, 9, 21, 52, 25, 64, 28]
-    line [24, 15, 6, 1, 7, 9, 12, 18, 26, 10, 11, 12]
+    bar [53, 55, 15, 16, 6, 42, 9, 21, 52, 25, 64, 30]
+    line [24, 15, 6, 1, 7, 9, 12, 18, 26, 10, 11, 14]
 ```
 
 | Week of | Opened | 🟢 Completed | 🔵 Declined or removed | Open at the end |
@@ -31,7 +31,7 @@ xychart-beta
 | 2026-11-23 | 52 | 26 | 2 | 135 |
 | 2026-11-30 | 25 | 10 | 4 | 146 |
 | 2026-12-07 | 64 | 11 | 11 | 188 |
-| 2026-12-14 | 28 | 12 | 1 | 203 |
+| 2026-12-14 | 30 | 14 | 4 | 200 |
 
 ## By asker
 
@@ -45,7 +45,7 @@ xychart-beta
 | X_eTaL-algorithms | 2026-11-28 | 2026-12-05 | 10 | 6 | 1 |
 | X_eTaL-circuits | 2026-11-18 | 2026-11-18 | 6 | 0 | 0 |
 | X_eTaL-data-structures | 2026-11-28 | 2026-12-13 | 14 | 5 | 1 |
-| X_eTaL-demos | 2026-10-01 | 2026-12-03 | 22 | 21 | 0 |
+| X_eTaL-demos | 2026-10-01 | 2026-12-17 | 22 | 21 | 3 |
 | X_eTaL-extensions | 2026-10-02 | 2026-12-12 | 14 | 9 | 0 |
 | X_eTaL-fine-tuning | 2026-11-05 | 2026-11-29 | 18 | 5 | 5 |
 | X_eTaL-fpga | 2026-10-06 | 2026-11-29 | 15 | 1 | 0 |
@@ -56,9 +56,9 @@ xychart-beta
 | X_eTaL-libraries | 2026-10-02 | 2026-12-17 | 25 | 20 | 0 |
 | X_eTaL-manifolds | 2026-11-06 | 2026-12-10 | 20 | 3 | 0 |
 | X_eTaL-microservices | 2026-11-25 | 2026-12-05 | 15 | 5 | 3 |
-| X_eTaL-shaders | 2026-12-15 | 2026-12-15 | 15 | 0 | 0 |
+| X_eTaL-shaders | 2026-12-15 | 2026-12-17 | 17 | 0 | 0 |
 | X_eTaL-tensors | 2026-11-28 | 2026-12-16 | 10 | 4 | 1 |
-| X_eTaL-video | 2026-11-12 | 2026-12-17 | 5 | 6 | 0 |
+| X_eTaL-video | 2026-11-12 | 2026-12-17 | 5 | 8 | 0 |
 | evolving-game | 2026-11-15 | 2026-12-12 | 29 | 10 | 0 |
 | reasoning-from-scratch | 2026-12-11 | 2026-12-17 | 20 | 0 | 2 |
 | try-sculta | 2026-12-07 | 2026-12-15 | 20 | 5 | 10 |
@@ -86,8 +86,8 @@ xychart-beta
 | X_eTaL-circuits | X_eTaL-ML | 2 | 2026-11-20 | 2026-11-29 |
 | X_eTaL-data-structures | X_eTaL | 3 | 2026-11-28 | 2026-12-13 |
 | X_eTaL-data-structures | X_eTaL-libraries | 2 | 2026-11-28 | 2026-12-13 |
-| X_eTaL-demos | X_eTaL | 6 | 2026-10-04 | 2026-11-29 |
-| X_eTaL-demos | X_eTaL-libraries | 2 | 2026-10-09 | 2026-11-29 |
+| X_eTaL-demos | X_eTaL | 7 | 2026-10-04 | 2026-12-17 |
+| X_eTaL-demos | X_eTaL-libraries | 3 | 2026-10-09 | 2026-12-17 |
 | X_eTaL-extensions | X_eTaL | 6 | 2026-10-05 | 2026-12-12 |
 | X_eTaL-extensions | X_eTaL-fpga | 1 | 2026-11-01 | 2026-11-01 |
 | X_eTaL-extensions | X_eTaL-gpu | 1 | 2026-10-15 | 2026-10-15 |
@@ -155,6 +155,13 @@ xychart-beta
 
 | Date |  | Asker | Asked of | Id | Became | Ask | Commit |
 | ---- |  | ----- | -------- | -- | ------ | --- | ------ |
+| 2026-12-17 | 🔵 | X_eTaL-demos | X_eTaL | `#1` | declined | `just bench-check` at the bcdd353 pin, against docs/bench.json (recorded at 1998414): `1… | `db4c0849` |
+| 2026-12-17 | 🔵 | X_eTaL-demos | X_eTaL | `#10` | declined | Complex numbers | `db4c0849` |
+| 2026-12-17 | 🔵 | X_eTaL-demos | X_eTaL | `#21` | declined | `s_ort` (and `g_rade`) of a list of boxed strings: `expected a number or Char, found Box… | `db4c0849` |
+| 2026-12-17 | 🟢 | X_eTaL-video | X_eTaL | `#2` | completed | A lint for an applied group around a function name: `(r_ev)_ 1 2 3` and `('r_ev)_ 1 2 3`… | `ec5a4137` |
+| 2026-12-17 | 🟢 | X_eTaL-video | X_eTaL | `#5` | completed | A reduce along the last axis whatever the rank: `'+ r_/_2 x` is `error[axis]` when `x` is… | `ec5a4137` |
+| 2026-12-17 | 🔴 | X_eTaL-shaders | X_eTaL-gpu | `GP10` | opened | a function that calls itself (`l:f_ := { x -> l:f_ x }`, or two that call each other) ove… | `5564a6fa` |
+| 2026-12-17 | 🔴 | X_eTaL-shaders | X_eTaL-gpu | `GP11` | opened | a guard whose condition is an array (`{ x -> x > 0.5 ? x` newline `0.0 }` on a vector) lo… | `5564a6fa` |
 | 2026-12-17 | 🔴 | reasoning-from-scratch | X_eTaL | `RX4` | opened | A way for `[]X_GET` (and `d_ata<`) to read a relative path from the working directory, as… | `e282877d` |
 | 2026-12-17 | 🔴 | reasoning-from-scratch | X_eTaL | `RX5` | opened | A function with a guard whose branch signals gets `Never` as its result type and element… | `e282877d` |
 | 2026-12-17 | 🟢 | X_eTaL-gpu | X_eTaL | `G14` | completed | **`xetal lint --fix` drops an `underline-not-first` fix when an imported library has a lo… | `41d5be73` |
@@ -188,10 +195,3 @@ xychart-beta
 | 2026-12-15 | 🔴 | X_eTaL-shaders | X_eTaL-graphics | `GR3` | opened | a shader as a resource of the facade: load one from its artifacts, set it on a mesh, chan… | `7276c7aa` |
 | 2026-12-15 | 🔴 | X_eTaL-shaders | X_eTaL-graphics | `GR4` | opened | its plan's research track lists "X_eTaL to WGSL shader generation": point it here | `7276c7aa` |
 | 2026-12-15 | 🔴 | X_eTaL-shaders | X_eTaL-libraries | `L1` | opened | Vector3's arithmetic apart from its checks, so that one definition serves the CPU and a s… | `7276c7aa` |
-| 2026-12-15 | 🔴 | reasoning-from-scratch | X_eTaL | `RX3` | opened | File operations beyond whole-file write: rename a file (atomic replace on the same file s… | `b8f3c864` |
-| 2026-12-14 | 🟢 | X_eTaL-ML | reasoning | `RM5` | completed |  | `456250f9` |
-| 2026-12-14 | 🔵 | X_eTaL-tensors | X_eTaL | `T1` | declined | A comparison's result has an open numeric type (`(Num b, Truthy b)`), so a shape computed… | `e6727fcc` |
-| 2026-12-14 | 🟡 | X_eTaL-ML | reasoning | `RM1` | opened |  | `4b176939` |
-| 2026-12-14 | 🟡 | X_eTaL-ML | reasoning | `RM2` | opened |  | `4b176939` |
-| 2026-12-14 | 🟡 | X_eTaL-ML | reasoning | `RM3` | opened |  | `4b176939` |
-| 2026-12-14 | 🟢 | X_eTaL-ML | reasoning | `RM4` | opened |  | `4b176939` |
