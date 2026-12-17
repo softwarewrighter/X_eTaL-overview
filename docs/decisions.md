@@ -5,7 +5,7 @@
 
 Questions the agents cannot settle themselves: a language choice, a policy, a scope call. Each says who raised it, the context, the options and a recommendation. Answer by editing `data/decisions.toml` (state, answer, date) or tell an agent the answer; the agent records it there and in the repository it governs (for the language: X_eTaL's docs/lang-choices.md).
 
-## Open (5)
+## Open (4)
 
 | Id | Priority | Question | Raised by | Blocks |
 | -- | -------- | -------- | --------- | ------ |
@@ -13,9 +13,8 @@ Questions the agents cannot settle themselves: a language choice, a policy, a sc
 | [D-TEXT-BYTES](#d-text-bytes) | P2 | Text questions still open in lang-choices section 15: normalization beyond literals, and a compact in-memory form for character arrays. | X_eTaL (lang-choices section 15) | X_eTaL-libraries X16 ([]U_CHAR beyond ASCII) indirectly |
 | [D-GRAPHICS-QUESTIONS](#d-graphics-questions) | P1 | X_eTaL-graphics' six questions to X_eTaL-extensions (G1-G8): supported third-party hosts, a registration hook, continuous drawing, API-chan… | X_eTaL-graphics | X_eTaL-graphics Saga 3+, evolving-game's 3D asks, try-sculta |
 | [D-ONE-XETAL](#d-one-xetal) | P1 | Should every sibling be required to sit on one X_eTaL commit (a family-wide pin train), or may pins drift? | evolving-game (#1 to X_eTaL-graphics: 'One X_eTaL', its rule D11) | repositories that combine two siblings pinned at different X_eTaL commits |
-| [D-PIN-CYCLE](#d-pin-cycle) | P1 | X_eTaL-extensions pins X_eTaL-gpu and X_eTaL-fpga, and both pin it back. Break the cycle, and adopt the dependency rules for the GPU and gr… | X_eTaL-graphics' agent, relayed by the user (2026-12-17); confirmed from the pin files | a family-wide pin train (D-ONE-XETAL); X_eTaL-gpu re-pinning extensions (273 commits behind) |
 
-## Answered (5)
+## Answered (6)
 
 | Id | Priority | Question | Raised by | Blocks |
 | -- | -------- | -------- | --------- | ------ |
@@ -24,6 +23,7 @@ Questions the agents cannot settle themselves: a language choice, a policy, a sc
 | [D-COMPLEX](#d-complex) | P2 | Complex numbers: build them (X_eTaL Saga 31), and as a built-in type or through the type-extension mechanism? | X_eTaL (lang-choices section 15); asked by X_eTaL-demos (mandelbrot, julia) | X_eTaL-demos #10; FFT work |
 | [D-ACCEL](#d-accel) | P1 | Where does the accelerator IR live: in X_eTaL (components/accel) or in an extension repository, with X_eTaL only giving a stable Core dump? | X_eTaL-gpu (G1, G2, G4, G6) and X_eTaL-fpga (F1, F2, F4, F7) | 8 asks across two repositories, most marked blocked |
 | [D-SMALL-ADDS](#d-small-adds) | P2 | Three asks want a new built-in or notation in X_eTaL. Approve or decline each (policy P-SMALL leaves new built-ins to you). | X_eTaL-overview (policy P-SMALL, 2026-12-16) | X_eTaL-fpga F5, X_eTaL-video #4, X_eTaL-extensions E4 |
+| [D-PIN-CYCLE](#d-pin-cycle) | P1 | X_eTaL-extensions pins X_eTaL-gpu and X_eTaL-fpga, and both pin it back. Break the cycle, and adopt the dependency rules for the GPU and gr… | X_eTaL-graphics' agent, relayed by the user (2026-12-17); confirmed from the pin files | a family-wide pin train (D-ONE-XETAL); X_eTaL-gpu re-pinning extensions (273 commits behind) |
 
 ### D-HUB
 
@@ -182,7 +182,7 @@ Answer (2026-12-16): The user took the recommendation: approve F5 (a seeded left
 
 **X_eTaL-extensions pins X_eTaL-gpu and X_eTaL-fpga, and both pin it back. Break the cycle, and adopt the dependency rules for the GPU and graphics repositories?**
 
-State: open · priority P1 · raised by X_eTaL-graphics' agent, relayed by the user (2026-12-17); confirmed from the pin files (docs/repos.md, Pin cycles) · blocks: a family-wide pin train (D-ONE-XETAL); X_eTaL-gpu re-pinning extensions (273 commits behind)
+State: answered · priority P1 · raised by X_eTaL-graphics' agent, relayed by the user (2026-12-17); confirmed from the pin files (docs/repos.md, Pin cycles) · blocks: a family-wide pin train (D-ONE-XETAL); X_eTaL-gpu re-pinning extensions (273 commits behind)
 
 Context: X_eTaL-gpu is a native extension built on X_eTaL-extensions' SDK (XETAL_EXTENSIONS_COMMIT ee082313, from 2026-10-12), so it sits above extensions. But X_eTaL-extensions also pins X_eTaL-gpu (GPU_COMMIT 3910b5e, 2026-10-14) for library code that its scripts/libraries.sh fetches and for the Blender gpu-core tool. The overview's cycle check (2026-12-17) found X_eTaL-fpga in the same cycle, which the relayed analysis did not cover: X_eTaL-extensions pins it (FPGA_COMMIT 8eeedf3d, 2026-10-27) and it pins X_eTaL-extensions (XETAL_EXTENSIONS_COMMIT 0917dfae); X_eTaL-extensions uses it in its Blender extension, which runs X_eTaL-fpga's Verilog under iverilog (extensions/blender/docs/README.md). A cycle means neither can move its pin to the other's newest without the other moving first. The intended order: X_eTaL, X_eTaL-libraries, X_eTaL-extensions (SDK, xetal-x), then X_eTaL-gpu (with X_eTaL-ML), X_eTaL-graphics, and X_eTaL-shaders (on gpu and graphics), then the apps (try-sculta and others).
 
@@ -194,3 +194,5 @@ Options:
 - Rules either way: X_eTaL-gpu never pins X_eTaL-graphics or X_eTaL-shaders (shared needs go as asks, as X_eTaL-shaders' GP7 does); X_eTaL-graphics never pins X_eTaL-shaders (compiled shaders are handed over as files; the interface files describe graphics' pipelines and live in X_eTaL-graphics; tests drawing X_eTaL-shaders' shaders live in X_eTaL-shaders, or are copied into graphics as data).
 
 Recommendation: A, and adopt the rules: a pin graph that is a DAG lets every repository re-pin from the bottom up, which a family pin train needs. The overview now reports any pin cycle on docs/repos.md and on the action pages of the repositories in it.
+
+Answer (2026-12-17): The user took the recommendation (A and the rules). X_eTaL-extensions drops GPU_COMMIT and FPGA_COMMIT; what it uses from each (the gpu library code that scripts/libraries.sh fetches, the Blender gpu-core tool, the Blender extension's run of X_eTaL-fpga's Verilog under iverilog) moves into that repository. X_eTaL-gpu never pins X_eTaL-graphics or X_eTaL-shaders (shared needs go as asks); X_eTaL-graphics never pins X_eTaL-shaders (compiled shaders are handed over as files, the interface files live in X_eTaL-graphics, tests drawing X_eTaL-shaders' shaders live there or are copied into graphics as data).

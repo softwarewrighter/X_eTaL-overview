@@ -34,7 +34,7 @@ Verdicts: **approved by you**, **declined by you**, **declined by your policy** 
 | ⛔ declined |  | 2 | 16 |  | 17 | 35 |
 | all | 8 | 2 | 16 |  | 342 | 368 |
 
-## Your call (0 asks, 5 open decisions)
+## Your call (0 asks, 4 open decisions)
 
 Asks that wait for your verdict, and the open questions in [decisions.md](decisions.md):
 
@@ -47,7 +47,6 @@ Asks that wait for your verdict, and the open questions in [decisions.md](decisi
 | [D-TEXT-BYTES](decisions.md#d-text-bytes) | P2 | Text questions still open in lang-choices section 15: normalization beyond literals, and a compact in-memory form for character arrays. | X_eTaL-libraries X16 ([]U_CHAR beyond ASCII) indirectly |
 | [D-GRAPHICS-QUESTIONS](decisions.md#d-graphics-questions) | P1 | X_eTaL-graphics' six questions to X_eTaL-extensions (G1-G8): supported third-party hosts, a registration hook, continuous drawing, API-change notices… | X_eTaL-graphics Saga 3+, evolving-game's 3D asks, try-sculta |
 | [D-ONE-XETAL](decisions.md#d-one-xetal) | P1 | Should every sibling be required to sit on one X_eTaL commit (a family-wide pin train), or may pins drift? | repositories that combine two siblings pinned at different X_eTaL commits |
-| [D-PIN-CYCLE](decisions.md#d-pin-cycle) | P1 | X_eTaL-extensions pins X_eTaL-gpu and X_eTaL-fpga, and both pin it back. Break the cycle, and adopt the dependency rules for the GPU and graphics rep… | a family-wide pin train (D-ONE-XETAL); X_eTaL-gpu re-pinning extensions (273 co… |
 
 ## Approved by you (8)
 

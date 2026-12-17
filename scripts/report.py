@@ -37,6 +37,8 @@ def load():
     ledger = tomllib.load(open(ROOT / "data/asks.toml", "rb"))
     snap["policies"] = ledger.get("policy", [])
     snap["verdicts"] = ledger.get("ask", [])
+    snap["decision_actions"] = {k: v for k, v in decs.get("decision_actions", {}).items()
+                                if any(d["id"] == k and d.get("state") == "answered" for d in decs.get("decision", []))}
     return snap, hist, feats, decs
 
 
@@ -290,7 +292,7 @@ def cycle_lines(snap, cycles, only=None):
                 if p["target"] in c:
                     pins.append(f'{r} pins {p["target"]} (`{f}` = `{p["commit"][:8]}`)')
         lines.append(f'- **Pin cycle: {" <-> ".join(c)}**: ' + "; ".join(pins)
-                     + ". A pin graph must be a DAG; see decision D-PIN-CYCLE.")
+                     + ". A pin graph must be a DAG (decision D-PIN-CYCLE).")
     return lines
 
 
@@ -634,6 +636,9 @@ def actions(snap, seen):
             elif lag and not lag.get("known"):
                 todo.append(f'- **Fix the pin** `{f}`: `{p["commit"]}` is not a commit of {p["target"]}\'s default branch.')
         todo += cycle_lines(snap, pin_cycles(snap), only=n)
+        for did, acts in snap.get("decision_actions", {}).items():
+            if n in acts:
+                todo.append(f'- **Decided ({did})**: {esc(acts[n])}')
         for a in mine:
             v = "" if verdict_of(a) in ("declined", "policy-declined") else verdict(a)
             if v and not v.startswith("landed upstream"):

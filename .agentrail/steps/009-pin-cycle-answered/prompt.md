@@ -1,0 +1,1 @@
+Record the user's answer to D-PIN-CYCLE (2026-12-17, 'Take my recommendation'): X_eTaL-extensions drops GPU_COMMIT and FPGA_COMMIT, moving what it uses into those repositories; the DAG rules for X_eTaL-gpu and X_eTaL-graphics. Let an answered decision carry per-repository actions that the action pages show, so each affected repository's agent learns its part; publish.

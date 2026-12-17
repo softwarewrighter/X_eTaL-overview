@@ -140,7 +140,7 @@ flowchart BT
 
 ## Pin cycles
 
-- **Pin cycle: X_eTaL-extensions <-> X_eTaL-fpga <-> X_eTaL-gpu**: X_eTaL-extensions pins X_eTaL-fpga (`FPGA_COMMIT` = `8eeedf3d`); X_eTaL-extensions pins X_eTaL-gpu (`GPU_COMMIT` = `3910b5e2`); X_eTaL-fpga pins X_eTaL-extensions (`XETAL_EXTENSIONS_COMMIT` = `0917dfae`); X_eTaL-gpu pins X_eTaL-extensions (`XETAL_EXTENSIONS_COMMIT` = `ee082313`). A pin graph must be a DAG; see decision D-PIN-CYCLE.
+- **Pin cycle: X_eTaL-extensions <-> X_eTaL-fpga <-> X_eTaL-gpu**: X_eTaL-extensions pins X_eTaL-fpga (`FPGA_COMMIT` = `8eeedf3d`); X_eTaL-extensions pins X_eTaL-gpu (`GPU_COMMIT` = `3910b5e2`); X_eTaL-fpga pins X_eTaL-extensions (`XETAL_EXTENSIONS_COMMIT` = `0917dfae`); X_eTaL-gpu pins X_eTaL-extensions (`XETAL_EXTENSIONS_COMMIT` = `ee082313`). A pin graph must be a DAG (decision D-PIN-CYCLE).
 
 ## Each repository
 

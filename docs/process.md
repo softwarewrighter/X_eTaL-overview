@@ -121,6 +121,8 @@ policy call) goes into this repository's `data/decisions.toml` with
 context, options and a recommendation, and the ask or step that waits
 names its id. The user answers there (or in a session); the agent
 records the answer where it governs.
+An answered decision may carry `[decision_actions.<id>]`: what each
+repository does about it, shown on that repository's action page.
 
 ## 7. What this repository does
 
