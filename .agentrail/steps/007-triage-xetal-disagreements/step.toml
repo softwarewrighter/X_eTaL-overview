@@ -1,4 +1,4 @@
-number = 6
+number = 7
 slug = "triage-xetal-disagreements"
 status = "pending"
 description = "Walk docs/status.md Disagreements; record the action for each in the asker's ..."

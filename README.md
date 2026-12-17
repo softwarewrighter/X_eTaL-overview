@@ -11,6 +11,13 @@ next. It also queues the decisions only the user can make.
 
 ## Where to look
 
+**Live dashboard:** <https://softwarewrighter.github.io/X_eTaL-overview/>,
+every ask as a spreadsheet with colored cells: sort by any column, filter
+by stage, verdict, asker, repository asked, kind, X_eTaL's ledger or
+disagreement, search the text, click a count in the totals to filter by
+it, and share a view by its address. It also shows the open and answered
+decisions and the policy.
+
 | Page | What it shows |
 | ---- | ------------- |
 | [docs/asks.md](docs/asks.md) | The asks ledger: every ask's stage (asked, planned, implemented, closed, declined) and your verdict (approved, declined, declined by your policy, your call), with the policy that keeps the language small |
@@ -32,6 +39,8 @@ scripts/mirror.sh      # bare mirrors of every repo, from GitHub (SSH)
 MIRROR_URL=https://github.com/ scripts/mirror.sh   # the same over HTTPS
 .venv/bin/python scripts/collect.py   # data/snapshot.json, data/history.json
 .venv/bin/python scripts/report.py    # docs/
+.venv/bin/python scripts/site.py      # the dashboard into pages/ (not tracked)
+scripts/publish.sh     # pages/ as the gh-pages branch, from a clean, pushed main
 ```
 
 The pages are generated. To change them, edit `repos.toml` (the

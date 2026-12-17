@@ -1,4 +1,4 @@
-number = 9
+number = 10
 slug = "decisions-round"
 status = "pending"
 description = "Walk docs/decisions.md with the user; record answers in data/decisions.toml a..."

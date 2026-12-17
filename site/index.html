@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>X_eTaL asks dashboard</title>
+<style>
+:root {
+  --bg: #fbfbfa; --fg: #1d1d1f; --muted: #6b6b70; --line: #dedede; --head: #f1f1ef; --hover: #f4f7ff;
+  --asked: #f8d4d0; --planned: #fbeaa7; --implemented: #cdebf5; --closed: #cfeccf; --declined: #dcdcf2;
+  --approved: #b9e6b9; --userdeclined: #e7c9ee; --policy: #c9d6f2; --yourcall: #ffcf99; --within: transparent;
+  --warn: #ffe1b3; --accent: #3557c7;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #17171a; --fg: #e8e8ea; --muted: #9a9aa2; --line: #333338; --head: #222227; --hover: #232a3d;
+    --asked: #5a2b27; --planned: #57491a; --implemented: #1e4652; --closed: #23472a; --declined: #33335a;
+    --approved: #255a2a; --userdeclined: #4d2b57; --policy: #2b3d63; --yourcall: #6b4515;
+    --warn: #5a4116; --accent: #8fa8ff;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--fg); }
+header { padding: 12px 16px 0; }
+h1 { font-size: 20px; margin: 0 0 2px; }
+.sub { color: var(--muted); font-size: 12px; }
+a { color: var(--accent); }
+nav { display: flex; gap: 4px; margin-top: 10px; border-bottom: 1px solid var(--line); }
+nav button { border: 1px solid transparent; border-bottom: none; background: none; color: var(--fg); padding: 6px 12px; cursor: pointer; border-radius: 6px 6px 0 0; font: inherit; }
+nav button.on { border-color: var(--line); background: var(--bg); margin-bottom: -1px; font-weight: 600; }
+main { padding: 12px 16px 40px; }
+.hidden { display: none !important; }
+.totals { border-collapse: collapse; margin-bottom: 12px; font-size: 13px; }
+.totals th, .totals td { border: 1px solid var(--line); padding: 3px 9px; text-align: right; }
+.totals th { background: var(--head); font-weight: 600; }
+.totals th:first-child, .totals td:first-child { text-align: left; }
+.totals td.n { cursor: pointer; }
+.totals td.n:hover { outline: 2px solid var(--accent); outline-offset: -2px; }
+.toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 8px 0; position: sticky; top: 0; background: var(--bg); padding: 6px 0; z-index: 3; }
+.toolbar input[type=search] { flex: 1 1 260px; max-width: 420px; padding: 5px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--fg); font: inherit; }
+.toolbar button, .chip { border: 1px solid var(--line); background: var(--head); color: var(--fg); border-radius: 6px; padding: 4px 9px; cursor: pointer; font: inherit; font-size: 13px; }
+.toolbar label { font-size: 13px; user-select: none; }
+.count { color: var(--muted); font-size: 13px; }
+.chips { display: flex; flex-wrap: wrap; gap: 4px; }
+.chip { background: var(--hover); font-size: 12px; }
+.wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; }
+table.grid { border-collapse: collapse; width: 100%; font-size: 13px; }
+.grid th { position: sticky; top: 0; background: var(--head); text-align: left; padding: 5px 6px; border-bottom: 1px solid var(--line); white-space: nowrap; z-index: 2; }
+.grid th .t { cursor: pointer; }
+.grid th .t:hover { text-decoration: underline; }
+.grid th .f { cursor: pointer; margin-left: 3px; color: var(--muted); border: none; background: none; font: inherit; padding: 0 2px; }
+.grid th .f.on { color: var(--accent); font-weight: 700; }
+.grid td { padding: 4px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.grid tbody tr.r { cursor: pointer; }
+.grid tbody tr.r:hover td { background: var(--hover); }
+.grid tbody tr.r:hover td.c { filter: brightness(0.97); }
+td.c { white-space: nowrap; font-weight: 500; }
+td.mono, .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; white-space: nowrap; }
+td.ask { min-width: 320px; max-width: 560px; }
+td.status { max-width: 300px; color: var(--muted); }
+.clip { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.s-asked { background: var(--asked); } .s-planned { background: var(--planned); } .s-implemented { background: var(--implemented); }
+.s-closed { background: var(--closed); } .s-declined { background: var(--declined); }
+.v-approved { background: var(--approved); } .v-declined { background: var(--userdeclined); } .v-policy-declined { background: var(--policy); }
+.v-your-call { background: var(--yourcall); } .v-within { color: var(--muted); }
+td.warn { background: var(--warn); }
+tr.detail td { background: var(--head); padding: 8px 12px 12px; }
+.detail dl { display: grid; grid-template-columns: max-content 1fr; gap: 3px 14px; margin: 0; }
+.detail dt { color: var(--muted); }
+.detail dd { margin: 0; white-space: pre-wrap; }
+.pop { position: absolute; z-index: 10; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 6px 24px rgba(0,0,0,.18); padding: 8px; max-height: 360px; overflow: auto; min-width: 220px; font-size: 13px; }
+.pop .acts { display: flex; gap: 6px; margin-bottom: 6px; }
+.pop .acts button { font-size: 12px; padding: 2px 6px; border: 1px solid var(--line); background: var(--head); color: var(--fg); border-radius: 4px; cursor: pointer; }
+.pop label { display: flex; gap: 6px; align-items: center; padding: 2px 0; white-space: nowrap; cursor: pointer; }
+.pop .k { color: var(--muted); margin-left: auto; padding-left: 10px; }
+.pop input[type=search] { width: 100%; margin-bottom: 6px; padding: 3px 6px; border: 1px solid var(--line); border-radius: 4px; background: var(--bg); color: var(--fg); }
+.dec { border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; margin-bottom: 10px; }
+.dec h3 { margin: 0 0 4px; font-size: 15px; }
+.dec .meta { color: var(--muted); font-size: 12px; margin-bottom: 6px; }
+.dec.open { border-left: 5px solid var(--yourcall); }
+.dec.answered { border-left: 5px solid var(--approved); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px; font-size: 12px; margin: 6px 0 10px; }
+.legend span { padding: 2px 7px; border-radius: 4px; border: 1px solid var(--line); }
+footer { color: var(--muted); font-size: 12px; padding: 0 16px 20px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>X_eTaL asks dashboard</h1>
+  <div class="sub" id="sub">loading...</div>
+  <nav>
+    <button data-tab="asks" class="on">Asks</button>
+    <button data-tab="decisions">Decisions</button>
+    <button data-tab="policy">Policy and legend</button>
+  </nav>
+</header>
+<main>
+  <section id="tab-asks">
+    <table class="totals" id="totals"></table>
+    <div class="toolbar">
+      <input type="search" id="q" placeholder="Search asks, ids, statuses, reasons... (all words must match)">
+      <label><input type="checkbox" id="openOnly"> not closed or declined</label>
+      <label><input type="checkbox" id="disOnly"> disagreements only</label>
+      <button id="reset">Reset</button>
+      <button id="csv">Download CSV</button>
+      <span class="count" id="count"></span>
+    </div>
+    <div class="chips" id="chips"></div>
+    <div class="wrap" style="margin-top:6px"><table class="grid" id="grid"><thead></thead><tbody></tbody></table></div>
+  </section>
+  <section id="tab-decisions" class="hidden"></section>
+  <section id="tab-policy" class="hidden"></section>
+</main>
+<footer>Generated from the X_eTaL family's asks files, X_eTaL's <code>docs/asks.toml</code> and this repository's <code>data/asks.toml</code>.
+Source: <a href="https://github.com/softwarewrighter/X_eTaL-overview">X_eTaL-overview</a> (<a href="https://github.com/softwarewrighter/X_eTaL-overview/blob/main/docs/asks.md">docs/asks.md</a>, <a href="https://github.com/softwarewrighter/X_eTaL-overview/blob/main/docs/process.md">the process</a>).</footer>
+<script>
+"use strict";
+const STAGES = ["asked", "planned", "implemented", "closed", "declined"];
+const STAGE_WORD = {asked: "asked", planned: "planned", implemented: "implemented, unverified", closed: "closed", declined: "declined"};
+const STAGE_HELP = {asked: "filed, not yet planned upstream", planned: "taken: a saga step names it, or in progress",
+  implemented: "landed upstream, not yet verified by the asker at its pin", closed: "the asker re-pinned and marked it landed",
+  declined: "declined by you, your policy, or the upstream"};
+const VERDICTS = ["your-call", "approved", "declined", "policy-declined", "within"];
+const VERDICT_WORD = {"your-call": "your call", approved: "approved by you", declined: "declined by you",
+  "policy-declined": "declined by policy", within: "within policy"};
+const COLS = [
+  {k: "stage", t: "Stage", cat: true, cls: r => "c s-" + r.stage, show: r => STAGE_WORD[r.stage], order: STAGES},
+  {k: "verdict", t: "Verdict", cat: true, cls: r => "c v-" + r.verdict, show: r => VERDICT_WORD[r.verdict], order: VERDICTS},
+  {k: "asker", t: "Asker", cat: true, cls: () => "mono"},
+  {k: "target", t: "Asked of", cat: true, cls: () => "mono"},
+  {k: "id", t: "Id", cls: () => "mono", natural: true},
+  {k: "kind", t: "Kind", cat: true},
+  {k: "ask", t: "Ask", cls: () => "ask", clip: true},
+  {k: "status", t: "Asker's status", cls: () => "status", clip: true},
+  {k: "upstream", t: "X_eTaL ledger", cat: true, cls: () => "mono", catOf: r => r.upstream ? r.upstream.split(": ")[1] : "(none)"},
+  {k: "disagree", t: "Disagreement", cat: true, cls: r => r.disagree ? "warn" : "", catOf: r => r.disagree ? r.disagree.split(":")[0] : "(none)", clip: true},
+  {k: "seen", t: "First seen", cls: () => "mono"},
+];
+const byKey = Object.fromEntries(COLS.map(c => [c.k, c]));
+let DATA = [], DECS = [], META = {};
+let state = {q: "", f: {}, s: [["stage", 1]], open: false, dis: false, tab: "asks"};
+let expanded = new Set();
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const md = s => esc(s).replace(/`([^`]+)`/g, "<code>$1</code>").replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>");
+const catOf = (c, r) => c.catOf ? c.catOf(r) : (r[c.k] || "(none)");
+const rowKey = r => r.asker + ">" + r.target + ":" + r.id;
+
+function natural(a, b) {
+  return String(a).localeCompare(String(b), undefined, {numeric: true, sensitivity: "base"});
+}
+function cmp(c, a, b) {
+  if (c.order) return c.order.indexOf(a[c.k]) - c.order.indexOf(b[c.k]);
+  const x = a[c.k] || "", y = b[c.k] || "";
+  if (!x && y) return 1;
+  if (x && !y) return -1;
+  return natural(x, y);
+}
+
+function saveHash() {
+  const p = new URLSearchParams();
+  if (state.q) p.set("q", state.q);
+  for (const [k, v] of Object.entries(state.f)) if (v && v.length) p.set("f." + k, v.join("|"));
+  p.set("s", state.s.map(([k, d]) => (d < 0 ? "-" : "") + k).join(","));
+  if (state.open) p.set("open", "1");
+  if (state.dis) p.set("dis", "1");
+  if (state.tab !== "asks") p.set("tab", state.tab);
+  history.replaceState(null, "", "#" + p.toString());
+}
+function loadHash() {
+  const p = new URLSearchParams(location.hash.slice(1));
+  state.q = p.get("q") || "";
+  state.f = {};
+  for (const [k, v] of p) if (k.startsWith("f.") && byKey[k.slice(2)]) state.f[k.slice(2)] = v.split("|");
+  const s = p.get("s");
+  if (s) state.s = s.split(",").filter(Boolean).map(x => x[0] === "-" ? [x.slice(1), -1] : [x, 1]).filter(([k]) => byKey[k]);
+  if (!state.s.length) state.s = [["stage", 1]];
+  state.open = p.get("open") === "1";
+  state.dis = p.get("dis") === "1";
+  state.tab = p.get("tab") || "asks";
+}
+
+function passes(r, skip = []) {
+  if (typeof skip === "string") skip = [skip];
+  if (state.open && (r.stage === "closed" || r.stage === "declined")) return false;
+  if (state.dis && !r.disagree) return false;
+  for (const [k, v] of Object.entries(state.f)) {
+    if (skip.includes(k) || !v || !v.length) continue;
+    if (!v.includes(catOf(byKey[k], r))) return false;
+  }
+  if (state.q) {
+    const hay = (r._hay ||= [r.asker, r.target, r.id, r.kind, r.ask, r.status, r.upstream, r.disagree, r.by,
+      r.reason, r.instead, r.plan, r.note, r.needed_by, r.workaround, r.theme, STAGE_WORD[r.stage], VERDICT_WORD[r.verdict]].join(" ").toLowerCase());
+    for (const w of state.q.toLowerCase().split(/\s+/).filter(Boolean)) if (!hay.includes(w)) return false;
+  }
+  return true;
+}
+
+function renderTotals() {
+  // every filter but stage and verdict, so the table shows where to click next
+  const base = DATA.filter(r => passes(r, ["stage", "verdict"]));
+  const n = {};
+  for (const r of base) n[r.stage + "|" + r.verdict] = (n[r.stage + "|" + r.verdict] || 0) + 1;
+  let h = "<tr><th>Stage \\ verdict</th>" + VERDICTS.map(v => `<th class="v-${v}">${VERDICT_WORD[v]}</th>`).join("") + "<th>all</th></tr>";
+  for (const s of STAGES) {
+    let tot = 0;
+    h += `<tr><td class="s-${s}" title="${esc(STAGE_HELP[s])}">${STAGE_WORD[s]}</td>`;
+    for (const v of VERDICTS) { const k = n[s + "|" + v] || 0; tot += k; h += `<td class="n${k ? " v-" + v : ""}" data-s="${s}" data-v="${v}">${k || ""}</td>`; }
+    h += `<td class="n" data-s="${s}"><b>${tot}</b></td></tr>`;
+  }
+  h += "<tr><td>all</td>" + VERDICTS.map(v => `<td class="n" data-v="${v}"><b>${STAGES.reduce((a, s) => a + (n[s + "|" + v] || 0), 0)}</b></td>`).join("")
+    + `<td class="n" data-all="1"><b>${base.length}</b></td></tr>`;
+  $("#totals").innerHTML = h;
+}
+
+function renderChips() {
+  const chips = [];
+  for (const [k, v] of Object.entries(state.f)) if (v && v.length) chips.push(`<button class="chip" data-k="${k}">${esc(byKey[k].t)}: ${esc(v.map(x => byKey[k].show && byKey[k].order ? (k === "stage" ? STAGE_WORD[x] : VERDICT_WORD[x]) : x).join(", "))} &#x2715;</button>`);
+  if (state.q) chips.push(`<button class="chip" data-q="1">search: ${esc(state.q)} &#x2715;</button>`);
+  $("#chips").innerHTML = chips.join("");
+}
+
+function renderHead() {
+  const sk = Object.fromEntries(state.s.map(([k, d], i) => [k, [d, i]]));
+  $("#grid thead").innerHTML = "<tr>" + COLS.map(c => {
+    const s = sk[c.k] ? (sk[c.k][0] > 0 ? " &#9650;" : " &#9660;") + (state.s.length > 1 ? `<sup>${sk[c.k][1] + 1}</sup>` : "") : "";
+    const f = c.cat ? `<button class="f${state.f[c.k] && state.f[c.k].length ? " on" : ""}" data-f="${c.k}" title="Filter">&#9662;</button>` : "";
+    return `<th><span class="t" data-s="${c.k}" title="Sort (shift-click: add a second key)">${c.t}${s}</span>${f}</th>`;
+  }).join("") + "</tr>";
+}
+
+function sorted(rows) {
+  return rows.slice().sort((a, b) => {
+    for (const [k, d] of state.s) { const x = cmp(byKey[k], a, b); if (x) return x * d; }
+    return natural(rowKey(a), rowKey(b));
+  });
+}
+
+function detail(r) {
+  const items = [["Ask", md(r.ask)], ["Theme", esc(r.theme)], ["Asker's status", md(r.status)], ["Needed by", md(r.needed_by)],
+    ["Workaround", md(r.workaround)], ["X_eTaL ledger", esc(r.upstream)], ["Disagreement", esc(r.disagree)],
+    ["Verdict", esc(VERDICT_WORD[r.verdict]) + (r.by ? " (" + esc(r.by) + ")" : "")], ["Reason", md(r.reason)],
+    ["Met instead by", md(r.instead)], ["Plan", md(r.plan)], ["Note", md(r.note)],
+    ["Asks file", r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.asker)}/${esc(r.file)}</a>` : esc(r.file)]];
+  return `<tr class="detail"><td colspan="${COLS.length}"><dl>` + items.filter(([, v]) => v).map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("") + "</dl></td></tr>";
+}
+
+let shown = [];
+function renderBody() {
+  shown = sorted(DATA.filter(r => passes(r)));
+  const out = [];
+  for (const r of shown) {
+    const k = rowKey(r);
+    out.push(`<tr class="r" data-k="${esc(k)}">` + COLS.map(c => {
+      const v = c.show ? c.show(r) : r[c.k];
+      const inner = c.clip ? `<div class="clip">${md(v)}</div>` : md(v);
+      return `<td class="${c.cls ? c.cls(r) : ""}">${inner}</td>`;
+    }).join("") + "</tr>");
+    if (expanded.has(k)) out.push(detail(r));
+  }
+  $("#grid tbody").innerHTML = out.join("") || `<tr><td colspan="${COLS.length}">No ask matches these filters.</td></tr>`;
+  $("#count").textContent = `${shown.length} of ${DATA.length} asks`;
+}
+
+function render() {
+  $("#q").value = state.q;
+  $("#openOnly").checked = state.open;
+  $("#disOnly").checked = state.dis;
+  renderTotals(); renderChips(); renderHead(); renderBody(); saveHash();
+}
+
+function closePop() { const p = document.querySelector(".pop"); if (p) p.remove(); }
+function openPop(btn, k) {
+  closePop();
+  const c = byKey[k];
+  const counts = {};
+  for (const r of DATA) if (passes(r, k)) { const v = catOf(c, r); counts[v] = (counts[v] || 0) + 1; }
+  for (const r of DATA) { const v = catOf(c, r); if (!(v in counts)) counts[v] = 0; }
+  let vals = Object.keys(counts);
+  vals.sort(c.order ? (a, b) => c.order.indexOf(a) - c.order.indexOf(b) : natural);
+  const sel = new Set(state.f[k] || []);
+  const label = v => k === "stage" ? STAGE_WORD[v] : k === "verdict" ? VERDICT_WORD[v] : v;
+  const pop = document.createElement("div");
+  pop.className = "pop";
+  pop.innerHTML = `<div class="acts"><button data-a="all">all</button><button data-a="none">clear</button><button data-a="only0">hide empty</button></div>`
+    + (vals.length > 10 ? `<input type="search" placeholder="find...">` : "")
+    + vals.map(v => `<label data-v="${esc(v)}"><input type="checkbox" value="${esc(v)}"${sel.has(v) ? " checked" : ""}> <span class="${k === "stage" ? "s-" + v : k === "verdict" ? "v-" + v : ""}">${esc(label(v))}</span><span class="k">${counts[v]}</span></label>`).join("");
+  document.body.appendChild(pop);
+  const b = btn.getBoundingClientRect();
+  pop.style.left = Math.min(window.scrollX + b.left, window.scrollX + innerWidth - pop.offsetWidth - 8) + "px";
+  pop.style.top = window.scrollY + b.bottom + 4 + "px";
+  const apply = () => { state.f[k] = [...pop.querySelectorAll("input[type=checkbox]:checked")].map(i => i.value); render(); };
+  pop.addEventListener("change", apply);
+  pop.addEventListener("input", e => {
+    if (e.target.type !== "search") return;
+    const w = e.target.value.toLowerCase();
+    pop.querySelectorAll("label").forEach(l => l.classList.toggle("hidden", !l.dataset.v.toLowerCase().includes(w)));
+  });
+  pop.addEventListener("click", e => {
+    const a = e.target.dataset.a;
+    if (!a) return;
+    if (a === "only0") { pop.querySelectorAll("label").forEach(l => { if (l.querySelector(".k").textContent === "0") l.classList.add("hidden"); }); return; }
+    pop.querySelectorAll("label:not(.hidden) input").forEach(i => { i.checked = a === "all"; });
+    apply();
+  });
+}
+
+function toCSV() {
+  const cols = ["stage", "verdict", "asker", "target", "id", "kind", "ask", "status", "upstream", "disagree", "seen", "by", "reason", "instead", "plan", "url"];
+  const q = v => '"' + String(v ?? "").replace(/"/g, '""') + '"';
+  const text = [cols.join(",")].concat(shown.map(r => cols.map(c => q(r[c])).join(","))).join("\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([text], {type: "text/csv"}));
+  a.download = "xetal-asks.csv";
+  a.click();
+}
+
+function renderDecisions() {
+  const order = d => (d.state === "open" ? 0 : 1);
+  const ds = DECS.slice().sort((a, b) => order(a) - order(b) || natural(a.priority || "", b.priority || ""));
+  const open = ds.filter(d => d.state !== "answered").length;
+  $("#tab-decisions").innerHTML = `<p>${open} open, ${ds.length - open} answered. Answer by editing <code>data/decisions.toml</code>, or tell an agent the answer.</p>`
+    + ds.map(d => `<div class="dec ${d.state === "answered" ? "answered" : "open"}" id="${esc(d.id)}"><h3>${esc(d.id)}: ${md(d.question)}</h3>
+      <div class="meta">${esc(d.state || "open")} &middot; ${esc(d.priority || "")} &middot; raised by ${esc(d.raised_by || "")} &middot; blocks: ${md(d.blocks || "nothing named")}</div>
+      ${d.answer ? `<p><b>Answer (${esc(d.answered || "")}):</b> ${md(d.answer)}</p>` : ""}
+      <p>${md(d.context || "")}</p>
+      ${d.options ? "<ul>" + d.options.map(o => `<li>${md(o)}</li>`).join("") + "</ul>" : ""}
+      ${d.recommendation ? `<p><b>Recommendation:</b> ${md(d.recommendation)}</p>` : ""}</div>`).join("");
+}
+
+function renderPolicy() {
+  $("#tab-policy").innerHTML = (META.policies || []).map(p => `<div class="dec answered"><h3>${esc(p.id)} (${esc(p.by)}, ${esc(p.said)})</h3>
+      <p>&ldquo;${esc(p.words)}&rdquo;</p><p><b>Rule:</b> ${md(p.rule)}</p></div>`).join("")
+    + "<h3>Stages</h3><div class='legend'>" + STAGES.map(s => `<span class="s-${s}">${STAGE_WORD[s]}: ${STAGE_HELP[s]}</span>`).join("") + "</div>"
+    + "<h3>Verdicts</h3><div class='legend'>"
+    + [["your-call", "a decision waits for you"], ["approved", "you approved it"], ["declined", "you declined it"],
+       ["policy-declined", "your policy declines it; the need is met elsewhere"], ["within", "no decision needed: the upstream plans it"]]
+      .map(([v, h]) => `<span class="v-${v}">${VERDICT_WORD[v]}: ${h}</span>`).join("") + "</div>"
+    + "<p>Click a column title to sort (shift-click adds a second key), &#9662; to filter by its values, a row for its details, and a count in the totals to filter by it. The address keeps the filters, so a link shares the view.</p>";
+}
+
+function showTab(t) {
+  state.tab = t;
+  document.querySelectorAll("nav button").forEach(b => b.classList.toggle("on", b.dataset.tab === t));
+  for (const s of ["asks", "decisions", "policy"]) $("#tab-" + s).classList.toggle("hidden", s !== t);
+  saveHash();
+}
+
+function wire() {
+  let qt;
+  $("#q").addEventListener("input", e => { clearTimeout(qt); qt = setTimeout(() => { state.q = e.target.value.trim(); render(); }, 150); });
+  $("#openOnly").addEventListener("change", e => { state.open = e.target.checked; render(); });
+  $("#disOnly").addEventListener("change", e => { state.dis = e.target.checked; render(); });
+  $("#reset").addEventListener("click", () => { state = {q: "", f: {}, s: [["stage", 1]], open: false, dis: false, tab: "asks"}; expanded.clear(); render(); });
+  $("#csv").addEventListener("click", toCSV);
+  document.querySelector("nav").addEventListener("click", e => { if (e.target.dataset.tab) showTab(e.target.dataset.tab); });
+  $("#grid thead").addEventListener("click", e => {
+    const f = e.target.closest("[data-f]");
+    if (f) { e.stopPropagation(); openPop(f, f.dataset.f); return; }
+    const s = e.target.closest("[data-s]");
+    if (!s) return;
+    const k = s.dataset.s, i = state.s.findIndex(([x]) => x === k);
+    if (e.shiftKey) { if (i >= 0) state.s[i][1] *= -1; else state.s.push([k, 1]); }
+    else state.s = [[k, i === 0 ? -state.s[0][1] : 1]];
+    render();
+  });
+  $("#grid tbody").addEventListener("click", e => {
+    if (e.target.closest("a")) return;
+    const tr = e.target.closest("tr.r");
+    if (!tr) return;
+    const k = tr.dataset.k;
+    expanded.has(k) ? expanded.delete(k) : expanded.add(k);
+    renderBody();
+  });
+  $("#totals").addEventListener("click", e => {
+    const td = e.target.closest("td.n");
+    if (!td) return;
+    state.f.stage = td.dataset.s ? [td.dataset.s] : [];
+    state.f.verdict = td.dataset.v ? [td.dataset.v] : [];
+    render();
+  });
+  $("#chips").addEventListener("click", e => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    if (b.dataset.q) state.q = ""; else delete state.f[b.dataset.k];
+    render();
+  });
+  document.addEventListener("click", e => { if (!e.target.closest(".pop") && !e.target.closest("[data-f]")) closePop(); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") closePop(); });
+  window.addEventListener("hashchange", () => { loadHash(); render(); showTab(state.tab); });
+}
+
+Promise.all([fetch("asks.json").then(r => r.json()), fetch("decisions.json").then(r => r.json())]).then(([a, d]) => {
+  META = a; DATA = a.asks; DECS = d;
+  $("#sub").innerHTML = `${DATA.length} asks across ${new Set(DATA.map(r => r.asker)).size} asking repositories &middot; read from GitHub ${esc(a.mirrored_at)} &middot; built from X_eTaL-overview ${esc(a.built_from)}`;
+  loadHash(); wire(); renderDecisions(); renderPolicy(); render(); showTab(state.tab);
+}).catch(e => { $("#sub").textContent = "Could not load the data: " + e; });
+</script>
+</body>
+</html>

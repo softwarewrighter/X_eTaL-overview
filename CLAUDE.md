@@ -386,7 +386,9 @@ upstream; this repository is the coordination hub. Read
 - **Refresh before a judgment**: `.venv/bin/python scripts/discover.py`
   (repositories missing from `repos.toml`), `scripts/mirror.sh`, then
   `.venv/bin/python scripts/collect.py` and `scripts/report.py`. Commit
-  `data/*.json` with the pages so the record matches what was read.
+  `data/*.json` with the pages so the record matches what was read; then
+  `scripts/publish.sh` (the live dashboard, built into the untracked
+  `pages/` and published as the `gh-pages` branch).
 - **Keep the base language small.** When triaging, apply the extension
   ladder (docs/process.md section 2a) and the user's policy P-SMALL
   (section 2: no new data types or advanced typing). Recommend declining or redirecting
