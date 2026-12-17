@@ -507,6 +507,28 @@
    "first": false
   },
   {
+   "repo": "X_eTaL-libraries",
+   "target": "X_eTaL",
+   "id": "X25",
+   "date": "2026-12-16T18:01:33-08:00",
+   "commit": "b45372b6",
+   "bucket": "blocked",
+   "status": "open (being fixed in X_eTaL, 2026-12-16)",
+   "ask": "The type of a function giving a pair of functions on a boxed list is printed with `Never` where a type variable belongs: Lens' `a_t` runs, and its uses are chec",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-libraries",
+   "target": "X_eTaL",
+   "id": "X25",
+   "date": "2026-12-17T08:10:20-08:00",
+   "commit": "2f4d3546",
+   "bucket": "landed",
+   "status": "landed (X_eTaL 13d763f2, step 284, T11/D252; pinned 13d763f2)",
+   "ask": "The type of a function giving a pair of functions on a boxed list was printed with `Never` where a type variable belongs: Lens' `a_t` ran, and its uses were che",
+   "first": false
+  },
+  {
    "repo": "X_eTaL-data-structures",
    "target": "X_eTaL-algorithms",
    "id": "alg DS0",
@@ -1088,6 +1110,17 @@
    "status": "landed at d02110b (X_eTaL step 276, D247; found at bcdd353)",
    "ask": "The live demo's notebook (`xetal-play`'s `notebook_to`, `Interactive::notebook`) hands each statement's source and output but not the top-level bindings it made",
    "first": false
+  },
+  {
+   "repo": "X_eTaL-tensors",
+   "target": "X_eTaL",
+   "id": "T6",
+   "date": "2026-12-16T16:20:58-08:00",
+   "commit": "ecdfd9bb",
+   "bucket": "blocked",
+   "status": "open (found at d02110b)",
+   "ask": "`r_ank` over no cells gives a result without the cells' axes: `s_hape 1 'r_ev r_ank 0 2 r_eshape 1` is `0`, not `0 2`, though `r_ev` keeps a row's length; with ",
+   "first": true
   },
   {
    "repo": "X_eTaL-tensors",
@@ -5644,6 +5677,17 @@
    "first": true
   },
   {
+   "repo": "X_eTaL-video",
+   "target": "X_eTaL",
+   "id": "#2",
+   "date": "2026-12-17T08:29:09-08:00",
+   "commit": "559cec6c",
+   "bucket": "landed",
+   "status": "landed",
+   "ask": "The underline belongs on a name's first letter only (the author, 2026-11-28), but a later letter was accepted: `u:ab_c := { _r }` ran, drawn with the b underlin",
+   "first": false
+  },
+  {
    "repo": "X_eTaL-microservices",
    "target": "X_eTaL-FBP",
    "id": "#1",
@@ -6070,6 +6114,17 @@
    "bucket": "blocked",
    "status": "not yet taken",
    "ask": "X_eTaL-extensions Saga 19's array files (XTLARR01, safetensors) readable from X_eTaL, for zoos past what text weights allow",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-WSL",
+   "target": "X_eTaL-extensions",
+   "id": "E3",
+   "date": "2026-12-16T19:36:34-08:00",
+   "commit": "f0c1e12e",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "X_eTaL-extensions moves `XETAL_COMMIT` to b43a5346 (2026-12-12, \"bits\") or later, so `xetal-x` -- the X_eTaL CLI at its pin -- has Bits (B34) and Byte (T12) as ",
    "first": true
   },
   {
@@ -7021,56 +7076,12 @@
   {
    "repo": "try-sculta",
    "target": "X_eTaL-graphics",
-   "id": "T2",
+   "id": "T5",
    "date": "2026-12-11T14:09:53-08:00",
    "commit": "cc93af80",
    "bucket": "removed",
    "status": "removed from the asks file",
-   "ask": "node trees for rigid rigs",
-   "first": false
-  },
-  {
-   "repo": "try-sculta",
-   "target": "X_eTaL-graphics",
-   "id": "T6",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "metallic, roughness, alpha",
-   "first": false
-  },
-  {
-   "repo": "try-sculta",
-   "target": "X_eTaL-graphics",
-   "id": "T1",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "instance rows with a full transform",
-   "first": false
-  },
-  {
-   "repo": "try-sculta",
-   "target": "X_eTaL-graphics",
-   "id": "T8",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "light-giving materials",
-   "first": false
-  },
-  {
-   "repo": "try-sculta",
-   "target": "X_eTaL-graphics",
-   "id": "T4",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "skinning",
+   "ask": "meshes over 65,536 vertices",
    "first": false
   },
   {
@@ -7087,23 +7098,67 @@
   {
    "repo": "try-sculta",
    "target": "X_eTaL-graphics",
+   "id": "T1",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "instance rows with a full transform",
+   "first": false
+  },
+  {
+   "repo": "try-sculta",
+   "target": "X_eTaL-graphics",
+   "id": "T4",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "skinning",
+   "first": false
+  },
+  {
+   "repo": "try-sculta",
+   "target": "X_eTaL-graphics",
+   "id": "T6",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "metallic, roughness, alpha",
+   "first": false
+  },
+  {
+   "repo": "try-sculta",
+   "target": "X_eTaL-graphics",
+   "id": "T2",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "node trees for rigid rigs",
+   "first": false
+  },
+  {
+   "repo": "try-sculta",
+   "target": "X_eTaL-graphics",
+   "id": "T8",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "light-giving materials",
+   "first": false
+  },
+  {
+   "repo": "try-sculta",
+   "target": "X_eTaL-graphics",
    "id": "T7",
    "date": "2026-12-11T14:09:53-08:00",
    "commit": "cc93af80",
    "bucket": "removed",
    "status": "removed from the asks file",
    "ask": "pins with `d_ata<` and `[]ARGS`",
-   "first": false
-  },
-  {
-   "repo": "try-sculta",
-   "target": "X_eTaL-graphics",
-   "id": "T5",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "meshes over 65,536 vertices",
    "first": false
   },
   {
@@ -7351,6 +7406,13 @@
    "target": "X_eTaL",
    "date": "2026-12-12T17:54:33-08:00",
    "commit": "b43a5346a1fa5f433c9c2943c5cf2e960109ecac"
+  },
+  {
+   "repo": "X_eTaL-libraries",
+   "pin": "XETAL_COMMIT",
+   "target": "X_eTaL",
+   "date": "2026-12-17T08:10:20-08:00",
+   "commit": "13d763f217038285e6645fa9dcde8447034c412f"
   },
   {
    "repo": "X_eTaL-data-structures",
@@ -8359,6 +8421,20 @@
    "target": "X_eTaL-ML",
    "date": "2026-12-12T18:05:11-08:00",
    "commit": "d9a78292dbd3f8a8d702a090aff0c86b2807ddc1"
+  },
+  {
+   "repo": "X_eTaL-WSL",
+   "pin": "EXTENSIONS_COMMIT",
+   "target": "X_eTaL-extensions",
+   "date": "2026-12-16T19:36:34-08:00",
+   "commit": "873dedaa204657057d546a25520ab82266e82373"
+  },
+  {
+   "repo": "X_eTaL-WSL",
+   "pin": "XETAL_ML_COMMIT",
+   "target": "X_eTaL-ML",
+   "date": "2026-12-16T19:36:34-08:00",
+   "commit": "c59b7384124c702b4e4a15ac272a989f3859aa6e"
   },
   {
    "repo": "X_eTaL-circuits",
@@ -10228,6 +10304,13 @@
    "repo": "reasoning-from-scratch",
    "id": "RX1",
    "date": "2026-12-14T09:50:48-08:00",
+   "state": "landed",
+   "first": false
+  },
+  {
+   "repo": "X_eTaL-video",
+   "id": "V1",
+   "date": "2026-12-17T08:09:10-08:00",
    "state": "landed",
    "first": false
   }

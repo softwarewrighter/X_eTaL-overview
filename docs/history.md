@@ -14,8 +14,8 @@ xychart-beta
     title "Asks opened (bars) and completed (line) per week"
     x-axis ["09-28", "10-05", "10-12", "10-19", "10-26", "11-02", "11-09", "11-16", "11-23", "11-30", "12-07", "12-14"]
     y-axis "asks" 0 --> 69
-    bar [53, 55, 15, 16, 6, 42, 9, 21, 52, 25, 64, 22]
-    line [24, 15, 6, 1, 7, 9, 12, 18, 26, 10, 11, 7]
+    bar [53, 55, 15, 16, 6, 42, 9, 21, 52, 25, 64, 25]
+    line [24, 15, 6, 1, 7, 9, 12, 18, 26, 10, 11, 9]
 ```
 
 | Week of | Opened | 🟢 Completed | 🔵 Declined or removed | Open at the end |
@@ -31,7 +31,7 @@ xychart-beta
 | 2026-11-23 | 52 | 26 | 2 | 135 |
 | 2026-11-30 | 25 | 10 | 4 | 146 |
 | 2026-12-07 | 64 | 11 | 11 | 188 |
-| 2026-12-14 | 22 | 7 | 1 | 202 |
+| 2026-12-14 | 25 | 9 | 1 | 203 |
 
 ## By asker
 
@@ -40,7 +40,7 @@ xychart-beta
 | X_eTaL-FBP | 2026-11-25 | 2026-12-06 | 5 | 1 | 1 |
 | X_eTaL-ML | 2026-10-03 | 2026-12-15 | 65 | 28 | 10 |
 | X_eTaL-RET | 2026-12-01 | 2026-12-08 | 6 | 0 | 0 |
-| X_eTaL-WSL | 2026-12-13 | 2026-12-13 | 3 | 0 | 0 |
+| X_eTaL-WSL | 2026-12-13 | 2026-12-16 | 4 | 0 | 0 |
 | X_eTaL-WSP | 2026-12-12 | 2026-12-13 | 2 | 1 | 0 |
 | X_eTaL-algorithms | 2026-11-28 | 2026-12-05 | 10 | 6 | 1 |
 | X_eTaL-circuits | 2026-11-18 | 2026-11-18 | 6 | 0 | 0 |
@@ -53,12 +53,12 @@ xychart-beta
 | X_eTaL-gpu | 2026-10-06 | 2026-11-29 | 14 | 0 | 1 |
 | X_eTaL-graphics | 2026-12-02 | 2026-12-02 | 8 | 0 | 0 |
 | X_eTaL-idiom-finder | 2026-12-07 | 2026-12-07 | 1 | 0 | 0 |
-| X_eTaL-libraries | 2026-10-02 | 2026-12-12 | 24 | 19 | 0 |
+| X_eTaL-libraries | 2026-10-02 | 2026-12-17 | 25 | 20 | 0 |
 | X_eTaL-manifolds | 2026-11-06 | 2026-12-10 | 20 | 3 | 0 |
 | X_eTaL-microservices | 2026-11-25 | 2026-12-05 | 15 | 5 | 3 |
 | X_eTaL-shaders | 2026-12-15 | 2026-12-15 | 15 | 0 | 0 |
-| X_eTaL-tensors | 2026-11-28 | 2026-12-15 | 9 | 4 | 1 |
-| X_eTaL-video | 2026-11-12 | 2026-12-04 | 4 | 3 | 0 |
+| X_eTaL-tensors | 2026-11-28 | 2026-12-16 | 10 | 4 | 1 |
+| X_eTaL-video | 2026-11-12 | 2026-12-17 | 4 | 4 | 0 |
 | evolving-game | 2026-11-15 | 2026-12-12 | 29 | 10 | 0 |
 | reasoning-from-scratch | 2026-12-11 | 2026-12-15 | 18 | 0 | 2 |
 | try-sculta | 2026-12-07 | 2026-12-15 | 20 | 5 | 10 |
@@ -76,6 +76,8 @@ xychart-beta
 | X_eTaL-RET | X_eTaL-tensors | 3 | 2026-12-01 | 2026-12-11 |
 | X_eTaL-RSI | X_eTaL | 2 | 2026-11-24 | 2026-11-29 |
 | X_eTaL-RSI | X_eTaL-libraries | 1 | 2026-11-24 | 2026-11-24 |
+| X_eTaL-WSL | X_eTaL-ML | 1 | 2026-12-16 | 2026-12-16 |
+| X_eTaL-WSL | X_eTaL-extensions | 1 | 2026-12-16 | 2026-12-16 |
 | X_eTaL-WSP | X_eTaL-ML | 2 | 2026-12-11 | 2026-12-12 |
 | X_eTaL-algorithms | X_eTaL | 3 | 2026-11-28 | 2026-12-05 |
 | X_eTaL-algorithms | X_eTaL-data-structures | 2 | 2026-12-02 | 2026-12-05 |
@@ -105,7 +107,7 @@ xychart-beta
 | X_eTaL-graphics | X_eTaL-extensions | 2 | 2026-12-02 | 2026-12-12 |
 | X_eTaL-idiom-finder | X_eTaL | 1 | 2026-12-06 | 2026-12-06 |
 | X_eTaL-idiom-finder | X_eTaL-libraries | 1 | 2026-12-06 | 2026-12-06 |
-| X_eTaL-libraries | X_eTaL | 16 | 2026-10-05 | 2026-12-12 |
+| X_eTaL-libraries | X_eTaL | 17 | 2026-10-05 | 2026-12-17 |
 | X_eTaL-manifolds | X_eTaL-ML | 3 | 2026-11-06 | 2026-11-29 |
 | X_eTaL-manifolds | X_eTaL-libraries | 1 | 2026-11-06 | 2026-11-06 |
 | X_eTaL-microservices | X_eTaL | 4 | 2026-11-25 | 2026-12-05 |
@@ -147,12 +149,17 @@ xychart-beta
 | 2026-11-23 | 16 | 3 | 2 | 14 | 2 |
 | 2026-11-30 |  | 1 |  | 8 |  |
 | 2026-12-07 |  | 9 |  | 6 | 1 |
-| 2026-12-14 |  |  |  | 1 |  |
+| 2026-12-14 |  |  |  | 2 |  |
 
 ## Last 40 state changes
 
 | Date |  | Asker | Asked of | Id | Became | Ask | Commit |
 | ---- |  | ----- | -------- | -- | ------ | --- | ------ |
+| 2026-12-17 | 🟢 | X_eTaL-video | X_eTaL | `#2` | completed | The underline belongs on a name's first letter only (the author, 2026-11-28), but a later… | `559cec6c` |
+| 2026-12-17 | 🟢 | X_eTaL-libraries | X_eTaL | `X25` | completed | The type of a function giving a pair of functions on a boxed list was printed with `Never… | `2f4d3546` |
+| 2026-12-16 | 🔴 | X_eTaL-WSL | X_eTaL-extensions | `E3` | opened | X_eTaL-extensions moves `XETAL_COMMIT` to b43a5346 (2026-12-12, "bits") or later, so `xet… | `f0c1e12e` |
+| 2026-12-16 | 🔴 | X_eTaL-libraries | X_eTaL | `X25` | opened | The type of a function giving a pair of functions on a boxed list is printed with `Never`… | `b45372b6` |
+| 2026-12-16 | 🔴 | X_eTaL-tensors | X_eTaL | `T6` | opened | `r_ank` over no cells gives a result without the cells' axes: `s_hape 1 'r_ev r_ank 0 2 r… | `ecdfd9bb` |
 | 2026-12-15 | 🟢 | try-sculta | X_eTaL-extensions | `E2` | completed | move the X_eTaL pin past `d_ata<` | `f95c42e5` |
 | 2026-12-15 | 🔴 | X_eTaL-shaders | X_eTaL-gpu | `GP9` | opened | an Int known from a shape does not mix with a Float: `{ x -> x * t_ally x }` on Floats lo… | `19979186` |
 | 2026-12-15 | 🟢 | X_eTaL-ML | reasoning | `RM1` | completed |  | `037e884e` |
@@ -188,8 +195,3 @@ xychart-beta
 | 2026-12-13 | 🔴 | X_eTaL-WSL | X_eTaL-extensions | `E2` | opened | X_eTaL-extensions Saga 19's array files (XTLARR01, safetensors) readable from X_eTaL, for… | `98a7023d` |
 | 2026-12-13 | 🟢 | X_eTaL-data-structures | X_eTaL-libraries | `XL1` | completed | Numbers' `g_cd` (and `l_cm`, which calls it) on whole arrays: Euclid's algorithm on every… | `32183aa7` |
 | 2026-12-13 | 🔴 | X_eTaL-data-structures | X_eTaL-libraries | `XL2` | opened | Numbers' `g_cd` on a single pair: Euclid's plain recursion, as before XL1, when the argum… | `32183aa7` |
-| 2026-12-13 | 🔴 | reasoning-from-scratch | X_eTaL | `RX2` | opened | `xetal fmt` fully parenthesizes a long right-to-left chain, and past 64 levels its own ou… | `7cecc99c` |
-| 2026-12-13 | 🔴 | X_eTaL-WSP | X_eTaL | `X1` | opened | X_eTaL: a Float's bits as an Int and back (as Rust's `to_bits` and `from_bits`), for exac… | `1f7ae623` |
-| 2026-12-12 | ⚫ | reasoning-from-scratch | X_eTaL-libraries | `RL1` | removed | (probe `absent-json`) A bounded JSON reader: objects, arrays, strings with escapes includ… | `72da30f7` |
-| 2026-12-12 | 🟢 | X_eTaL-WSP | X_eTaL-libraries | `L1` | completed | Random: `r:s_amples` (the counter API, order-free) at about 0.2 ms a draw; 4,000 draws ta… | `cef46f20` |
-| 2026-12-12 | 🟢 | X_eTaL-libraries | X_eTaL | `X24` | completed | Bitwise operations on whole Int arrays (and, or, xor, not, shifts): X_eTaL has none, so a… | `891e78ba` |

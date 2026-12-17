@@ -27,12 +27,12 @@ Verdicts: **approved by you**, **declined by you**, **declined by your policy** 
 
 | Stage | approved by you | declined by you | declined by your policy | your call | within policy | Total |
 | ----- | --------------- | --------------- | ----------------------- | --------- | ------------- | ----- |
-| 📝 asked | 4 |  |  |  | 116 | 120 |
-| 📅 planned | 4 |  |  |  | 46 | 50 |
-| 🔧 implemented |  |  |  |  | 11 | 11 |
+| 📝 asked | 4 |  |  |  | 118 | 122 |
+| 📅 planned | 3 |  |  |  | 46 | 49 |
+| 🔧 implemented | 1 |  |  |  | 12 | 13 |
 | ✅ closed |  |  |  |  | 146 | 146 |
 | ⛔ declined |  | 2 | 16 |  | 17 | 35 |
-| all | 8 | 2 | 16 |  | 336 | 362 |
+| all | 8 | 2 | 16 |  | 339 | 365 |
 
 ## Your call (0 asks, 4 open decisions)
 
@@ -57,7 +57,7 @@ Asks that wait for your verdict, and the open questions in [decisions.md](decisi
 | 📅 planned | X_eTaL-fpga | X_eTaL | `F5` | **A seeded left fold, and a left scan of the states** (a state machine's run: `s0 'm:s_tep f_old inputs`, the state a vector, the inputs scalars). `r… | the user, 2026-12-16 (D-SMALL-ADDS) | X_eTaL's ledger F5 (planned); X_eTaL ledger F5: planned |
 | 📝 asked | X_eTaL-gpu | X_eTaL | `G13` | **Stronger lint-time, macro-time and compile-time checks**, so that what this repository now catches at run time (on the host before an upload, or on… | the user, 2026-10-16 | X_eTaL ledger GPU13: new |
 | 📝 asked | X_eTaL-video | X_eTaL | `#1` | A lint for an applied group around a function name: `(r_ev)_ 1 2 3` and `('r_ev)_ 1 2 3` are a longer way to write `r_ev 1 2 3`, and no lint group re… | the user, 2026-12-04 |  |
-| 📅 planned | X_eTaL-video | X_eTaL | `#2` | The underline belongs on a name's first letter only (the author, 2026-11-28), but a later letter is accepted: `u:ab_c := { _r }` runs, drawn with the… | the user, 2026-11-28 |  |
+| 🔧 implemented | X_eTaL-video | X_eTaL | `#2` | The underline belongs on a name's first letter only (the author, 2026-11-28), but a later letter was accepted: `u:ab_c := { _r }` ran, drawn with the… | the user, 2026-11-28 | X_eTaL ledger V1: landed |
 | 📝 asked | X_eTaL-fine-tuning | X_eTaL-ML | `FM14` | A tiny transformer a page can run: X_eTaL-ML's micro-gpt as an importable library (its model as data, a forward pass over a short sequence, its loss;… | the user, 2026-11-14 |  |
 | 📅 planned | X_eTaL-fine-tuning | X_eTaL-ML | `FM4` | QLoRA (the NF4 codebook, double quantization, an adapter on a quantized base) and VeRA are X_eTaL-ML's Saga 6 steps quant-nf4, qlora and vera, not bu… | the user, 2026-11-05 |  |
 
@@ -108,7 +108,7 @@ The asker marks each declined (with this reason) and keeps or adopts the answer 
 | X_eTaL-ML | X_eTaL-fine-tuning | `FM8` |  | not planned |  |
 | X_eTaL-ML | X_eTaL-fine-tuning | `FM9` |  | not planned |  |
 
-## Implemented, not yet verified (11)
+## Implemented, not yet verified (13)
 
 Landed upstream; the asker re-pins, re-runs its gates, drops the workaround and marks the ask landed with the commit. Grouped by asker, who has to act.
 
@@ -117,6 +117,7 @@ Landed upstream; the asker re-pins, re-runs its gates, drops the workaround and 
 | X_eTaL-algorithms | X_eTaL | `X1` | An in-place update when the array has one owner, for `a_mend` and for appending by `c_at`: today every `v a_mend (i, x)` copies the whole array, also… | landed upstream 2026-12-05 (X_eTaL b9b39ee8, its step 225, D236; its… | within policy |  |
 | X_eTaL-data-structures | X_eTaL | `DS3` | Reuse an array's storage when nothing else holds it, for `a_mend` and for extending by `c_at`: today each copies the whole array, so a push or one am… | open, a priority; one ask with X_eTaL-algorithms' X1 (the same text i… | within policy | X_eTaL ledger DS3: landed |
 | X_eTaL-data-structures | X_eTaL | `DS4` | Reading one item costs the whole array: `i s_elect v` and `f_irst v` on a stored vector (built by `a_mend`, `c_at`, `g_rade`, arithmetic, ...) take t… | open (X_eTaL-algorithms cites it, not filed twice) | within policy | X_eTaL ledger DS4: landed |
+| X_eTaL-demos | X_eTaL | `#20` | Program arguments: `xetal run FILE` takes nothing after the file, and a program cannot read its arguments | landed in X_eTaL, not yet at this pin (X_eTaL D19: QD10, step 248, 27… | within policy | X_eTaL ledger D19: landed |
 | X_eTaL-extensions | X_eTaL | `E14` | a notice when the evaluator's public Rust types change: X_eTaL step 202 (D211) added `Value::Range` (a lazy `r_ange n` or `o_ffsets n`) to `xetal_val… | open again (X_eTaL's ledger marks it landed, 2026-11-29: changes to `… | within policy | X_eTaL ledger E14: landed |
 | X_eTaL-fpga | X_eTaL | `F11` | **X_eTaL commits its generated site to `main`**: `pages/` (the live demo's HTML, its wasm, the `xetal doc` site) is built locally and committed, and… | open | within policy | X_eTaL ledger F11: landed |
 | X_eTaL-fpga | X_eTaL | `F6` | **Typed, shaped data files in and out** (narrowed 2026-10-07, `docs/calc-approaches.md` section 3). Input is covered today: literals, `@ i_nclude< "f… | open (planned upstream, not blocking) | within policy | X_eTaL ledger F6: landed |
@@ -124,13 +125,14 @@ Landed upstream; the asker re-pins, re-runs its gates, drops the workaround and 
 | X_eTaL-gpu | X_eTaL | `G14` | **`xetal lint --fix` drops an `underline-not-first` fix when an imported library has a local of the same name**: Foo.xtl defines `l:t_hrice := { n ->… | open (found 2026-11-29 at bcdd353) | within policy | X_eTaL ledger GPU14: landed |
 | X_eTaL-libraries | X_eTaL | `X16` | `[]U_CHAR` beyond ASCII: it takes codes 0 to 127 (`[]U_CHAR 200` is `error[domain]`), so text outside ASCII cannot be made from codes, nor its case c… | open (upstream ledger at bcdd353: planned, deferred with Unicode text… | within policy | X_eTaL ledger X16: landed |
 | X_eTaL-libraries | X_eTaL | `X23` | An empty result typed `Char` that is a numeric empty at run time: `f_ormat` of an empty number vector (typed `a -> Char`), `e_nlist` of no boxes, and… | open | within policy | X_eTaL ledger X23: landed |
+| X_eTaL-video | X_eTaL | `#2` | The underline belongs on a name's first letter only (the author, 2026-11-28), but a later letter was accepted: `u:ab_c := { _r }` ran, drawn with the… | landed | approved by you | X_eTaL ledger V1: landed |
 | reasoning-from-scratch | X_eTaL | `RX1` | Read a file's bytes as an Int vector (0 to 255), with an offset and a length, so a range of a large binary file can be read without loading it whole | not yet taken | within policy | X_eTaL ledger RX1: landed |
 
-## Asked, not yet planned (120)
+## Asked, not yet planned (122)
 
 Grouped by the repository asked, which has to plan each one (a saga step or a queued saga) or decline it with a reason.
 
-### Asked of X_eTaL (30)
+### Asked of X_eTaL (31)
 
 | Asker | Id | Ask | Asker's status | Verdict | Where | First seen |
 | ----- | -- | --- | -------------- | ------- | ----- | ---------- |
@@ -160,6 +162,7 @@ Grouped by the repository asked, which has to plan each one (a saga step or a qu
 | X_eTaL-idiom-finder | `1` | The playground opens a program given in its URL (for example `#src=` with the program encoded), so a page can link to it with code filled in | open | within policy |  | 2026-12-07 |
 | X_eTaL-microservices | `X1` | X1. Say why a name cannot be applied. At 0e0787a, `f := { m -> m + 1 }` then `r := { m -> f m }` stops at `f m` with error[adjacent-values], "two val… | open | within policy |  | 2026-12-05 |
 | X_eTaL-shaders | `X1` | a promised crate API from source to Core: parse a program, load its libraries, give each definition's Core and source span. At X_eTaL d02110b8 X_eTaL… | not yet taken (supports X_eTaL's ledger GPU11, new there) | within policy |  | 2026-12-15 |
+| X_eTaL-tensors | `T6` | `r_ank` over no cells gives a result without the cells' axes: `s_hape 1 'r_ev r_ank 0 2 r_eshape 1` is `0`, not `0 2`, though `r_ev` keeps a row's le… | open (found at d02110b) | within policy |  | 2026-12-16 |
 | X_eTaL-video | `#1` | A lint for an applied group around a function name: `(r_ev)_ 1 2 3` and `('r_ev)_ 1 2 3` are a longer way to write `r_ev 1 2 3`, and no lint group re… | open | approved by you |  | 2026-11-12 |
 | evolving-game | `#1` | A built-in join of boxed texts (raze), and cheaper copying of long texts | open | within policy |  | 2026-11-23 |
 | evolving-game | `#2` | Host events for the mouse wheel, and the keys Page Up and Page Down | open | within policy |  | 2026-12-01 |
@@ -188,12 +191,13 @@ Grouped by the repository asked, which has to plan each one (a saga step or a qu
 | ----- | -- | --- | -------------- | ------- | ----- | ---------- |
 | X_eTaL-data-structures | `alg DS6` | binary tree in parallel arrays | noted: BinaryTree, `(values, left, right, root)`, 0 for no child, wit… | within policy |  | 2026-11-28 |
 
-### Asked of X_eTaL-extensions (23)
+### Asked of X_eTaL-extensions (24)
 
 | Asker | Id | Ask | Asker's status | Verdict | Where | First seen |
 | ----- | -- | --- | -------------- | ------- | ----- | ---------- |
 | X_eTaL-WSL | `E1` | X_eTaL-extensions Saga 20 (`tensors`): its kernels, and later a threaded matrix product, for training a weight autoencoder | not yet taken; to be measured | within policy |  | 2026-12-13 |
 | X_eTaL-WSL | `E2` | X_eTaL-extensions Saga 19's array files (XTLARR01, safetensors) readable from X_eTaL, for zoos past what text weights allow | not yet taken | within policy |  | 2026-12-13 |
+| X_eTaL-WSL | `E3` | X_eTaL-extensions moves `XETAL_COMMIT` to b43a5346 (2026-12-12, "bits") or later, so `xetal-x` -- the X_eTaL CLI at its pin -- has Bits (B34) and Byt… | not yet taken | within policy |  | 2026-12-16 |
 | X_eTaL-circuits | `X1` | An extension that reads array files into X_eTaL: XTLARR01 and safetensors (spec below) | not yet taken | within policy |  | 2026-11-18 |
 | X_eTaL-circuits | `X2` | `crates/xetal-arrayfile`: the XTLARR01 and safetensors reading and writing, with no ABI or device dependency, for X1 and for X_eTaL-gpu (spec below) | not yet taken | within policy |  | 2026-11-18 |
 | X_eTaL-graphics | `G1` | is a host built outside this workspace from xetal-ext-bridge, xetal-ext-loader and xetal-ext-ui a supported use? If so, which of their items are its… |  | within policy |  | 2026-12-02 |
@@ -300,11 +304,11 @@ Grouped by the repository asked, which has to plan each one (a saga step or a qu
 | ----- | -- | --- | -------------- | ------- | ----- | ---------- |
 | X_eTaL-RET | `R1` | The exact GELU, `x Phi(x) = 0.5 x (1 + erf(x / sqrt 2))` (PyTorch's default `nn.GELU()`, which the RET reference code uses), and its derivative `Phi(… | open (found 2026-12-01, at 711c32f; still open at 61eeeaa, 2026-12-04… | within policy |  | 2026-12-01 |
 
-## Planned or in progress (50)
+## Planned or in progress (49)
 
 Grouped by the repository doing the work.
 
-### Asked of X_eTaL (26)
+### Asked of X_eTaL (25)
 
 | Asker | Id | Ask | Asker's status | Verdict | Where | First seen |
 | ----- | -- | --- | -------------- | ------- | ----- | ---------- |
@@ -330,7 +334,6 @@ Grouped by the repository doing the work.
 | X_eTaL-gpu | `G5` | **Bind arrays into a program and read results back without text** (X_eTaL-demos' ask, X_eTaL-ML's M5): the host runtime moves X_eTaL arrays to device… | planned in X_eTaL (GPU5: Saga 23, host bindings and native packages) | within policy | X_eTaL ledger GPU5: planned | 2026-10-06 |
 | X_eTaL-gpu | `G7` | **Fold orders specified** (found 2026-10-07): `r_/` and `'+ '* i_nner` fold from the right, and `'+ r_/_12` of a matrix folds down the columns first… | open | within policy | X_eTaL ledger GPU7: planned | 2026-10-06 |
 | X_eTaL-gpu | `G8` | **The native hook, with arrays passed in binary** (X_eTaL-extensions' E1, X_eTaL Saga 23, planned): today extensions are reached through `xetal-x`'s… | planned in X_eTaL (GPU8: Saga 23) | within policy | X_eTaL Saga 23; X_eTaL ledger GPU8: planned | 2026-10-07 |
-| X_eTaL-video | `#2` | The underline belongs on a name's first letter only (the author, 2026-11-28), but a later letter is accepted: `u:ab_c := { _r }` runs, drawn with the… | partly landed | approved by you |  | 2026-11-28 |
 | reasoning-from-scratch | `E1` | A native hook with arrays passed in binary (X_eTaL Saga 23; filed by X_eTaL-extensions) | planned | within policy | X_eTaL ledger E1: planned | 2026-12-11 |
 | reasoning-from-scratch | `M16` | The matrix product's speed (filed by X_eTaL-ML): about 85 ns per multiply-add in X_eTaL-ML's measurement; 166 ns here (probe `matmul-throughput`: a 1… | planned | within policy | X_eTaL ledger M16: planned | 2026-12-11 |
 | reasoning-from-scratch | `S11` | `@test` registration and a test command (X_eTaL Saga 33, decided in `docs/lang-choices.md`) | planned | within policy | X_eTaL ledger S11: planned | 2026-12-11 |

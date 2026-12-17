@@ -344,6 +344,25 @@ VERDICT_WORD = {"approved": "approved by you", "declined": "declined by you",
                 "": "within policy"}
 
 
+def attach_pins(snap, hist):
+    """Mark asks of X_eTaL that the asker calls landed while its pin predates the landing."""
+    landed = {}
+    for e in hist.get("ledger", []):
+        if e["state"] == "landed":
+            landed[(e["repo"], e["id"])] = e["date"][:10]
+    for a in snap["asks"]:
+        led = a.get("ledger")
+        if a["target"] != "X_eTaL" or not led or a["bucket"] != "landed":
+            continue
+        when = landed.get((led["repo"], led["id"]))
+        pins = (snap["repos"].get(a["repo"]) or {}).get("pins") or {}
+        pin = next((p for p in pins.values() if p["target"] == "X_eTaL"), None)
+        pdate = ((pin or {}).get("lag") or {}).get("date")
+        if when and pdate and pdate < when:
+            a["flags"] = a["flags"] + ["pin-predates"]
+            a["landed_upstream"] = when
+
+
 def attach_verdicts(snap):
     """Join data/asks.toml to the asks; return the entries that name no ask."""
     by = {(a["repo"], a["target"], a["id"]): a for a in snap["asks"]}
@@ -368,7 +387,7 @@ def stage(a):
     if verdict_of(a) in ("declined", "policy-declined") or a["bucket"] == "declined":
         return "declined"
     if a["bucket"] == "landed":
-        return "implemented" if "repin" in a["flags"] else "closed"
+        return "implemented" if ("repin" in a["flags"] or "pin-predates" in a["flags"]) else "closed"
     if ls == "landed":
         return "implemented"
     if ls == "declined":
@@ -514,6 +533,24 @@ def decisions_page(decs):
     return "\n".join(out)
 
 
+def ledger_vs_verdicts(asks):
+    """Asks whose X_eTaL ledger state disagrees with the user's verdict."""
+    out = []
+    for a in asks:
+        led, vd = a.get("ledger"), verdict_of(a)
+        if a["target"] != "X_eTaL" or not led or not vd:
+            continue
+        v = a["verdict"]
+        if vd in ("declined", "policy-declined") and led["state"] not in ("declined", "landed"):
+            out.append(f'- {a["repo"]} `{a["id"]}` (ledger `{led["id"]}`, {led["state"]}): '
+                       f'{VERDICT_WORD[vd]} ({esc(v.get("by", ""))}). Mark it declined: {esc(v.get("reason", ""))} '
+                       f'Met instead by: {esc(v.get("instead", ""))}')
+        elif vd == "approved" and led["state"] == "new":
+            out.append(f'- {a["repo"]} `{a["id"]}` (ledger `{led["id"]}`, new): approved ({esc(v.get("by", ""))}); '
+                       f'plan it (a saga step) and mark it planned.')
+    return out
+
+
 def actions(snap, seen):
     asks = snap["asks"]
     pages = {}
@@ -531,6 +568,11 @@ def actions(snap, seen):
                 todo.append(f'- **Re-pin {p["target"]}** (`{f}` is {lag["behind"]} commits behind, pinned {lag.get("date")})'
                             + (f': unblocks {", ".join(a["id"] for a in waiting)}' if waiting else "")
                             + "; then re-run the gates and drop the workarounds.")
+                if p["target"] == "X_eTaL":
+                    # breaking changes dated on or after the pin (a same-day one may predate it)
+                    brk = [x for x in snap.get("notices", []) if x["breaking"] and x["date"] >= (lag.get("date") or "")]
+                    for x in sorted(brk, key=lambda x: x["date"]):
+                        todo.append(f'  - breaking since your pin, {esc(x["since"])}: **{esc(x["title"])}**. {esc(x["fix"])}')
             elif lag and not lag.get("known"):
                 todo.append(f'- **Fix the pin** `{f}`: `{p["commit"]}` is not a commit of {p["target"]}\'s default branch.')
         for a in mine:
@@ -546,6 +588,9 @@ def actions(snap, seen):
                             f'{esc(vv.get("reason", ""))} Mark it declined; meet it by: {esc(vv.get("instead", "the workaround"))}')
             elif vd == "your-call":
                 todo.append(f'- `{a["id"]}` ({a["target"]}): waits for the user ({a["verdict"].get("by", "")}); keep the workaround.')
+            if "pin-predates" in a["flags"]:
+                todo.append(f'- `{a["id"]}` ({a["target"]}): marked landed, but your pin predates its landing '
+                            f'({a["landed_upstream"]}): re-pin, re-run the gates, then it is verified.')
             if a["bucket"] == "unknown":
                 todo.append(f'- `{a["id"]}` ({a["target"]}): state a status (open, taken, landed, declined).')
         for f in i.get("asks_files", []):
@@ -559,6 +604,12 @@ def actions(snap, seen):
                    and verdict_of(a) in ("declined", "policy-declined")]
         body = [f"# {n}: what to do next\n", GEN, f'{i["about"]}. Head: {esc(i["head"])}.\n']
         body.append("## As an asker\n\n" + ("\n".join(todo) if todo else "Nothing to do.") + "\n")
+        if n == "X_eTaL":
+            off = ledger_vs_verdicts(asks)
+            if off:
+                body.append(f"## The ledger out of step with the user's verdicts ({len(off)})\n")
+                body.append("Bring `docs/asks.toml` in line (the verdicts are in the overview's data/asks.toml):\n")
+                body.append("\n".join(off) + "\n")
         if inbound:
             body.append(f"## Asked of {n}: {len(inbound)} open\n")
             if n != "X_eTaL":
@@ -583,6 +634,7 @@ def actions(snap, seen):
 def main():
     snap, hist, feats, decs = load()
     match_ledger(snap)
+    attach_pins(snap, hist)
     stray = attach_verdicts(snap)
     seen = first_seen(hist)
     (DOCS / "actions").mkdir(parents=True, exist_ok=True)

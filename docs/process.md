@@ -88,7 +88,7 @@ The overview keeps the overall status of every ask (decision D-HUB):
 | asked | filed, not yet planned upstream |
 | planned | taken: a saga step or queued saga names it, or it is in progress |
 | implemented | landed upstream, not yet verified by the asker at its pin |
-| closed | the asker re-pinned, re-ran its gates and marked it landed |
+| closed | the asker re-pinned, re-ran its gates and marked it landed (for X_eTaL: at a pin dated on or after the ledger's landing; an earlier pin leaves it implemented) |
 | declined | declined by the user, a policy of the user's, or the upstream |
 
 The stage is never written by hand: it follows the asker's file and
@@ -134,6 +134,10 @@ records the answer where it governs.
 - `scripts/report.py` writes the pages: the asks ledger, status,
   finished, history, repositories, features, decisions, and one action
   page per repository.
+- Each sibling's action page lists X_eTaL's breaking changes (its
+  `docs/asks.toml` notices) dated on or after the sibling's X_eTaL pin,
+  with the fix to apply when it re-pins; X_eTaL's page lists ledger
+  entries out of step with the user's verdicts.
 - `scripts/site.py` builds the live dashboard (`site/index.html` and the
   joined data as JSON) into `pages/`, and `scripts/publish.sh` makes it
   the only commit of the `gh-pages` branch. `pages/` is never tracked

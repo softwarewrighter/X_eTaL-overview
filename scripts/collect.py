@@ -156,6 +156,20 @@ def ledger(repo="X_eTaL"):
             for a in tomllib.loads(s).get("ask", [])]
 
 
+def notices(repo="X_eTaL"):
+    """X_eTaL's notices to the siblings: breaking changes and news, dated."""
+    s = show(repo, "HEAD", "docs/asks.toml")
+    if not s:
+        return []
+    out = []
+    for n in tomllib.loads(s).get("notice", []):
+        m = re.search(r"\d{4}-\d{2}-\d{2}", n.get("since", ""))
+        out.append({"title": n.get("title", ""), "breaking": bool(n.get("breaking")),
+                    "since": n.get("since", ""), "date": m.group(0) if m else "",
+                    "fix": n.get("fix", "")})
+    return out
+
+
 def snapshot(repos):
     out = {"mirrored_at": (ROOT / ".cache/mirrored-at").read_text().strip(), "repos": {}, "asks": []}
     for cfg in repos:
@@ -179,6 +193,7 @@ def snapshot(repos):
                 row["repo"] = name
                 out["asks"].append(row)
     out["ledger"] = ledger()
+    out["notices"] = notices()
     return out
 
 

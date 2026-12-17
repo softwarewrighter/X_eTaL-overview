@@ -8,16 +8,17 @@ Rust extensions (web, values, array files, boards, ...); queues inbound work und
 ## As an asker
 
 - **Re-pin X_eTaL-fpga** (`FPGA_COMMIT` is 9 commits behind, pinned 2026-10-27); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL-gpu** (`GPU_COMMIT` is 84 commits behind, pinned 2026-10-14); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL-libraries** (`LIBRARIES_COMMIT` is 26 commits behind, pinned 2026-11-07); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL** (`XETAL_COMMIT` is 41 commits behind, pinned 2026-12-11): unblocks E14; then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL-gpu** (`GPU_COMMIT` is 87 commits behind, pinned 2026-10-14); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL-libraries** (`LIBRARIES_COMMIT` is 41 commits behind, pinned 2026-11-07); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL** (`XETAL_COMMIT` is 47 commits behind, pinned 2026-12-11): unblocks E14; then re-run the gates and drop the workarounds.
+  - breaking since your pin, step 233, 2026-12-16: **a function name's underline goes on its first letter**. a function name underlined on a later letter (`u:ab_c`, a parameter `step_`) is error[bad-name], and the message gives the right spelling. Before moving the pin, run `xetal lint --fix FILE` with the xetal you are pinned to (2dd88be0 or later): it renames the name everywhere. The lint `underline-not-first` is gone from this version.
 - `E4` (X_eTaL): declined by you (the user, 2026-12-16 (D-SMALL-ADDS)): What is left (a monotonic or CPU clock) is host I/O, not language; the wall time `[]TS` landed. Mark it declined; meet it by: A clock in a Rust extension (X_eTaL-extensions).
 - `E5` (X_eTaL): upstream ledger says planned: ledger stale?. Ask: an error raised inside a library function also names the program line that called it (a call trace)
 - `E8` (X_eTaL): upstream ledger says new: ledger stale?. Ask: a program `quakes.xtl` importing a library `Quakes` (`"q:" u_se< "Quakes"`) on a case-insensitive file system (macOS) f…
 - `E12` (X_eTaL): declined by your policy (P-SMALL): Browser GPU kernels are an accelerator backend, not the language. Mark it declined; meet it by: X_eTaL-gpu (a WGSL backend of the shared IR) with X_eTaL-graphics for drawing.
 - `E14` (X_eTaL): landed upstream: re-pin, re-run gates, close the ask.
 
-## Asked of X_eTaL-extensions: 23 open
+## Asked of X_eTaL-extensions: 24 open
 
 The overview's [asks ledger](../asks.md) is the inbound record (decision D-HUB): take each ask into docs/plan.md (a saga step or a queued saga), or decline it with a reason; the asker then marks it taken or declined.
 
@@ -33,6 +34,7 @@ The overview's [asks ledger](../asks.md) is the inbound record (decision D-HUB):
 | ⚪ | X_eTaL-microservices | `#1` | - | none yet | - | 2026-11-25 |
 | 🔴 | X_eTaL-WSL | `E1` | speed | X_eTaL-extensions Saga 20 (`tensors`): its kernels, and later a threaded matrix product, for training a weight autoencoder | not yet taken; to be measured | 2026-12-13 |
 | 🔴 | X_eTaL-WSL | `E2` | feature | X_eTaL-extensions Saga 19's array files (XTLARR01, safetensors) readable from X_eTaL, for zoos past what text weights allow | not yet taken | 2026-12-13 |
+| 🔴 | X_eTaL-WSL | `E3` | pin | X_eTaL-extensions moves `XETAL_COMMIT` to b43a5346 (2026-12-12, "bits") or later, so `xetal-x` -- the X_eTaL CLI at its pin -- has Bits (B34) and Byte (T12) as… | not yet taken | 2026-12-16 |
 | 🔴 | X_eTaL-circuits | `X1` | extension | An extension that reads array files into X_eTaL: XTLARR01 and safetensors (spec below) | not yet taken | 2026-11-18 |
 | 🔴 | X_eTaL-circuits | `X2` | shared crate | `crates/xetal-arrayfile`: the XTLARR01 and safetensors reading and writing, with no ABI or device dependency, for X1 and for X_eTaL-gpu (spec below) | not yet taken | 2026-11-18 |
 | 🔴 | reasoning-from-scratch | `RE1` | feature | A safetensors reader: header text, tensor directory, and a named tensor (or a row range of it) decoded from bf16, f16, or f32 to Floats, within ABI v1's 64 Mi… | not yet taken | 2026-12-11 |

@@ -28,7 +28,7 @@ Still listed in an asker's file. Once a completed ask's workaround is gone at th
 | 🔵 | X_eTaL-ML | X_eTaL-fine-tuning | `FM9` |  |  | not planned | 2026-11-05 |  |
 | 🔵 | reasoning-from-scratch | X_eTaL-libraries | `X6` | feature | Big integers or exact rationals (filed by X_eTaL-libraries with X_eTaL; declined for now, wish list after launch) | declined | 2026-12-11 |  |
 
-## 🟢 Completed (147)
+## 🟢 Completed (149)
 
 |  | Asker | Asked of | Id | Kind | Ask | Status | First seen | Check |
 |  | ----- | -------- | -- | ---- | --- | ------ | ---------- | ----- |
@@ -105,6 +105,7 @@ Still listed in an asker's file. Once a completed ask's workaround is gone at th
 | 🟢 | X_eTaL-libraries | X_eTaL | `X21` | feature | A notation side drawn by the library (`## takes: notation notation`, `## draws: t_ex<`, MC32), so an equation or an integral in a call is drawn as math, not as… | landed (d5d54ae8, X_eTaL step 154, D178; not in X_eTaL's ledger) | 2026-10-19 |  |
 | 🟢 | X_eTaL-libraries | X_eTaL | `X22` | feature | A `t_anh` built-in (X_eTaL has `s_in`, `c_os`, `e_xp`, `l_og`): GELU's tanh approximation, the LSTM and GRU gates, a hyperbolic activation all write it; a libr… | landed (4aedfb12, X_eTaL step 169, B20/D187; pinned abdd371d; not in X_eTaL's ledger as i… | 2026-10-19 |  |
 | 🟢 | X_eTaL-libraries | X_eTaL | `X24` | speed | Bitwise operations on whole Int arrays (and, or, xor, not, shifts): X_eTaL has none, so a library emulates them, and Bits' `b:x_or` (63 bit columns per number,… | landed (X_eTaL b43a5346, step 278, B34/D248: b_itAnd, b_itOr, b_itXor, b_itNot, s_hiftLef… | 2026-12-12 |  |
+| 🟢 | X_eTaL-libraries | X_eTaL | `X25` | bug | The type of a function giving a pair of functions on a boxed list was printed with `Never` where a type variable belongs: Lens' `a_t` ran, and its uses were ch… | landed (X_eTaL 13d763f2, step 284, T11/D252; pinned 13d763f2) | 2026-12-16 |  |
 | 🟢 | X_eTaL-libraries | X_eTaL | `X3` | feature | Stopping with an error of one's own (an `a_ssert`, or a `[]S_IGNAL`-like raise) and catching errors (`t_ry`) | landed (`p_anic<`, `a_ssert<` in 4abe761; catching in v0.1.0: `[]S_IGNAL`, `[]T_RAP`, `[]… | 2026-10-02 | upstream ledger says partly landed: ledger stale? |
 | 🟢 | X_eTaL-libraries | X_eTaL | `X4` | feature | Character codes: `[]U_CS` (and the quad values `[]A`, `[]D`, `[]TS`), decided (QD2, QD3) but not implemented in the vendored X_eTaL | landed (512b3ee, v0.1.0: `[]U_CS`, `[]U_CHAR` for codes 0 to 127, `[]A`, `[]D`, `[]TS`) | 2026-10-02 |  |
 | 🟢 | X_eTaL-libraries | X_eTaL | `X5` | bug | An empty Char vector is drawn with the numbers mark `~` (`d_isplay ""`, and the empty piece of `"," t:s_plit "a,,b"`); APL2 marks characters with a plain line | landed (d8b32e6) | 2026-10-02 |  |
@@ -113,6 +114,7 @@ Still listed in an asker's file. Once a completed ask's workaround is gone at th
 | 🟢 | X_eTaL-tensors | X_eTaL | `T3` | bug | A guard whose value is a tuple, with an error (`[]S_IGNAL`, `p_anic<`) on another branch, types every part of the tuple `Never`: `u:g_ := { a b -> 1 = 1 ? (a,… | landed at d02110b (X_eTaL step 275, D246; new at 0249529: the Never type, step 199, T11,… | 2026-11-29 |  |
 | 🟢 | X_eTaL-tensors | X_eTaL | `T4` | feature | A rounding built-in: at bcdd353 `r_ound 2.5` was `error[unknown-builtin]`; `f_loor` and `c_eiling` existed. Quantization rounds to the nearest integer, and ML… | landed at 63421ce (X_eTaL step 274; found at bcdd353) | 2026-11-29 |  |
 | 🟢 | X_eTaL-tensors | X_eTaL | `T5` | feature | The live demo's notebook (`xetal-play`'s `notebook_to`, `Interactive::notebook`) hands each statement's source and output but not the top-level bindings it mad… | landed at d02110b (X_eTaL step 276, D247; found at bcdd353) | 2026-11-30 |  |
+| 🟢 | X_eTaL-video | X_eTaL | `#2` | bug | The underline belongs on a name's first letter only (the author, 2026-11-28), but a later letter was accepted: `u:ab_c := { _r }` ran, drawn with the b underli… | landed | 2026-11-28 |  |
 | 🟢 | X_eTaL-video | X_eTaL | `#3` | bug | A code string standing alone was not parsed: `t_ally c"1 + (2"` ran and gave 6, though a code string is declared to hold X_eTaL (ST5). Landed in X_eTaL step 22… | landed | 2026-11-28 |  |
 | 🟢 | X_eTaL-microservices | X_eTaL-FBP | `#1` | interface | A first library to pin: at 1ebd5bf (2026-11-24) X_eTaL-FBP held only its research. Landed: Connections (bde3435), pinned here at 45af750 (2026-11-27). Networks… | landed | 2026-11-25 |  |
 | 🟢 | X_eTaL-microservices | X_eTaL-FBP | `#3` | interface | The network as data: processes, ports and connections readable as tables (process, component; connection: from process, from port, to process, to port, capacit… | landed | 2026-11-25 |  |

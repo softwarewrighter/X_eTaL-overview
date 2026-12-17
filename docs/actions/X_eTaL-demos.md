@@ -7,12 +7,15 @@ demonstration programs. Head: aa7c166 2026-12-03 build: pin Rust in rust-toolcha
 
 ## As an asker
 
-- **Re-pin X_eTaL-libraries** (`LIBRARIES_COMMIT` is 19 commits behind, pinned 2026-11-29); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL** (`XETAL_COMMIT` is 234 commits behind, pinned 2026-11-29); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL-libraries** (`LIBRARIES_COMMIT` is 34 commits behind, pinned 2026-11-29); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL** (`XETAL_COMMIT` is 240 commits behind, pinned 2026-11-29); then re-run the gates and drop the workarounds.
+  - breaking since your pin, step 237, 2026-12-01: **a name bound in a function is the function's own, a ! one too (M6)**. a function that changed a plain top-level `n!` (`n! := n! + x` in a lambda) now makes a local from its value and leaves the global unchanged: write the global `h:n!` everywhere (`xetal lint --fix FILE` does it: global-assigned-in-function). Retry counters in a `t_ry<` body or a `[]T_RAP` operand are such globals. Found before the change across the siblings: X_eTaL-FBP audit/a6-mutable-trace.xtl, renamed on its main (cdcdec5); no other sibling has one. A sibling moving its pin past this commit needs nothing else.
+  - breaking since your pin, step 233, 2026-12-16: **a function name's underline goes on its first letter**. a function name underlined on a later letter (`u:ab_c`, a parameter `step_`) is error[bad-name], and the message gives the right spelling. Before moving the pin, run `xetal lint --fix FILE` with the xetal you are pinned to (2dd88be0 or later): it renames the name everywhere. The lint `underline-not-first` is gone from this version.
 - `#1` (X_eTaL): not in X_eTaL's ledger. Ask: `just bench-check` at the bcdd353 pin, against docs/bench.json (recorded at 1998414): `1 o_-_2 x` on a 512 x 512 Float…
 - `#8` (X_eTaL): upstream says planned. Ask: `xetal-play`: pass arrays into a program and read them back without text, or keep a session between runs
 - `#10` (X_eTaL): declined by your policy (P-SMALL): Complex numbers are a new data type (decision D-COMPLEX, answered by this policy). Mark it declined; meet it by: Two Float planes, as the demos do now; a Complex library over pairs of planes if a second asker appears.
 - `#13` (X_eTaL): upstream says planned. Ask: A per-operation evaluation trace (the planned stepping debugger) exposed through `xetal-play`
+- `#20` (X_eTaL): marked landed, but your pin predates its landing (2026-12-03): re-pin, re-run the gates, then it is verified.
 - `#21` (X_eTaL): declined by your policy (P-SMALL): Sorting boxed strings needs an order on boxes, which X_eTaL leaves out (its D20, rule B16). Mark it declined; meet it by: A library sorting boxed text by a key: grade a padded character matrix and select.
 - `docs/xetal-ml-asks.md`: no asks table read; use the common format (docs/process.md) or delete the file if nothing is asked.
 - Add a CHANGES.md (newest first, grouped by day), as X_eTaL keeps one.

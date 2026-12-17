@@ -55,6 +55,7 @@ def rows(snap, seen, repos):
 def main():
     snap, hist, _feats, decs = report.load()
     report.match_ledger(snap)
+    report.attach_pins(snap, hist)
     report.attach_verdicts(snap)
     seen = report.first_seen(hist)
     repos = {r["name"]: r for r in tomllib.load(open(ROOT / "repos.toml", "rb"))["repo"]}
