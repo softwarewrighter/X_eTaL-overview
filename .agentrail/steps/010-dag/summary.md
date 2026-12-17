@@ -1,0 +1,1 @@
+scripts/dag.py draws docs/dag.svg (the family as a graph, X_eTaL at the root, pin cycle edges dashed red, unpinned repositories in a band, owner labels outside softwarewrighter); shown in README, docs/repos.md and the dashboard's Graph tab
