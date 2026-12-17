@@ -1,0 +1,1 @@
+Refreshed 35 mirrors after X_eTaL-gpu's underline fix (41d5be7). Pin-cycle detection on docs/repos.md and action pages (found extensions <-> gpu <-> fpga); data/asks.toml 'landed' for upstreams without a ledger (GP8 landed in X_eTaL-gpu 58691b5); GR1-GR4 plan notes; D-PIN-CYCLE opened. Dashboard republished.
