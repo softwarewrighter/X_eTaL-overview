@@ -1,0 +1,1 @@
+D-PIN-CYCLE answered (the user took the recommendation): extensions drops GPU_COMMIT and FPGA_COMMIT; DAG rules for gpu and graphics. Answered decisions now carry per-repository actions shown on the action pages (5 repositories). Dashboard republished.
