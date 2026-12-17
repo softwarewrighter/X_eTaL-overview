@@ -1,8 +1,9 @@
 number = 7
 slug = "repin-notices"
-status = "in-progress"
+status = "completed"
 description = "The user reported (2026-12-17): X_eTaL landed the underline-on-the-first-lett..."
 role = "production"
 context_files = []
 created_at = "2026-12-17T16:33:22"
-commits = []
+completed_at = "2026-12-17T16:34:41"
+commits = ["48c40333476010ce02c4e4d24bb4600262fa9687"]
