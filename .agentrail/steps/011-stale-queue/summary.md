@@ -1,0 +1,1 @@
+docs/stale.md from scripts/stale.py: stale repositories with open asks and the ordered queue of asks to address; F4/F7 marked your call
