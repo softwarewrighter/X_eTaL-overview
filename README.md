@@ -18,6 +18,18 @@ disagreement, search the text, click a count in the totals to filter by
 it, and share a view by its address. It also shows the open and answered
 decisions and the policy.
 
+![The X_eTaL family: who pins whom, X_eTaL at the root](docs/dag.svg)
+
+The family as a graph, X_eTaL at the root: an arrow from A to B means A
+pins a commit of B (a dotted gray arrow: A asks B for something but pins
+no commit of it; a dashed red one: a pin being dropped to break a cycle).
+Rows are drawn by the longest chain of pins from X_eTaL; repositories with
+no pin file sit in the band at the bottom. Repositories outside
+softwarewrighter show their owner (hardwarewrighter, sw-ml-study). Each box
+links to its repository and each arrow's tooltip gives the pinned commit
+and how far behind it is. `scripts/dag.py` draws it (from `report.py`);
+the dashboard's Graph tab shows the same picture.
+
 | Page | What it shows |
 | ---- | ------------- |
 | [docs/asks.md](docs/asks.md) | The asks ledger: every ask's stage (asked, planned, implemented, closed, declined) and your verdict (approved, declined, declined by your policy, your call), with the policy that keeps the language small |
@@ -27,7 +39,7 @@ decisions and the policy.
 | [docs/actions/](docs/actions/README.md) | One page per repository: re-pins, asks files to fix, asks to take |
 | [docs/history.md](docs/history.md) | Asks opened and closed per week, re-pins, X_eTaL's ledger over time |
 | [docs/finished.md](docs/finished.md) | Completed and declined asks |
-| [docs/repos.md](docs/repos.md) | The dependency graph, pins and how far behind they are, sagas |
+| [docs/repos.md](docs/repos.md) | The dependency graph (drawn in [docs/dag.svg](docs/dag.svg)), pins and how far behind they are, sagas |
 | [docs/process.md](docs/process.md) | The asks process: file format, the extension ladder, declining, the loop |
 
 ## Refreshing

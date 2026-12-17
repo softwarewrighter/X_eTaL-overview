@@ -147,6 +147,7 @@ recommendation = "Approve F5 (planned upstream, a general fold the library form 
 [[decision]]
 id = "D-PIN-CYCLE"
 state = "answered"
+drop_pins = ["X_eTaL-extensions > X_eTaL-gpu", "X_eTaL-extensions > X_eTaL-fpga"]
 answered = "2026-12-17"
 answer = """The user took the recommendation (A and the rules). X_eTaL-extensions drops GPU_COMMIT and FPGA_COMMIT; what it uses from each (the gpu library code that scripts/libraries.sh fetches, the Blender gpu-core tool, the Blender extension's run of X_eTaL-fpga's Verilog under iverilog) moves into that repository. X_eTaL-gpu never pins X_eTaL-graphics or X_eTaL-shaders (shared needs go as asks); X_eTaL-graphics never pins X_eTaL-shaders (compiled shaders are handed over as files, the interface files live in X_eTaL-graphics, tests drawing X_eTaL-shaders' shaders live there or are copied into graphics as data)."""
 priority = "P1"

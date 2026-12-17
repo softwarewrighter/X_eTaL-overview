@@ -16,6 +16,8 @@ import re
 import tomllib
 from pathlib import Path
 
+import dag
+
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 COLOR = {"blocked": "🔴", "progress": "🟡", "landed": "🟢", "declined": "🔵",
@@ -297,7 +299,11 @@ def cycle_lines(snap, cycles, only=None):
 
 
 def repos_page(snap):
-    out = ["# Repositories, pins and sagas\n", GEN]
+    out = ["# Repositories, pins and sagas\n", GEN,
+           "![The X_eTaL family: who pins whom, X_eTaL at the root](dag.svg)\n\n"
+           "The graph is drawn by `scripts/dag.py` from the pin files: each repository one row below the "
+           "deepest repository it pins, an edge implied by a longer path left out, a pin a decision says "
+           "to drop in red. Hover a box or an edge for details; a box links to its repository.\n\n"]
     edges = set()
     for r, i in snap["repos"].items():
         for p in (i.get("pins") or {}).values():
@@ -711,6 +717,7 @@ def main():
     (DOCS / "finished.md").write_text(finished_page(snap, seen))
     (DOCS / "history.md").write_text(history_page(snap, hist))
     (DOCS / "repos.md").write_text(repos_page(snap))
+    (DOCS / "dag.svg").write_text(dag.draw(snap, decs))
     (DOCS / "features.md").write_text(features_page(snap, feats, seen))
     (DOCS / "decisions.md").write_text(decisions_page(decs))
     (DOCS / "asks.md").write_text(asks_page(snap, seen, decs, stray))

@@ -151,5 +151,11 @@ repository does about it, shown on that repository's action page.
   joined data as JSON) into `pages/`, and `scripts/publish.sh` makes it
   the only commit of the `gh-pages` branch. `pages/` is never tracked
   on main. Publish after each refresh that changes the pages.
+- `scripts/dag.py` (called by `report.py`) draws `docs/dag.svg`, the
+  family as a graph with X_eTaL at the root: layered by the longest chain
+  of pins, edges implied by a longer path left out, pins a decision drops
+  dashed red, asks without a pin dotted, repositories with no pin file in
+  a band of their own. The README, `docs/repos.md` and the dashboard's
+  Graph tab show it.
 - An agent starting work in a sibling reads `docs/actions/<repo>.md`
   here first.

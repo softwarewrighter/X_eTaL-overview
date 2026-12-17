@@ -378,7 +378,7 @@ upstream; this repository is the coordination hub. Read
   learns what to do. If the user asks for a change in a sibling, do it
   in that repository's own session and process.
 - **Generated pages are not edited by hand.** `docs/status.md`,
-  `finished.md`, `history.md`, `repos.md`, `features.md`, `decisions.md`,
+  `finished.md`, `history.md`, `repos.md` (with `dag.svg`), `features.md`, `decisions.md`,
   `asks.md`
   and `docs/actions/` come from `scripts/report.py`. Edit the inputs:
   `repos.toml`, `data/features.toml`, `data/decisions.toml`,

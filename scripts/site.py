@@ -67,6 +67,7 @@ def main():
     (OUT / "asks.json").write_text(json.dumps(data, ensure_ascii=False))
     (OUT / "decisions.json").write_text(json.dumps(decs.get("decision", []), ensure_ascii=False))
     shutil.copy(ROOT / "site/index.html", OUT / "index.html")
+    shutil.copy(ROOT / "docs/dag.svg", OUT / "dag.svg")
     (OUT / ".nojekyll").write_text("")
     print(f'wrote pages/ ({len(data["asks"])} asks, {len(decs.get("decision", []))} decisions)')
 
