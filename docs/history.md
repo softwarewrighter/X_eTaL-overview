@@ -14,8 +14,8 @@ xychart-beta
     title "Asks opened (bars) and completed (line) per week"
     x-axis ["09-28", "10-05", "10-12", "10-19", "10-26", "11-02", "11-09", "11-16", "11-23", "11-30", "12-07", "12-14"]
     y-axis "asks" 0 --> 69
-    bar [53, 55, 15, 16, 6, 42, 9, 21, 52, 25, 64, 25]
-    line [24, 15, 6, 1, 7, 9, 12, 18, 26, 10, 11, 9]
+    bar [53, 55, 15, 16, 6, 42, 9, 21, 52, 25, 64, 28]
+    line [24, 15, 6, 1, 7, 9, 12, 18, 26, 10, 11, 12]
 ```
 
 | Week of | Opened | 🟢 Completed | 🔵 Declined or removed | Open at the end |
@@ -31,7 +31,7 @@ xychart-beta
 | 2026-11-23 | 52 | 26 | 2 | 135 |
 | 2026-11-30 | 25 | 10 | 4 | 146 |
 | 2026-12-07 | 64 | 11 | 11 | 188 |
-| 2026-12-14 | 25 | 9 | 1 | 203 |
+| 2026-12-14 | 28 | 12 | 1 | 203 |
 
 ## By asker
 
@@ -50,7 +50,7 @@ xychart-beta
 | X_eTaL-fine-tuning | 2026-11-05 | 2026-11-29 | 18 | 5 | 5 |
 | X_eTaL-fpga | 2026-10-06 | 2026-11-29 | 15 | 1 | 0 |
 | X_eTaL-games | 2026-10-02 | 2026-11-29 | 23 | 20 | 2 |
-| X_eTaL-gpu | 2026-10-06 | 2026-11-29 | 14 | 0 | 1 |
+| X_eTaL-gpu | 2026-10-06 | 2026-12-17 | 14 | 1 | 1 |
 | X_eTaL-graphics | 2026-12-02 | 2026-12-02 | 8 | 0 | 0 |
 | X_eTaL-idiom-finder | 2026-12-07 | 2026-12-07 | 1 | 0 | 0 |
 | X_eTaL-libraries | 2026-10-02 | 2026-12-17 | 25 | 20 | 0 |
@@ -58,9 +58,9 @@ xychart-beta
 | X_eTaL-microservices | 2026-11-25 | 2026-12-05 | 15 | 5 | 3 |
 | X_eTaL-shaders | 2026-12-15 | 2026-12-15 | 15 | 0 | 0 |
 | X_eTaL-tensors | 2026-11-28 | 2026-12-16 | 10 | 4 | 1 |
-| X_eTaL-video | 2026-11-12 | 2026-12-17 | 4 | 4 | 0 |
+| X_eTaL-video | 2026-11-12 | 2026-12-17 | 5 | 6 | 0 |
 | evolving-game | 2026-11-15 | 2026-12-12 | 29 | 10 | 0 |
-| reasoning-from-scratch | 2026-12-11 | 2026-12-15 | 18 | 0 | 2 |
+| reasoning-from-scratch | 2026-12-11 | 2026-12-17 | 20 | 0 | 2 |
 | try-sculta | 2026-12-07 | 2026-12-15 | 20 | 5 | 10 |
 
 ## Re-pins (moves of a *_COMMIT file)
@@ -119,7 +119,7 @@ xychart-beta
 | X_eTaL-shaders | X_eTaL-libraries | 1 | 2026-12-15 | 2026-12-15 |
 | X_eTaL-tensors | X_eTaL | 5 | 2026-11-28 | 2026-12-15 |
 | X_eTaL-tensors | X_eTaL-libraries | 1 | 2026-11-28 | 2026-11-28 |
-| X_eTaL-video | X_eTaL | 8 | 2026-11-12 | 2026-12-05 |
+| X_eTaL-video | X_eTaL | 9 | 2026-11-12 | 2026-12-17 |
 | console-3D | X_eTaL-extensions | 1 | 2026-11-01 | 2026-11-01 |
 | evolving-game | X_eTaL | 2 | 2026-11-15 | 2026-11-15 |
 | evolving-game | X_eTaL-extensions | 5 | 2026-11-15 | 2026-11-16 |
@@ -149,12 +149,19 @@ xychart-beta
 | 2026-11-23 | 16 | 3 | 2 | 14 | 2 |
 | 2026-11-30 |  | 1 |  | 8 |  |
 | 2026-12-07 |  | 9 |  | 6 | 1 |
-| 2026-12-14 |  |  |  | 2 |  |
+| 2026-12-14 |  |  |  | 5 |  |
 
 ## Last 40 state changes
 
 | Date |  | Asker | Asked of | Id | Became | Ask | Commit |
 | ---- |  | ----- | -------- | -- | ------ | --- | ------ |
+| 2026-12-17 | 🔴 | reasoning-from-scratch | X_eTaL | `RX4` | opened | A way for `[]X_GET` (and `d_ata<`) to read a relative path from the working directory, as… | `e282877d` |
+| 2026-12-17 | 🔴 | reasoning-from-scratch | X_eTaL | `RX5` | opened | A function with a guard whose branch signals gets `Never` as its result type and element… | `e282877d` |
+| 2026-12-17 | 🟢 | X_eTaL-gpu | X_eTaL | `G14` | completed | **`xetal lint --fix` drops an `underline-not-first` fix when an imported library has a lo… | `41d5be73` |
+| 2026-12-17 | 🟢 | X_eTaL-video | X_eTaL | `#1` | completed | Reading standard input from a pipe failed after the old pin: `printf "a\\n" \| xetal run… | `b1888850` |
+| 2026-12-17 | 🔴 | X_eTaL-video | X_eTaL | `#2` | blocked / not taken | A lint for an applied group around a function name: `(r_ev)_ 1 2 3` and `('r_ev)_ 1 2 3`… | `b1888850` |
+| 2026-12-17 | 🟢 | X_eTaL-video | X_eTaL | `#4` | completed | A code string standing alone was not parsed: `t_ally c"1 + (2"` ran and gave 6, though a… | `b1888850` |
+| 2026-12-17 | 🔴 | X_eTaL-video | X_eTaL | `#5` | opened | A reduce along the last axis whatever the rank: `'+ r_/_2 x` is `error[axis]` when `x` is… | `b1888850` |
 | 2026-12-17 | 🟢 | X_eTaL-video | X_eTaL | `#2` | completed | The underline belongs on a name's first letter only (the author, 2026-11-28), but a later… | `559cec6c` |
 | 2026-12-17 | 🟢 | X_eTaL-libraries | X_eTaL | `X25` | completed | The type of a function giving a pair of functions on a boxed list was printed with `Never… | `2f4d3546` |
 | 2026-12-16 | 🔴 | X_eTaL-WSL | X_eTaL-extensions | `E3` | opened | X_eTaL-extensions moves `XETAL_COMMIT` to b43a5346 (2026-12-12, "bits") or later, so `xet… | `f0c1e12e` |
@@ -188,10 +195,3 @@ xychart-beta
 | 2026-12-14 | 🟡 | X_eTaL-ML | reasoning | `RM2` | opened |  | `4b176939` |
 | 2026-12-14 | 🟡 | X_eTaL-ML | reasoning | `RM3` | opened |  | `4b176939` |
 | 2026-12-14 | 🟢 | X_eTaL-ML | reasoning | `RM4` | opened |  | `4b176939` |
-| 2026-12-14 | 🟡 | X_eTaL-ML | reasoning | `RM5` | opened |  | `4b176939` |
-| 2026-12-14 | 🟢 | X_eTaL-ML | reasoning | `RM6` | opened |  | `4b176939` |
-| 2026-12-13 | 🔴 | X_eTaL-WSL | X_eTaL | `X1` | opened | X_eTaL Saga 22 (vector kernels; its ask M16): a kernel for `'+ '* i_nner` on Float matric… | `98a7023d` |
-| 2026-12-13 | 🔴 | X_eTaL-WSL | X_eTaL-extensions | `E1` | opened | X_eTaL-extensions Saga 20 (`tensors`): its kernels, and later a threaded matrix product,… | `98a7023d` |
-| 2026-12-13 | 🔴 | X_eTaL-WSL | X_eTaL-extensions | `E2` | opened | X_eTaL-extensions Saga 19's array files (XTLARR01, safetensors) readable from X_eTaL, for… | `98a7023d` |
-| 2026-12-13 | 🟢 | X_eTaL-data-structures | X_eTaL-libraries | `XL1` | completed | Numbers' `g_cd` (and `l_cm`, which calls it) on whole arrays: Euclid's algorithm on every… | `32183aa7` |
-| 2026-12-13 | 🔴 | X_eTaL-data-structures | X_eTaL-libraries | `XL2` | opened | Numbers' `g_cd` on a single pair: Euclid's plain recursion, as before XL1, when the argum… | `32183aa7` |

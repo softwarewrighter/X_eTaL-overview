@@ -8,10 +8,11 @@ Rust extensions (web, values, array files, boards, ...); queues inbound work und
 ## As an asker
 
 - **Re-pin X_eTaL-fpga** (`FPGA_COMMIT` is 9 commits behind, pinned 2026-10-27); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL-gpu** (`GPU_COMMIT` is 87 commits behind, pinned 2026-10-14); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL-gpu** (`GPU_COMMIT` is 90 commits behind, pinned 2026-10-14); then re-run the gates and drop the workarounds.
 - **Re-pin X_eTaL-libraries** (`LIBRARIES_COMMIT` is 41 commits behind, pinned 2026-11-07); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL** (`XETAL_COMMIT` is 47 commits behind, pinned 2026-12-11): unblocks E14; then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL** (`XETAL_COMMIT` is 53 commits behind, pinned 2026-12-11): unblocks E14; then re-run the gates and drop the workarounds.
   - breaking since your pin, step 233, 2026-12-16: **a function name's underline goes on its first letter**. a function name underlined on a later letter (`u:ab_c`, a parameter `step_`) is error[bad-name], and the message gives the right spelling. Before moving the pin, run `xetal lint --fix FILE` with the xetal you are pinned to (2dd88be0 or later): it renames the name everywhere. The lint `underline-not-first` is gone from this version.
+- **Pin cycle: X_eTaL-extensions <-> X_eTaL-fpga <-> X_eTaL-gpu**: X_eTaL-extensions pins X_eTaL-fpga (`FPGA_COMMIT` = `8eeedf3d`); X_eTaL-extensions pins X_eTaL-gpu (`GPU_COMMIT` = `3910b5e2`); X_eTaL-fpga pins X_eTaL-extensions (`XETAL_EXTENSIONS_COMMIT` = `0917dfae`); X_eTaL-gpu pins X_eTaL-extensions (`XETAL_EXTENSIONS_COMMIT` = `ee082313`). A pin graph must be a DAG; see decision D-PIN-CYCLE.
 - `E4` (X_eTaL): declined by you (the user, 2026-12-16 (D-SMALL-ADDS)): What is left (a monotonic or CPU clock) is host I/O, not language; the wall time `[]TS` landed. Mark it declined; meet it by: A clock in a Rust extension (X_eTaL-extensions).
 - `E5` (X_eTaL): upstream ledger says planned: ledger stale?. Ask: an error raised inside a library function also names the program line that called it (a call trace)
 - `E8` (X_eTaL): upstream ledger says new: ledger stale?. Ask: a program `quakes.xtl` importing a library `Quakes` (`"q:" u_se< "Quakes"`) on a case-insensitive file system (macOS) f…

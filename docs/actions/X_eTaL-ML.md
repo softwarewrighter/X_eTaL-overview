@@ -7,7 +7,7 @@ machine-learning libraries and demos. Head: f218106 2026-12-16 chore: agentrail 
 
 ## As an asker
 
-- **Re-pin X_eTaL** (`XETAL_COMMIT` is 28 commits behind, pinned 2026-12-12); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL** (`XETAL_COMMIT` is 34 commits behind, pinned 2026-12-12); then re-run the gates and drop the workarounds.
   - breaking since your pin, step 233, 2026-12-16: **a function name's underline goes on its first letter**. a function name underlined on a later letter (`u:ab_c`, a parameter `step_`) is error[bad-name], and the message gives the right spelling. Before moving the pin, run `xetal lint --fix FILE` with the xetal you are pinned to (2dd88be0 or later): it renames the name everywhere. The lint `underline-not-first` is gone from this version.
 - **Re-pin X_eTaL-libraries** (`XETAL_LIBRARIES_COMMIT` is 19 commits behind, pinned 2026-12-12); then re-run the gates and drop the workarounds.
 

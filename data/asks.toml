@@ -21,6 +21,9 @@
 #   instead   where the need is met instead (a library, macro, extension)
 #   plan      where the work is coordinated (a saga step, a queued saga)
 #   note      anything else the coordinator must remember
+#   landed    the upstream commit that implements it, for an upstream that
+#             keeps no ledger (X_eTaL's own ledger is read directly); the
+#             stage reads implemented until the asker re-pins and marks it
 #
 # An entry names the ask by asker, target (default X_eTaL) and id, as
 # docs/status.md shows them. An agent never writes `approved` or
@@ -276,3 +279,40 @@ verdict = "declined"
 by = "the user, 2026-12-16 (D-SMALL-ADDS)"
 reason = "What is left (a monotonic or CPU clock) is host I/O, not language; the wall time `[]TS` landed."
 instead = "A clock in a Rust extension (X_eTaL-extensions)."
+
+# --- Landed upstreams without a ledger; coordination notes --------------
+
+[[ask]]
+asker = "X_eTaL-shaders"
+target = "X_eTaL-gpu"
+id = "GP8"
+landed = "X_eTaL-gpu 58691b5 (2026-12-16): lower_function_in, a function of a program file lowered where it stands"
+note = "Reported by X_eTaL-graphics' agent (2026-12-17) and checked in the mirror: 6 commits past X_eTaL-shaders' GPU_COMMIT 9766314."
+
+[[ask]]
+asker = "X_eTaL-shaders"
+target = "X_eTaL-graphics"
+id = "GR1"
+plan = "X_eTaL-graphics' agent (2026-12-17): ours to take (load WGSL at run time)"
+note = "Taken without X_eTaL-graphics depending on X_eTaL-shaders: compiled shaders are handed over as files (no Cargo link); the interface files describe X_eTaL-graphics' pipelines, so they live there and X_eTaL-shaders reads them at its pin; tests that draw its shaders live in X_eTaL-shaders."
+
+[[ask]]
+asker = "X_eTaL-shaders"
+target = "X_eTaL-graphics"
+id = "GR2"
+plan = "X_eTaL-graphics' agent (2026-12-17): ours to take (agree the interfaces)"
+note = "Taken without X_eTaL-graphics depending on X_eTaL-shaders: compiled shaders are handed over as files (no Cargo link); the interface files describe X_eTaL-graphics' pipelines, so they live there and X_eTaL-shaders reads them at its pin; tests that draw its shaders live in X_eTaL-shaders."
+
+[[ask]]
+asker = "X_eTaL-shaders"
+target = "X_eTaL-graphics"
+id = "GR3"
+plan = "X_eTaL-graphics' agent (2026-12-17): ours to take (shader resources in the facade)"
+note = "Taken without X_eTaL-graphics depending on X_eTaL-shaders: compiled shaders are handed over as files (no Cargo link); the interface files describe X_eTaL-graphics' pipelines, so they live there and X_eTaL-shaders reads them at its pin; tests that draw its shaders live in X_eTaL-shaders."
+
+[[ask]]
+asker = "X_eTaL-shaders"
+target = "X_eTaL-graphics"
+id = "GR4"
+plan = "X_eTaL-graphics' agent (2026-12-17): ours to take (point the plan at X_eTaL-shaders)"
+note = "Taken without X_eTaL-graphics depending on X_eTaL-shaders: compiled shaders are handed over as files (no Cargo link); the interface files describe X_eTaL-graphics' pipelines, so they live there and X_eTaL-shaders reads them at its pin; tests that draw its shaders live in X_eTaL-shaders."

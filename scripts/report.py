@@ -243,6 +243,57 @@ def history_page(snap, hist):
     return "\n".join(out)
 
 
+def pin_cycles(snap):
+    """Strongly connected groups of repositories in the pin graph (each a cycle)."""
+    graph = collections.defaultdict(set)
+    for r, i in snap["repos"].items():
+        for p in (i.get("pins") or {}).values():
+            if p["target"] != r:
+                graph[r].add(p["target"])
+    index, low, stack, on, out = {}, {}, [], set(), []
+
+    def visit(v):
+        index[v] = low[v] = len(index)
+        stack.append(v)
+        on.add(v)
+        for w in sorted(graph[v]):
+            if w not in index:
+                visit(w)
+                low[v] = min(low[v], low[w])
+            elif w in on:
+                low[v] = min(low[v], index[w])
+        if low[v] == index[v]:
+            comp = []
+            while True:
+                w = stack.pop()
+                on.discard(w)
+                comp.append(w)
+                if w == v:
+                    break
+            if len(comp) > 1:
+                out.append(sorted(comp))
+
+    for v in sorted(graph):
+        if v not in index:
+            visit(v)
+    return out
+
+
+def cycle_lines(snap, cycles, only=None):
+    lines = []
+    for c in cycles:
+        if only and only not in c:
+            continue
+        pins = []
+        for r in c:
+            for f, p in (snap["repos"][r].get("pins") or {}).items():
+                if p["target"] in c:
+                    pins.append(f'{r} pins {p["target"]} (`{f}` = `{p["commit"][:8]}`)')
+        lines.append(f'- **Pin cycle: {" <-> ".join(c)}**: ' + "; ".join(pins)
+                     + ". A pin graph must be a DAG; see decision D-PIN-CYCLE.")
+    return lines
+
+
 def repos_page(snap):
     out = ["# Repositories, pins and sagas\n", GEN]
     edges = set()
@@ -268,7 +319,10 @@ def repos_page(snap):
             out.append(f"    {ids[a]} --> {ids[b]}\n")
         elif (a, b) not in pinned:
             out.append(f"    {ids[a]} -.-> {ids[b]}\n")
-    out.append("```\n\n## Each repository\n\n")
+    out.append("```\n\n")
+    cyc = cycle_lines(snap, pin_cycles(snap))
+    out.append("## Pin cycles\n\n" + ("\n".join(cyc) if cyc else "None: the pins form a DAG.") + "\n\n")
+    out.append("## Each repository\n\n")
     rows = []
     for n, i in snap["repos"].items():
         if not i.get("mirrored"):
@@ -388,6 +442,8 @@ def stage(a):
         return "declined"
     if a["bucket"] == "landed":
         return "implemented" if ("repin" in a["flags"] or "pin-predates" in a["flags"]) else "closed"
+    if (a.get("verdict") or {}).get("landed"):
+        return "implemented"
     if ls == "landed":
         return "implemented"
     if ls == "declined":
@@ -401,6 +457,8 @@ def where(a):
     v = a.get("verdict") or {}
     led = a.get("ledger")
     bits = [v["plan"]] if v.get("plan") else []
+    if v.get("landed"):
+        bits.append(f'landed in {v["landed"]}')
     if led:
         bits.append(f'X_eTaL ledger {led["id"]}: {led["state"]}')
     return "; ".join(bits)
@@ -575,6 +633,7 @@ def actions(snap, seen):
                         todo.append(f'  - breaking since your pin, {esc(x["since"])}: **{esc(x["title"])}**. {esc(x["fix"])}')
             elif lag and not lag.get("known"):
                 todo.append(f'- **Fix the pin** `{f}`: `{p["commit"]}` is not a commit of {p["target"]}\'s default branch.')
+        todo += cycle_lines(snap, pin_cycles(snap), only=n)
         for a in mine:
             v = "" if verdict_of(a) in ("declined", "policy-declined") else verdict(a)
             if v and not v.startswith("landed upstream"):
@@ -588,6 +647,10 @@ def actions(snap, seen):
                             f'{esc(vv.get("reason", ""))} Mark it declined; meet it by: {esc(vv.get("instead", "the workaround"))}')
             elif vd == "your-call":
                 todo.append(f'- `{a["id"]}` ({a["target"]}): waits for the user ({a["verdict"].get("by", "")}); keep the workaround.')
+            lv = (a.get("verdict") or {}).get("landed")
+            if lv and a["bucket"] in OPEN:
+                todo.append(f'- `{a["id"]}` ({a["target"]}): landed upstream in {esc(lv)}: re-pin {a["target"]}, '
+                            f're-run the gates, drop the workaround, mark it landed.')
             if "pin-predates" in a["flags"]:
                 todo.append(f'- `{a["id"]}` ({a["target"]}): marked landed, but your pin predates its landing '
                             f'({a["landed_upstream"]}): re-pin, re-run the gates, then it is verified.')
@@ -599,7 +662,8 @@ def actions(snap, seen):
         if not i.get("changes"):
             todo.append("- Add a CHANGES.md (newest first, grouped by day), as X_eTaL keeps one.")
         inbound = [a for a in asks if a["target"] == n and a["bucket"] in OPEN
-                   and verdict_of(a) not in ("declined", "policy-declined")]
+                   and verdict_of(a) not in ("declined", "policy-declined")
+                   and not (a.get("verdict") or {}).get("landed")]
         refused = [a for a in asks if a["target"] == n and a["bucket"] in OPEN
                    and verdict_of(a) in ("declined", "policy-declined")]
         body = [f"# {n}: what to do next\n", GEN, f'{i["about"]}. Head: {esc(i["head"])}.\n']

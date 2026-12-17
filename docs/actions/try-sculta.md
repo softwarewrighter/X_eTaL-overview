@@ -9,6 +9,6 @@ Sculta (formerly Forma) experiments on X_eTaL-graphics; try-forma until 2026-12-
 
 - **Re-pin X_eTaL-extensions** (`EXTENSIONS_COMMIT` is 2 commits behind, pinned 2026-12-12); then re-run the gates and drop the workarounds.
 - **Re-pin X_eTaL-libraries** (`LIBRARIES_COMMIT` is 24 commits behind, pinned 2026-12-03); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL-tensors** (`TENSORS_COMMIT` is 20 commits behind, pinned 2026-11-30); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL-tensors** (`TENSORS_COMMIT` is 22 commits behind, pinned 2026-11-30); then re-run the gates and drop the workarounds.
 - `docs/graphics-asks.md`: no asks table read; use the common format (docs/process.md) or delete the file if nothing is asked.
 - Add a CHANGES.md (newest first, grouped by day), as X_eTaL keeps one.

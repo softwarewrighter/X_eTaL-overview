@@ -1,12 +1,12 @@
 {
- "mirrored_at": "2026-12-17T16:32:53Z",
+ "mirrored_at": "2026-12-17T21:11:16Z",
  "repos": {
   "X_eTaL": {
    "tier": "core",
    "about": "the language: lexer, parser, types, evaluator, CLI, live demo; keeps the inbound asks ledger docs/asks.toml",
    "gh": "softwarewrighter/X_eTaL",
    "mirrored": true,
-   "head": "d9d711ce 2026-12-17 Merge pull request #226 from softwarewrighter/pr/underline-first-error",
+   "head": "cb58b3de 2026-12-17 Merge pull request #228 from softwarewrighter/pr/needless-apply",
    "pins": {},
    "asks_files": [],
    "saga": {
@@ -14,10 +14,10 @@
     "status": "active",
     "current_step": 113,
     "current_slug": "113-editors-expanded-view",
-    "steps": 285
+    "steps": 287
    },
-   "changes": "2026-12-16",
-   "xtl_files": 319
+   "changes": "2026-12-17",
+   "xtl_files": 320
   },
   "X_eTaL-libraries": {
    "tier": "library",
@@ -31,7 +31,7 @@
      "commit": "13d763f217038285e6645fa9dcde8447034c412f",
      "lag": {
       "known": true,
-      "behind": 3,
+      "behind": 9,
       "date": "2026-12-16"
      }
     }
@@ -70,7 +70,7 @@
      "commit": "b43a5346a1fa5f433c9c2943c5cf2e960109ecac",
      "lag": {
       "known": true,
-      "behind": 28,
+      "behind": 34,
       "date": "2026-12-12"
      }
     }
@@ -120,7 +120,7 @@
      "commit": "7d726a48a1cf73bcc2b8acb8aad50d3eec0e8271",
      "lag": {
       "known": true,
-      "behind": 106,
+      "behind": 112,
       "date": "2026-12-05"
      }
     }
@@ -144,7 +144,7 @@
    "about": "tensor libraries and notebooks",
    "gh": "softwarewrighter/X_eTaL-tensors",
    "mirrored": true,
-   "head": "af7a31f 2026-12-16 chore: complete Saga 2 step 2 (shape-spec)",
+   "head": "a686b9d 2026-12-17 chore: complete Saga 2 step 3 (empty-axes)",
    "pins": {
     "LIBRARIES_COMMIT": {
      "target": "X_eTaL-libraries",
@@ -160,7 +160,7 @@
      "commit": "d02110b8bdadf4ed380f9286b9d295a1849ad18c",
      "lag": {
       "known": true,
-      "behind": 6,
+      "behind": 12,
       "date": "2026-12-14"
      }
     }
@@ -172,12 +172,12 @@
    "saga": {
     "name": "shape-analysis",
     "status": "active",
-    "current_step": 3,
-    "current_slug": "003-empty-axes",
+    "current_step": 4,
+    "current_slug": "004-front-end",
     "steps": 10
    },
-   "changes": "2026-12-16",
-   "xtl_files": 115
+   "changes": "2026-12-17",
+   "xtl_files": 117
   },
   "X_eTaL-extensions": {
    "tier": "extension",
@@ -200,7 +200,7 @@
      "commit": "3910b5e20f6d0951892143d787a1215b8c16c1fe",
      "lag": {
       "known": true,
-      "behind": 87,
+      "behind": 90,
       "date": "2026-10-14"
      }
     },
@@ -227,7 +227,7 @@
      "commit": "c8b09e7aa79a8cf7b58fdd257e3568a559cba6d0",
      "lag": {
       "known": true,
-      "behind": 47,
+      "behind": 53,
       "date": "2026-12-11"
      }
     }
@@ -250,14 +250,14 @@
    "about": "GPU acceleration",
    "gh": "softwarewrighter/X_eTaL-gpu",
    "mirrored": true,
-   "head": "faac359 2026-12-16 chore: close step 068-shaders-gp8-function-in-program",
+   "head": "0ff181c 2026-12-17 chore: close steps 069-mojo-runtime-threads and 070-underline-names",
    "pins": {
     "XETAL_COMMIT": {
      "target": "X_eTaL",
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 240,
+      "behind": 246,
       "date": "2026-11-29"
      }
     },
@@ -297,9 +297,9 @@
     "status": "active",
     "current_step": 51,
     "current_slug": "051-ray-live-benchmark",
-    "steps": 69
+    "steps": 71
    },
-   "changes": "2026-12-16",
+   "changes": "2026-12-17",
    "xtl_files": 54
   },
   "X_eTaL-graphics": {
@@ -323,7 +323,7 @@
      "commit": "c8b09e7aa79a8cf7b58fdd257e3568a559cba6d0",
      "lag": {
       "known": true,
-      "behind": 47,
+      "behind": 53,
       "date": "2026-12-11"
      }
     }
@@ -353,7 +353,7 @@
      "commit": "9766314f63350d678f34dedbbc87f7be229ed48f",
      "lag": {
       "known": true,
-      "behind": 3,
+      "behind": 6,
       "date": "2026-12-03"
      }
     },
@@ -380,7 +380,7 @@
      "commit": "c8b09e7aa79a8cf7b58fdd257e3568a559cba6d0",
      "lag": {
       "known": true,
-      "behind": 47,
+      "behind": 53,
       "date": "2026-12-11"
      }
     }
@@ -413,7 +413,7 @@
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 240,
+      "behind": 246,
       "date": "2026-11-29"
      }
     },
@@ -461,7 +461,7 @@
      "commit": "b43a5346a1fa5f433c9c2943c5cf2e960109ecac",
      "lag": {
       "known": true,
-      "behind": 28,
+      "behind": 34,
       "date": "2026-12-12"
      }
     },
@@ -514,7 +514,7 @@
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 240,
+      "behind": 246,
       "date": "2026-11-29"
      }
     }
@@ -635,7 +635,7 @@
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 240,
+      "behind": 246,
       "date": "2026-11-29"
      }
     }
@@ -666,7 +666,7 @@
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 240,
+      "behind": 246,
       "date": "2026-11-29"
      }
     }
@@ -689,15 +689,15 @@
    "about": "video production in X_eTaL",
    "gh": "softwarewrighter/X_eTaL-video",
    "mirrored": true,
-   "head": "559cec6 2026-12-17 asks: the underline rule landed in X_eTaL (step 233, d9d711ce)",
+   "head": "349ea0d 2026-12-17 lesson: al-16-args-tool, Array Languages episode 20, A Command-Line Tool in X_eTaL",
    "pins": {
     "XETAL_COMMIT": {
      "target": "X_eTaL",
-     "commit": "dec771eec1fea52a91c41298b3ee0b838b34377a",
+     "commit": "530594b88c04101a66b088994d31732aef6b76d4",
      "lag": {
       "known": true,
-      "behind": 114,
-      "date": "2026-12-04"
+      "behind": 3,
+      "date": "2026-12-17"
      }
     }
    },
@@ -711,8 +711,8 @@
     "current_slug": "028-al-16-args-tool",
     "steps": 28
    },
-   "changes": "2026-12-16",
-   "xtl_files": 47
+   "changes": "2026-12-17",
+   "xtl_files": 60
   },
   "X_eTaL-microservices": {
    "tier": "app",
@@ -726,7 +726,7 @@
      "commit": "0e0787a1a090807da1a77f1c9f6d59fbbd154547",
      "lag": {
       "known": true,
-      "behind": 110,
+      "behind": 116,
       "date": "2026-12-05"
      }
     },
@@ -777,7 +777,7 @@
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 240,
+      "behind": 246,
       "date": "2026-11-29"
      }
     },
@@ -825,7 +825,7 @@
      "commit": "fb30f104de79bc8285ec4594c060383050a77e59",
      "lag": {
       "known": true,
-      "behind": 15,
+      "behind": 17,
       "date": "2026-12-11"
      }
     },
@@ -834,7 +834,7 @@
      "commit": "8e3dd8165b412972af7eb2ac165afcfda3892ea9",
      "lag": {
       "known": true,
-      "behind": 40,
+      "behind": 46,
       "date": "2026-12-11"
      }
     }
@@ -930,7 +930,7 @@
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 240,
+      "behind": 246,
       "date": "2026-11-29"
      }
     },
@@ -975,7 +975,7 @@
      "commit": "915a0756a8f73e6710aca4efad9ab521f8048178",
      "lag": {
       "known": true,
-      "behind": 81,
+      "behind": 87,
       "date": "2026-12-06"
      }
     }
@@ -998,14 +998,14 @@
    "about": "Build a Reasoning Model (from Scratch) in X_eTaL; the X_eTaL work is on feat/xetal, not main",
    "gh": "sw-ml-study/reasoning-from-scratch",
    "mirrored": true,
-   "head": "9e56952 2026-12-16 saga: archive X1 (xetal-foundation), initialize X2 (xetal-tokenizer-and-checkpoint)",
+   "head": "af3a1e7 2026-12-17 step xetal-tokenizer-fixtures: record completion metadata",
    "pins": {
     "XETAL_COMMIT": {
      "target": "X_eTaL",
      "commit": "d1ba8a22a06ebe1493bd0c4f636c7d540e200805",
      "lag": {
       "known": true,
-      "behind": 53,
+      "behind": 59,
       "date": "2026-12-08"
      }
     },
@@ -1051,7 +1051,7 @@
     "steps": 3
    },
    "changes": null,
-   "xtl_files": 38
+   "xtl_files": 41
   },
   "train-xetal": {
    "tier": "app",
@@ -1116,7 +1116,7 @@
      "commit": "8c49bd809ebeabd72658bf5a9091e5424c1e09e2",
      "lag": {
       "known": true,
-      "behind": 339,
+      "behind": 345,
       "date": "2026-11-15"
      }
     }
@@ -1168,7 +1168,7 @@
      "commit": "711c32f2cdf2b265d8c09107acd64c90e8c1ef70",
      "lag": {
       "known": true,
-      "behind": 20,
+      "behind": 22,
       "date": "2026-11-30"
      }
     }
@@ -1266,7 +1266,7 @@
      "commit": "d284a8cb226a2681dc99adbf364c8444ad34c6a2",
      "lag": {
       "known": true,
-      "behind": 622,
+      "behind": 628,
       "date": "2026-10-08"
      }
     },
@@ -2147,7 +2147,7 @@
    "kind": "question",
    "ask": "`r_ank` over no cells gives a result without the cells' axes: `s_hape 1 'r_ev r_ank 0 2 r_eshape 1` is `0`, not `0 2`, though `r_ev` keeps a row's length; with no cell to apply the function to, its result's shape is not known, and nothing says so. So a function written with `r_ank` silently gives an empty batch of another rank. APL and BQN apply the function to a cell of fill elements to learn the shape; an error, or a note in the reference, would also do",
    "needed_by": "Neural (`s_oftmax`, `l_ogSoftmax`), Conv (`p_ad`, `f_lip` and what uses them)",
-   "workaround": "none yet: these exports are wrong for an operand with a leading axis of length 0; the tensor libraries are to give such a result its shape themselves (Saga 2 step 3, empty-axes)",
+   "workaround": "these exports test for a tensor with no elements first and give the result its shape themselves (Saga 2 step 3, empty-axes)",
    "theme": "",
    "positional": false,
    "target": "X_eTaL",
@@ -2627,8 +2627,8 @@
   },
   {
    "id": "G14",
-   "status": "open (found 2026-11-29 at bcdd353)",
-   "bucket": "blocked",
+   "status": "landed (X_eTaL, 2026-11-29; not in our pin yet)",
+   "bucket": "landed",
    "flags": [],
    "kind": "bug",
    "ask": "**`xetal lint --fix` drops an `underline-not-first` fix when an imported library has a local of the same name**: Foo.xtl defines `l:t_hrice := { n -> step_ := { k -> k + n } ... }`; k.xtl does `\"f:\" u_se< \"Foo\"` and has its own local `step_ := { k -> k + z }`; `xetal lint --fix --allow-dirty k.xtl` leaves k.xtl unchanged (the warning stays), while with Foo's local renamed the same command reports \"fixed 1 finding(s)\". Here examples/ray/pipe-flythrough.xtl imports X_eTaL-libraries' RayTrace.xtl (8bd438d), which has local `step_` at lines 147 and 472",
@@ -5470,6 +5470,21 @@
   },
   {
    "id": "#1",
+   "status": "landed",
+   "bucket": "landed",
+   "flags": [],
+   "kind": "bug",
+   "ask": "Reading standard input from a pipe failed after the old pin: `printf \"a\\\\n\" | xetal run f.xtl`, where f.xtl is `[]N_GET \"/dev/stdin\"`, gave `error[io]: []N_GET: /dev/stdin: Illegal seek (os error 29)` with the xetal installed on 2026-12-16 (newer than dec771ee); dec771ee printed `a`. A redirect (`< file`) worked, a pipe did not, and a program run by its `#!/usr/bin/env xetal` line uses the installed xetal (found 2026-12-17). Landed in X_eTaL dfa83942 (D254, ask V4), pinned at 530594b8 on 2026-12-17",
+   "needed_by": "al-16-args-tool (head reads standard input when no file is given: `cat notes.txt | xetal run head.xtl -2`, `seq 1000 | ./head.xtl -3`)",
+   "workaround": "none now; the lesson runs `./head.xtl` with the pinned xetal first on PATH",
+   "theme": "",
+   "positional": true,
+   "target": "X_eTaL",
+   "file": "docs/xetal-asks.md",
+   "repo": "X_eTaL-video"
+  },
+  {
+   "id": "#2",
    "status": "open",
    "bucket": "blocked",
    "flags": [],
@@ -5484,12 +5499,12 @@
    "repo": "X_eTaL-video"
   },
   {
-   "id": "#2",
+   "id": "#3",
    "status": "landed",
    "bucket": "landed",
    "flags": [],
    "kind": "bug",
-   "ask": "The underline belongs on a name's first letter only (the author, 2026-11-28), but a later letter was accepted: `u:ab_c := { _r }` ran, drawn with the b underlined. Landed in X_eTaL step 233 (d9d711ce, N2, D253; ask V1 in X_eTaL's ledger): `u:ab_c` is `error[bad-name]`, and the message gives the right spelling (`a_bc`). Not yet in the pin (dec771ee), where it is the lint `underline-not-first`",
+   "ask": "The underline belongs on a name's first letter only (the author, 2026-11-28), but a later letter was accepted: `u:ab_c := { _r }` ran, drawn with the b underlined. Landed in X_eTaL step 233 (d9d711ce, N2, D253; ask V1 in X_eTaL's ledger): `u:ab_c` is `error[bad-name]`, and the message gives the right spelling (`a_bc`). In the pin since 530594b8 (2026-12-17)",
    "needed_by": "al-07-reading (the names scene: \"only the first letter, and only once\")",
    "workaround": "none: the episode states the rule; no sample uses a later letter (every program here read by the new lexer, 2026-12-16)",
    "theme": "",
@@ -5499,7 +5514,7 @@
    "repo": "X_eTaL-video"
   },
   {
-   "id": "#3",
+   "id": "#4",
    "status": "landed",
    "bucket": "landed",
    "flags": [],
@@ -5514,7 +5529,7 @@
    "repo": "X_eTaL-video"
   },
   {
-   "id": "#4",
+   "id": "#5",
    "status": "open",
    "bucket": "blocked",
    "flags": [],
@@ -6192,6 +6207,36 @@
    "ask": "File operations beyond whole-file write: rename a file (atomic replace on the same file system: write a temporary file, then rename it over the target), append text to a file, remove a file, and ask whether a path exists. `[]N_PUT` truncates and then writes, so a crash mid-write leaves a partial file. Acceptance: after `t []N_PUT p.tmp` and a rename onto p, a reader sees the old or the new p, never part of it; append adds bytes without rereading the file; remove of an absent path is a classified error",
    "needed_by": "resumable evaluation records (`libs/Eval`, X1 step 6, and every later run: sampling, GRPO checkpoints, metrics); probe `absent-file-rename`",
    "workaround": "each record in its own file, trusted on resume only when it is complete, parses, and names the same problem id; CSV metrics read and rewritten whole; stale files blanked with an empty write",
+   "theme": "Asks",
+   "positional": false,
+   "target": "X_eTaL",
+   "file": "docs/xetal-asks.md",
+   "repo": "reasoning-from-scratch"
+  },
+  {
+   "id": "RX4",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "A way for `[]X_GET` (and `d_ata<`) to read a relative path from the working directory, as `[]N_GET` and `[]N_PUT` do: today a relative path is found beside the file that calls `[]X_GET`, so a library cannot read a data file its caller names (the library's own folder is used, not the caller's). Acceptance: from a library, `(\"data/x.xtln\", \"e\") []X_GET example` run from a directory holding data/x.xtln reads it, by a flag, a second quad, or a documented rule; an absolute path keeps working",
+   "needed_by": "`libs/Tokenizer` loading exported tables (X2), any later library reading `.xtln` caches; probe `xget-cwd-relative`",
+   "workaround": "paths are taken relative to the repository root and the library prefixes `../../../` (it lives at `libs/<Name>/src/`); absolute paths are used as given",
+   "theme": "Asks",
+   "positional": false,
+   "target": "X_eTaL",
+   "file": "docs/xetal-asks.md",
+   "repo": "reasoning-from-scratch"
+  },
+  {
+   "id": "RX5",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "bug",
+   "ask": "A function with a guard whose branch signals gets `Never` as its result type and element type in `xetal type`: `l:g_uarded := { r x -> r < 1 ? \"bad\" []S_IGNAL \"no\"; d_isclose r s_elect x }` is shown as `Int -> Box Never -> Never`, while the same function without the guard is `Any a => Int -> Box a -> a`. Call sites still type-check correctly (`(1 g_uarded \"ab\" \"c\") + 1` is rejected), so only the shown and exported signature is wrong. Acceptance: the guarded function has the unguarded one's type",
+   "needed_by": "the types goldens of this repository's libraries (`libs/Tokenizer` `m_erge`, `t_oken`)",
+   "workaround": "none needed; goldens pin the shown type and will move when it is fixed",
    "theme": "Asks",
    "positional": false,
    "target": "X_eTaL",
@@ -7717,9 +7762,23 @@
   {
    "repo": "X_eTaL-video",
    "id": "V3",
-   "state": "new",
+   "state": "landed",
    "ask": "a reduce along the last axis whatever the rank: `'+ r_/_2 x` is error[axis] when x is a vector, so a function written for a matrix of comparisons fails for one frame",
-   "here": "not yet triaged; the video library uses e_ach over the frames"
+   "here": "the rank form does it at any rank, and did at dec771ee: `1 '{ '+ r_/ _r } r_ank x` reduces each rank-1 cell, so a vector gives one number and a matrix one a row; `'+ r_/_2` names an axis, so a vector has none (A6). The reference says so under r_ank (2026-12-17)"
+  },
+  {
+   "repo": "X_eTaL-video",
+   "id": "V4",
+   "state": "landed",
+   "ask": "reading standard input from a pipe fails after the pin: `printf \"a\\n\" | xetal run f.xtl`, where f.xtl is `[]N_GET \"/dev/stdin\"`, gives error[io] Illegal seek",
+   "here": "2026-12-17 (D254): a whole read is read to its end again, whatever it is; broken since step 280 (83991b81), so dec771ee never had it"
+  },
+  {
+   "repo": "X_eTaL-video",
+   "id": "V5",
+   "state": "landed",
+   "ask": "a lint for an applied group around a function name: `(r_ev)_ 1 2 3` and `('r_ev)_ 1 2 3` are a longer way to write `r_ev 1 2 3`, and no lint group reports them",
+   "here": "2026-12-17 (D255): `needless-apply` (complexity, warn), with a fix"
   },
   {
    "repo": "X_eTaL-FBP",

@@ -134,6 +134,13 @@ records the answer where it governs.
 - `scripts/report.py` writes the pages: the asks ledger, status,
   finished, history, repositories, features, decisions, and one action
   page per repository.
+- `docs/repos.md` and the action pages report any cycle in the pin
+  graph (repositories that pin each other, directly or around a loop):
+  the pins must form a DAG so that each repository can re-pin from the
+  bottom up.
+- For an upstream that keeps no ledger, `data/asks.toml` records the
+  commit that implements an ask (`landed`); the ask reads implemented
+  until the asker re-pins and marks it landed.
 - Each sibling's action page lists X_eTaL's breaking changes (its
   `docs/asks.toml` notices) dated on or after the sibling's X_eTaL pin,
   with the fix to apply when it re-pins; X_eTaL's page lists ledger

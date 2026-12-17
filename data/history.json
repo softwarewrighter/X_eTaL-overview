@@ -1695,6 +1695,17 @@
    "first": true
   },
   {
+   "repo": "X_eTaL-gpu",
+   "target": "X_eTaL",
+   "id": "G14",
+   "date": "2026-12-17T11:23:23-08:00",
+   "commit": "41d5be73",
+   "bucket": "landed",
+   "status": "landed (X_eTaL, 2026-11-29; not in our pin yet)",
+   "ask": "**`xetal lint --fix` drops an `underline-not-first` fix when an imported library has a local of the same name**: Foo.xtl defines `l:t_hrice := { n -> step_ := {",
+   "first": false
+  },
+  {
    "repo": "X_eTaL-graphics",
    "target": "X_eTaL-extensions",
    "id": "G1",
@@ -2995,6 +3006,17 @@
   {
    "repo": "X_eTaL-ML",
    "target": "X_eTaL",
+   "id": "E1",
+   "date": "2026-10-23T07:29:48-07:00",
+   "commit": "235ee83e",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "A descending range, `sum t:=T..1 | dz[t-1]`, is not refused by the reader: the expansion dies with `error[domain]: a count cannot be -1` at the call, which name",
+   "first": false
+  },
+  {
+   "repo": "X_eTaL-ML",
+   "target": "X_eTaL",
    "id": "E2",
    "date": "2026-10-23T07:29:48-07:00",
    "commit": "235ee83e",
@@ -3012,17 +3034,6 @@
    "bucket": "removed",
    "status": "removed from the asks file",
    "ask": "The caller's functions by name: `D(z[k])` and `eps_theta(z[k], t, c)` are refused (`d_ecode is not a function of an equation (exp, log, sqrt, abs, max, min)`). ",
-   "first": false
-  },
-  {
-   "repo": "X_eTaL-ML",
-   "target": "X_eTaL",
-   "id": "E1",
-   "date": "2026-10-23T07:29:48-07:00",
-   "commit": "235ee83e",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "A descending range, `sum t:=T..1 | dz[t-1]`, is not refused by the reader: the expansion dies with `error[domain]: a count cannot be -1` at the call, which name",
    "first": false
   },
   {
@@ -5688,6 +5699,50 @@
    "first": false
   },
   {
+   "repo": "X_eTaL-video",
+   "target": "X_eTaL",
+   "id": "#1",
+   "date": "2026-12-17T10:19:18-08:00",
+   "commit": "b1888850",
+   "bucket": "landed",
+   "status": "landed",
+   "ask": "Reading standard input from a pipe failed after the old pin: `printf \"a\\\\n\" | xetal run f.xtl`, where f.xtl is `[]N_GET \"/dev/stdin\"`, gave `error[io]: []N_GET:",
+   "first": false
+  },
+  {
+   "repo": "X_eTaL-video",
+   "target": "X_eTaL",
+   "id": "#2",
+   "date": "2026-12-17T10:19:18-08:00",
+   "commit": "b1888850",
+   "bucket": "blocked",
+   "status": "open",
+   "ask": "A lint for an applied group around a function name: `(r_ev)_ 1 2 3` and `('r_ev)_ 1 2 3` are a longer way to write `r_ev 1 2 3`, and no lint group reports them ",
+   "first": false
+  },
+  {
+   "repo": "X_eTaL-video",
+   "target": "X_eTaL",
+   "id": "#4",
+   "date": "2026-12-17T10:19:18-08:00",
+   "commit": "b1888850",
+   "bucket": "landed",
+   "status": "landed",
+   "ask": "A code string standing alone was not parsed: `t_ally c\"1 + (2\"` ran and gave 6, though a code string is declared to hold X_eTaL (ST5). Landed in X_eTaL step 227",
+   "first": false
+  },
+  {
+   "repo": "X_eTaL-video",
+   "target": "X_eTaL",
+   "id": "#5",
+   "date": "2026-12-17T10:19:18-08:00",
+   "commit": "b1888850",
+   "bucket": "blocked",
+   "status": "open",
+   "ask": "A reduce along the last axis whatever the rank: `'+ r_/_2 x` is `error[axis]` when `x` is a vector, so a function written for a vector of frames (a matrix of co",
+   "first": true
+  },
+  {
    "repo": "X_eTaL-microservices",
    "target": "X_eTaL-FBP",
    "id": "#1",
@@ -6334,6 +6389,28 @@
    "bucket": "blocked",
    "status": "not yet taken",
    "ask": "File operations beyond whole-file write: rename a file (atomic replace on the same file system: write a temporary file, then rename it over the target), append ",
+   "first": true
+  },
+  {
+   "repo": "reasoning-from-scratch",
+   "target": "X_eTaL",
+   "id": "RX4",
+   "date": "2026-12-17T12:58:43-08:00",
+   "commit": "e282877d",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "A way for `[]X_GET` (and `d_ata<`) to read a relative path from the working directory, as `[]N_GET` and `[]N_PUT` do: today a relative path is found beside the ",
+   "first": true
+  },
+  {
+   "repo": "reasoning-from-scratch",
+   "target": "X_eTaL",
+   "id": "RX5",
+   "date": "2026-12-17T12:58:43-08:00",
+   "commit": "e282877d",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "A function with a guard whose branch signals gets `Never` as its result type and element type in `xetal type`: `l:g_uarded := { r x -> r < 1 ? \"bad\" []S_IGNAL \"",
    "first": true
   },
   {
@@ -7076,12 +7153,12 @@
   {
    "repo": "try-sculta",
    "target": "X_eTaL-graphics",
-   "id": "T5",
+   "id": "T2",
    "date": "2026-12-11T14:09:53-08:00",
    "commit": "cc93af80",
    "bucket": "removed",
    "status": "removed from the asks file",
-   "ask": "meshes over 65,536 vertices",
+   "ask": "node trees for rigid rigs",
    "first": false
   },
   {
@@ -7098,45 +7175,12 @@
   {
    "repo": "try-sculta",
    "target": "X_eTaL-graphics",
-   "id": "T1",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "instance rows with a full transform",
-   "first": false
-  },
-  {
-   "repo": "try-sculta",
-   "target": "X_eTaL-graphics",
    "id": "T4",
    "date": "2026-12-11T14:09:53-08:00",
    "commit": "cc93af80",
    "bucket": "removed",
    "status": "removed from the asks file",
    "ask": "skinning",
-   "first": false
-  },
-  {
-   "repo": "try-sculta",
-   "target": "X_eTaL-graphics",
-   "id": "T6",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "metallic, roughness, alpha",
-   "first": false
-  },
-  {
-   "repo": "try-sculta",
-   "target": "X_eTaL-graphics",
-   "id": "T2",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "node trees for rigid rigs",
    "first": false
   },
   {
@@ -7159,6 +7203,39 @@
    "bucket": "removed",
    "status": "removed from the asks file",
    "ask": "pins with `d_ata<` and `[]ARGS`",
+   "first": false
+  },
+  {
+   "repo": "try-sculta",
+   "target": "X_eTaL-graphics",
+   "id": "T6",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "metallic, roughness, alpha",
+   "first": false
+  },
+  {
+   "repo": "try-sculta",
+   "target": "X_eTaL-graphics",
+   "id": "T5",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "meshes over 65,536 vertices",
+   "first": false
+  },
+  {
+   "repo": "try-sculta",
+   "target": "X_eTaL-graphics",
+   "id": "T1",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "instance rows with a full transform",
    "first": false
   },
   {
@@ -8253,6 +8330,13 @@
    "target": "X_eTaL",
    "date": "2026-12-05T08:42:30-08:00",
    "commit": "dec771eec1fea52a91c41298b3ee0b838b34377a"
+  },
+  {
+   "repo": "X_eTaL-video",
+   "pin": "XETAL_COMMIT",
+   "target": "X_eTaL",
+   "date": "2026-12-17T10:19:18-08:00",
+   "commit": "530594b88c04101a66b088994d31732aef6b76d4"
   },
   {
    "repo": "X_eTaL-microservices",
@@ -10313,6 +10397,27 @@
    "date": "2026-12-17T08:09:10-08:00",
    "state": "landed",
    "first": false
+  },
+  {
+   "repo": "X_eTaL-video",
+   "id": "V4",
+   "date": "2026-12-17T09:50:12-08:00",
+   "state": "landed",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-video",
+   "id": "V3",
+   "date": "2026-12-17T12:40:06-08:00",
+   "state": "landed",
+   "first": false
+  },
+  {
+   "repo": "X_eTaL-video",
+   "id": "V5",
+   "date": "2026-12-17T12:40:06-08:00",
+   "state": "landed",
+   "first": true
   }
  ]
 }

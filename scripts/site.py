@@ -45,7 +45,7 @@ def rows(snap, seen, repos):
             "disagree": report.verdict(a), "seen": seen.get(report.key(a), ""),
             "by": v.get("by", ""), "reason": v.get("reason", ""),
             "instead": v.get("instead", ""), "plan": v.get("plan", ""),
-            "note": v.get("note", ""), "needed_by": a.get("needed_by", ""),
+            "note": v.get("note", ""), "landed": v.get("landed", ""), "needed_by": a.get("needed_by", ""),
             "workaround": a.get("workaround", ""), "theme": a.get("theme", ""),
             "url": file_url(cfg, a["file"]) if cfg else "", "file": a["file"],
         })

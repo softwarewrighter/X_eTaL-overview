@@ -28,7 +28,7 @@ Still listed in an asker's file. Once a completed ask's workaround is gone at th
 | 🔵 | X_eTaL-ML | X_eTaL-fine-tuning | `FM9` |  |  | not planned | 2026-11-05 |  |
 | 🔵 | reasoning-from-scratch | X_eTaL-libraries | `X6` | feature | Big integers or exact rationals (filed by X_eTaL-libraries with X_eTaL; declined for now, wish list after launch) | declined | 2026-12-11 |  |
 
-## 🟢 Completed (149)
+## 🟢 Completed (151)
 
 |  | Asker | Asked of | Id | Kind | Ask | Status | First seen | Check |
 |  | ----- | -------- | -- | ---- | --- | ------ | ---------- | ----- |
@@ -90,6 +90,7 @@ Still listed in an asker's file. Once a completed ask's workaround is gone at th
 | 🟢 | X_eTaL-games | X_eTaL | `#4` | feature | A functional update (amend / "at"; still none at f823212): items of an array replaced at given positions, returning a new array (landed as `a_mend` in bcdd353:… | landed | 2026-10-03 |  |
 | 🟢 | X_eTaL-games | X_eTaL | `#5` | feature | Local functions: a function defined inside a lambda (`n_ear := { t -> ... }`) and applied there (landed, X_eTaL's G4: a lambda's local function, `n_ear := { x… | landed | 2026-10-03 |  |
 | 🟢 | X_eTaL-games | X_eTaL | `#7` | feature | `p_ower` with a Bool count (still so at f823212) (a 0/1 condition), as other numeric places accept Truthy values (landed by X_eTaL's D128, G7: `(2 > 1) '{ x ->… | landed | 2026-10-04 |  |
+| 🟢 | X_eTaL-gpu | X_eTaL | `G14` | bug | **`xetal lint --fix` drops an `underline-not-first` fix when an imported library has a local of the same name**: Foo.xtl defines `l:t_hrice := { n -> step_ :=… | landed (X_eTaL, 2026-11-29; not in our pin yet) | 2026-11-29 |  |
 | 🟢 | X_eTaL-libraries | X_eTaL | `X1` | feature | `.xtlm` macro libraries: user-defined macros `m:n_ame< := ...`, `(String, String) -> String`, imported with `u_se<` and invoked as `"l" x:n_ame< "r"` (decided… | landed (6239aad, vendored) | 2026-10-02 |  |
 | 🟢 | X_eTaL-libraries | X_eTaL | `X10` | bug | A comparison bound to a top-level name cannot be used in arithmetic (`up := 1 -2 3 > 0` then `up * 10` is a type error; inline, or inside a function, it works)… | landed (081fb3f) | 2026-10-03 |  |
 | 🟢 | X_eTaL-libraries | X_eTaL | `X11` | feature | What a macro may know while it expands (the platform, flags) and an include macro (Rust's `cfg!`, `env!`, `include_str!`): conditional compilation | landed (4abe761: `@ c_fg< "cli"`, `@ i_nclude< "file"`, `--cfg NAME`) | 2026-10-04 |  |
@@ -114,8 +115,9 @@ Still listed in an asker's file. Once a completed ask's workaround is gone at th
 | 🟢 | X_eTaL-tensors | X_eTaL | `T3` | bug | A guard whose value is a tuple, with an error (`[]S_IGNAL`, `p_anic<`) on another branch, types every part of the tuple `Never`: `u:g_ := { a b -> 1 = 1 ? (a,… | landed at d02110b (X_eTaL step 275, D246; new at 0249529: the Never type, step 199, T11,… | 2026-11-29 |  |
 | 🟢 | X_eTaL-tensors | X_eTaL | `T4` | feature | A rounding built-in: at bcdd353 `r_ound 2.5` was `error[unknown-builtin]`; `f_loor` and `c_eiling` existed. Quantization rounds to the nearest integer, and ML… | landed at 63421ce (X_eTaL step 274; found at bcdd353) | 2026-11-29 |  |
 | 🟢 | X_eTaL-tensors | X_eTaL | `T5` | feature | The live demo's notebook (`xetal-play`'s `notebook_to`, `Interactive::notebook`) hands each statement's source and output but not the top-level bindings it mad… | landed at d02110b (X_eTaL step 276, D247; found at bcdd353) | 2026-11-30 |  |
-| 🟢 | X_eTaL-video | X_eTaL | `#2` | bug | The underline belongs on a name's first letter only (the author, 2026-11-28), but a later letter was accepted: `u:ab_c := { _r }` ran, drawn with the b underli… | landed | 2026-11-28 |  |
-| 🟢 | X_eTaL-video | X_eTaL | `#3` | bug | A code string standing alone was not parsed: `t_ally c"1 + (2"` ran and gave 6, though a code string is declared to hold X_eTaL (ST5). Landed in X_eTaL step 22… | landed | 2026-11-28 |  |
+| 🟢 | X_eTaL-video | X_eTaL | `#1` | bug | Reading standard input from a pipe failed after the old pin: `printf "a\\n" \| xetal run f.xtl`, where f.xtl is `[]N_GET "/dev/stdin"`, gave `error[io]: []N_GE… | landed | 2026-11-12 |  |
+| 🟢 | X_eTaL-video | X_eTaL | `#3` | bug | The underline belongs on a name's first letter only (the author, 2026-11-28), but a later letter was accepted: `u:ab_c := { _r }` ran, drawn with the b underli… | landed | 2026-11-28 |  |
+| 🟢 | X_eTaL-video | X_eTaL | `#4` | bug | A code string standing alone was not parsed: `t_ally c"1 + (2"` ran and gave 6, though a code string is declared to hold X_eTaL (ST5). Landed in X_eTaL step 22… | landed | 2026-12-04 |  |
 | 🟢 | X_eTaL-microservices | X_eTaL-FBP | `#1` | interface | A first library to pin: at 1ebd5bf (2026-11-24) X_eTaL-FBP held only its research. Landed: Connections (bde3435), pinned here at 45af750 (2026-11-27). Networks… | landed | 2026-11-25 |  |
 | 🟢 | X_eTaL-microservices | X_eTaL-FBP | `#3` | interface | The network as data: processes, ports and connections readable as tables (process, component; connection: from process, from port, to process, to port, capacit… | landed | 2026-11-25 |  |
 | 🟢 | X_eTaL-microservices | X_eTaL-FBP | `#6` | interface | A deterministic scheduler on virtual time (integer ticks), the same inputs giving the same run. Landed in the Scheduler (`sc:`): one contract for every compone… | landed | 2026-11-25 |  |

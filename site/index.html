@@ -241,7 +241,7 @@ function detail(r) {
   const items = [["Ask", md(r.ask)], ["Theme", esc(r.theme)], ["Asker's status", md(r.status)], ["Needed by", md(r.needed_by)],
     ["Workaround", md(r.workaround)], ["X_eTaL ledger", esc(r.upstream)], ["Disagreement", esc(r.disagree)],
     ["Verdict", esc(VERDICT_WORD[r.verdict]) + (r.by ? " (" + esc(r.by) + ")" : "")], ["Reason", md(r.reason)],
-    ["Met instead by", md(r.instead)], ["Plan", md(r.plan)], ["Note", md(r.note)],
+    ["Met instead by", md(r.instead)], ["Plan", md(r.plan)], ["Landed upstream", md(r.landed)], ["Note", md(r.note)],
     ["Asks file", r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.asker)}/${esc(r.file)}</a>` : esc(r.file)]];
   return `<tr class="detail"><td colspan="${COLS.length}"><dl>` + items.filter(([, v]) => v).map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("") + "</dl></td></tr>";
 }
