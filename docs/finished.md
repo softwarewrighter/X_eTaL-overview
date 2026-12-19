@@ -31,7 +31,7 @@ Still listed in an asker's file. Once a completed ask's workaround is gone at th
 | 🔵 | X_eTaL-ML | X_eTaL-fine-tuning | `FM9` |  |  | not planned | 2026-11-05 |  |
 | 🔵 | reasoning-from-scratch | X_eTaL-libraries | `X6` | feature | Big integers or exact rationals (filed by X_eTaL-libraries with X_eTaL; declined for now, wish list after launch) | declined | 2026-12-11 |  |
 
-## 🟢 Completed (154)
+## 🟢 Completed (155)
 
 |  | Asker | Asked of | Id | Kind | Ask | Status | First seen | Check |
 |  | ----- | -------- | -- | ---- | --- | ------ | ---------- | ----- |
@@ -80,6 +80,7 @@ Still listed in an asker's file. Once a completed ask's workaround is gone at th
 | 🟢 | X_eTaL-fpga | X_eTaL | `F15` | feature | **Float sigmoid, tanh and GELU in the base or a pinned library** (2026-10-27; landed in part at bcdd353, re-checked 2026-11-29: `t_anh` and `e_rf` are built-in… | landed | 2026-10-27 | upstream ledger says partly landed: ledger stale? |
 | 🟢 | X_eTaL-games | X_eTaL | `#1` | feature | A terminal for interactive programs (the request: [`xetal-terminal-request.md`](xetal-terminal-request.md)), X_eTaL's saga 25 and its ask G1, released 2026-11-… | landed | 2026-10-02 |  |
 | 🟢 | X_eTaL-games | X_eTaL | `#10` | performance | `m_ember?` of a long vector against a long vector: 207360 cells against 20000 took 13 s (75e6a5c). Landed by d117449 (X_eTaL's G10, step 195: numbers and chara… | landed | 2026-10-05 |  |
+| 🟢 | X_eTaL-games | X_eTaL | `#12` | feature | Numbers in data files: `[]L_IST` and `[]T_ABLE` give strings only, so a table of coordinates is written as strings and parsed in X_eTaL; X_eTaL's planned `.xtl… | landed | 2026-10-07 |  |
 | 🟢 | X_eTaL-games | X_eTaL | `#13` | bug | `[]T_ABLE` and `[]L_IST` read a path relative to the working directory, while `i_nclude<` reads one relative to the file that names it; a library reading its d… | landed | 2026-10-07 |  |
 | 🟢 | X_eTaL-games | X_eTaL | `#14` | feature | A clearer message for a half-written library: a file with bare helper functions and no `l:` name yet is taken for a program, and the error says only `user func… | landed | 2026-10-07 |  |
 | 🟢 | X_eTaL-games | X_eTaL | `#16` | bug | A comparison's result is a number in one place and a Bool in another (4952874): `0 + 0 < 1 2 3` is 1 1 1, and so is `q:n_um (5, 0 < 1 2 3)` with a library's `l… | landed | 2026-10-07 |  |

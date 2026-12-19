@@ -1,5 +1,5 @@
 {
- "mirrored_at": "2026-12-19T18:33:26Z",
+ "mirrored_at": "2026-12-19T19:18:40Z",
  "repos": {
   "X_eTaL": {
    "tier": "core",
@@ -659,15 +659,15 @@
    "about": "games",
    "gh": "softwarewrighter/X_eTaL-games",
    "mirrored": true,
-   "head": "c3df064 2026-12-03 build: pin Rust in rust-toolchain.toml; just warnings, just toolchain-bump",
+   "head": "2b15d91 2026-12-19 saga: step 47 (xetal-bump-latest) complete",
    "pins": {
     "XETAL_COMMIT": {
      "target": "X_eTaL",
-     "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
+     "commit": "c8ed0ab5c1086c78e1117c20d10f3c112f486f61",
      "lag": {
       "known": true,
-      "behind": 261,
-      "date": "2026-11-29"
+      "behind": 0,
+      "date": "2026-12-19"
      }
     }
    },
@@ -677,11 +677,11 @@
    "saga": {
     "name": "launch",
     "status": "active",
-    "current_step": 46,
-    "current_slug": "046-xetal-bump-bcdd353",
-    "steps": 46
+    "current_step": 47,
+    "current_slug": "047-xetal-bump-latest",
+    "steps": 47
    },
-   "changes": "2026-12-02",
+   "changes": "2026-12-19",
    "xtl_files": 72
   },
   "X_eTaL-video": {
@@ -1098,7 +1098,7 @@
      "commit": "8f5b9d39a0c8993304615dc5611aa59bda792210",
      "lag": {
       "known": true,
-      "behind": 10,
+      "behind": 13,
       "date": "2026-11-15"
      }
     },
@@ -5350,13 +5350,13 @@
   },
   {
    "id": "#12",
-   "status": "open",
-   "bucket": "blocked",
+   "status": "landed",
+   "bucket": "landed",
    "flags": [],
    "kind": "feature",
-   "ask": "Numbers in data files: `[]L_IST` and `[]T_ABLE` give strings only, so a table of coordinates is written as strings and parsed in X_eTaL; X_eTaL's planned `.xtln` (Saga 37: a data-only notation of X_eTaL values) would carry numbers and matrices as they are",
+   "ask": "Numbers in data files: `[]L_IST` and `[]T_ABLE` give strings only, so a table of coordinates is written as strings and parsed in X_eTaL; X_eTaL's planned `.xtln` (Saga 37: a data-only notation of X_eTaL values) would carry numbers and matrices as they are (landed as X_eTaL's G12: `.xtln` files read with `[]X_GET` and written with `[]X_PUT`, steps 253 and 254; at c8ed0ab5)",
    "needed_by": "capitals, stargazer",
-   "workaround": "numbers as strings in TOML, parsed with `n_umbers` per item",
+   "workaround": "still in use: numbers as strings in TOML, parsed with `n_umbers` per item; moving the two games and their asset converters to `.xtln` is game work, not yet done",
    "theme": "",
    "positional": true,
    "target": "X_eTaL",

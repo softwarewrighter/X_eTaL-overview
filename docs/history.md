@@ -15,7 +15,7 @@ xychart-beta
     x-axis ["09-28", "10-05", "10-12", "10-19", "10-26", "11-02", "11-09", "11-16", "11-23", "11-30", "12-07", "12-14"]
     y-axis "asks" 0 --> 69
     bar [53, 55, 15, 16, 6, 42, 9, 21, 52, 25, 64, 35]
-    line [24, 15, 6, 1, 7, 9, 12, 18, 26, 10, 11, 15]
+    line [24, 15, 6, 1, 7, 9, 12, 18, 26, 10, 11, 16]
 ```
 
 | Week of | Opened | 🟢 Completed | 🔵 Declined or removed | Open at the end |
@@ -31,7 +31,7 @@ xychart-beta
 | 2026-11-23 | 52 | 26 | 2 | 135 |
 | 2026-11-30 | 25 | 10 | 4 | 146 |
 | 2026-12-07 | 64 | 11 | 11 | 188 |
-| 2026-12-14 | 35 | 15 | 4 | 204 |
+| 2026-12-14 | 35 | 16 | 4 | 203 |
 
 ## By asker
 
@@ -49,7 +49,7 @@ xychart-beta
 | X_eTaL-extensions | 2026-10-02 | 2026-12-12 | 14 | 9 | 0 |
 | X_eTaL-fine-tuning | 2026-11-05 | 2026-11-29 | 18 | 5 | 5 |
 | X_eTaL-fpga | 2026-10-06 | 2026-11-29 | 15 | 1 | 0 |
-| X_eTaL-games | 2026-10-02 | 2026-11-29 | 23 | 20 | 2 |
+| X_eTaL-games | 2026-10-02 | 2026-12-19 | 23 | 21 | 2 |
 | X_eTaL-gpu | 2026-10-06 | 2026-12-17 | 14 | 1 | 1 |
 | X_eTaL-graphics | 2026-12-02 | 2026-12-02 | 8 | 0 | 0 |
 | X_eTaL-idiom-finder | 2026-12-07 | 2026-12-07 | 1 | 0 | 0 |
@@ -98,7 +98,7 @@ xychart-beta
 | X_eTaL-fpga | X_eTaL | 3 | 2026-10-06 | 2026-11-29 |
 | X_eTaL-fpga | X_eTaL-extensions | 1 | 2026-10-15 | 2026-10-15 |
 | X_eTaL-fpga | X_eTaL-libraries | 2 | 2026-10-06 | 2026-10-08 |
-| X_eTaL-games | X_eTaL | 8 | 2026-10-05 | 2026-11-29 |
+| X_eTaL-games | X_eTaL | 9 | 2026-10-05 | 2026-12-19 |
 | X_eTaL-gpu | X_eTaL | 7 | 2026-10-06 | 2026-12-17 |
 | X_eTaL-gpu | X_eTaL-ML | 3 | 2026-10-12 | 2026-10-13 |
 | X_eTaL-gpu | X_eTaL-extensions | 2 | 2026-10-07 | 2026-10-13 |
@@ -155,6 +155,7 @@ xychart-beta
 
 | Date |  | Asker | Asked of | Id | Became | Ask | Commit |
 | ---- |  | ----- | -------- | -- | ------ | --- | ------ |
+| 2026-12-19 | 🟢 | X_eTaL-games | X_eTaL | `#12` | completed | Numbers in data files: `[]L_IST` and `[]T_ABLE` give strings only, so a table of coordina… | `b35fecc2` |
 | 2026-12-19 | 🟢 | X_eTaL-demos | X_eTaL | `#13` | completed | A per-operation evaluation trace (the planned stepping debugger) exposed through `xetal-p… | `c0954492` |
 | 2026-12-18 | 🔴 | X_eTaL-tensors | X_eTaL | `T7` | opened | X_eTaL's shape lint (`xetal-shape`, in `xetal lint`) carries shapes through Core from lit… | `b83a93d9` |
 | 2026-12-18 | 🔴 | X_eTaL-video | X_eTaL | `#1` | blocked / not taken | In-memory `.xtln`: read a value from text, and write a value as text, with the checks of… | `8aca2eb5` |
@@ -194,4 +195,3 @@ xychart-beta
 | 2026-12-15 | 🔴 | X_eTaL-shaders | X_eTaL-gpu | `GP2` | opened | a tuple result as several program outputs: `{ p c -> ((p c_at 0.0 1.0), c) }` is refused… | `7276c7aa` |
 | 2026-12-15 | 🔴 | X_eTaL-shaders | X_eTaL-gpu | `GP3` | opened | map operations for `a_tan`, `t_anh`, `e_rf` and `c_eiling`: each refused as "outside the… | `7276c7aa` |
 | 2026-12-15 | 🔴 | X_eTaL-shaders | X_eTaL-gpu | `GP4` | opened | an opaque operation: a named function the caller registers, with its result type, kept in… | `7276c7aa` |
-| 2026-12-15 | 🔴 | X_eTaL-shaders | X_eTaL-gpu | `GP5` | opened | `lower_function_regions` without starting a thread (or with the caller choosing), so that… | `7276c7aa` |

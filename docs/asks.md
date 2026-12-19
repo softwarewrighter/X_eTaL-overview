@@ -29,8 +29,8 @@ Verdicts: **approved by you**, **declined by you**, **declined by your policy** 
 | ----- | --------------- | --------------- | ----------------------- | --------- | ------------- | ----- |
 | 📝 asked | 4 |  |  | 2 | 122 | 128 |
 | 📅 planned | 3 |  |  |  | 45 | 48 |
-| 🔧 implemented |  |  |  |  | 11 | 11 |
-| ✅ closed | 1 |  |  |  | 151 | 152 |
+| 🔧 implemented |  |  |  |  | 10 | 10 |
+| ✅ closed | 1 |  |  |  | 152 | 153 |
 | ⛔ declined |  | 2 | 16 |  | 18 | 36 |
 | all | 8 | 2 | 16 | 2 | 347 | 375 |
 
@@ -113,7 +113,7 @@ The asker marks each declined (with this reason) and keeps or adopts the answer 
 | X_eTaL-ML | X_eTaL-fine-tuning | `FM8` |  | not planned |  |
 | X_eTaL-ML | X_eTaL-fine-tuning | `FM9` |  | not planned |  |
 
-## Implemented, not yet verified (11)
+## Implemented, not yet verified (10)
 
 Landed upstream; the asker re-pins, re-runs its gates, drops the workaround and marks the ask landed with the commit. Grouped by asker, who has to act.
 
@@ -125,7 +125,6 @@ Landed upstream; the asker re-pins, re-runs its gates, drops the workaround and 
 | X_eTaL-extensions | X_eTaL | `E14` | a notice when the evaluator's public Rust types change: X_eTaL step 202 (D211) added `Value::Range` (a lazy `r_ange n` or `o_ffsets n`) to `xetal_val… | open again (X_eTaL's ledger marks it landed, 2026-11-29: changes to `… | within policy | X_eTaL ledger E14: landed |
 | X_eTaL-fpga | X_eTaL | `F11` | **X_eTaL commits its generated site to `main`**: `pages/` (the live demo's HTML, its wasm, the `xetal doc` site) is built locally and committed, and… | open | within policy | X_eTaL ledger F11: landed |
 | X_eTaL-fpga | X_eTaL | `F6` | **Typed, shaped data files in and out** (narrowed 2026-10-07, `docs/calc-approaches.md` section 3). Input is covered today: literals, `@ i_nclude< "f… | open (planned upstream, not blocking) | within policy | X_eTaL ledger F6: landed |
-| X_eTaL-games | X_eTaL | `#12` | Numbers in data files: `[]L_IST` and `[]T_ABLE` give strings only, so a table of coordinates is written as strings and parsed in X_eTaL; X_eTaL's pla… | open | within policy | X_eTaL ledger G12: landed |
 | X_eTaL-libraries | X_eTaL | `X16` | `[]U_CHAR` beyond ASCII: it takes codes 0 to 127 (`[]U_CHAR 200` is `error[domain]`), so text outside ASCII cannot be made from codes, nor its case c… | open (upstream ledger at bcdd353: planned, deferred with Unicode text… | within policy | X_eTaL ledger X16: landed |
 | X_eTaL-libraries | X_eTaL | `X23` | An empty result typed `Char` that is a numeric empty at run time: `f_ormat` of an empty number vector (typed `a -> Char`), `e_nlist` of no boxes, and… | open | within policy | X_eTaL ledger X23: landed |
 | X_eTaL-shaders | X_eTaL-gpu | `GP8` | `lower_function` told which file its text is from (and which libraries to search), as `xetal_program::load_with` is. Today it loads under the name `g… | not yet taken | within policy | landed in X_eTaL-gpu 58691b5 (2026-12-16): lower_function_in, a function of a program fil… |
@@ -405,6 +404,6 @@ Grouped by the repository doing the work.
 | X_eTaL-fine-tuning | `FL2` | Matrix has the product, determinant, solve and inverse, but no spectrum. Asked: the eigenvalues and eigenvectors of a symmetric matrix and, from them… | planned | within policy |  | 2026-11-05 |
 | X_eTaL-fine-tuning | `FL3` | Subspace geometry in Matrix (`docs/research4.txt`; with FL2): the projection of a vector or a matrix's rows onto the span of some rows, and what is l… | planned | within policy |  | 2026-11-05 |
 
-## Closed (152)
+## Closed (153)
 
 Listed in [finished.md](finished.md).

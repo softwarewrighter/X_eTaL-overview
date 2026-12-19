@@ -22,7 +22,7 @@ Asks grouped into the features they serve (data/features.toml: patterns over the
 | [Pages, terminal, notebook, playground](#pages-terminal-notebook-playground) | blocked | X_eTaL web crates | 🔴2 🟡1 | X_eTaL |
 | [Shaders: X_eTaL to WGSL](#shaders-xetal-to-wgsl) | blocked | extension (X_eTaL-shaders, on X_eTaL-gpu's lowering and X_eTaL-graphics' pipelines) | 🔴13 | X_eTaL, X_eTaL-gpu, X_eTaL-graphics, X_eTaL-libraries |
 | [Speed: kernels, matrix product, scans](#speed-kernels-matrix-product-scans) | blocked | X_eTaL runtime (no language change) | 🔴16 🟡7 🟢9 🔵2 | X_eTaL, X_eTaL-extensions, X_eTaL-libraries |
-| [Text: Unicode, boxed strings, joins](#text-unicode-boxed-strings-joins) | blocked | X_eTaL (text model D221) and Strings library | 🔴5 🔵1 | X_eTaL |
+| [Text: Unicode, boxed strings, joins](#text-unicode-boxed-strings-joins) | blocked | X_eTaL (text model D221) and Strings library | 🔴4 🟢1 🔵1 | X_eTaL |
 | [Type checker bugs (Never, generalization)](#type-checker-bugs-never-generalization) | blocked | X_eTaL type checker (bugs: always accepted) | 🔴6 🟡3 🟢5 🔵1 | X_eTaL, X_eTaL-FBP, X_eTaL-extensions, X_eTaL-libraries |
 | [Unsorted](#unsorted) | blocked |  | 🔴15 🟡2 🟢89 🔵10 ⚪3 🎁1 | X_eTaL, X_eTaL-FBP, X_eTaL-ML, X_eTaL-algorithms, X_eTaL-data-structures, X_eTaL-extensions, X_eTaL-fine-tuning, X_eTaL-gpu, X_eTaL-graphics, X_eTaL-libraries, X_eTaL-manifolds, X_eTaL-tensors, reasoning |
 | [Data structures and algorithms](#data-structures-and-algorithms) | planned | general libraries (data-structures / algorithms) | 🟡2 ⚪1 | X_eTaL-algorithms, X_eTaL-data-structures |
@@ -364,10 +364,10 @@ The largest cluster of open asks, from many askers; X_eTaL's Saga 22 (vector ker
 |  | Asker | Asked of | Id | Kind | Ask | Status | First seen |
 |  | ----- | -------- | -- | ---- | --- | ------ | ---------- |
 | 🔴 | X_eTaL-fpga | X_eTaL | `F13` | feature | **`f_ormat` of a tuple** (and through it the Check library's `k:i_s`): at the pin, `f_ormat (1, 2)` is "expected an array, found a tuple", though TU6 defines h… | open | 2026-10-08 |
-| 🔴 | X_eTaL-games | X_eTaL | `#12` | feature | Numbers in data files: `[]L_IST` and `[]T_ABLE` give strings only, so a table of coordinates is written as strings and parsed in X_eTaL; X_eTaL's planned `.xtl… | open | 2026-10-07 |
 | 🔴 | X_eTaL-libraries | X_eTaL | `X16` | feature | `[]U_CHAR` beyond ASCII: it takes codes 0 to 127 (`[]U_CHAR 200` is `error[domain]`), so text outside ASCII cannot be made from codes, nor its case changed | open (upstream ledger at bcdd353: planned, deferred with Unicode text; `[]U_CHAR 233` sti… | 2026-10-05 |
 | 🔴 | X_eTaL-libraries | X_eTaL | `X23` | bug | An empty result typed `Char` that is a numeric empty at run time: `f_ormat` of an empty number vector (typed `a -> Char`), `e_nlist` of no boxes, and `0 t_ake… | open | 2026-12-03 |
 | 🔴 | evolving-game | X_eTaL | `#1` | performance | A built-in join of boxed texts (raze), and cheaper copying of long texts | open | 2026-11-23 |
+| 🟢 | X_eTaL-games | X_eTaL | `#12` | feature | Numbers in data files: `[]L_IST` and `[]T_ABLE` give strings only, so a table of coordinates is written as strings and parsed in X_eTaL; X_eTaL's planned `.xtl… | landed | 2026-10-07 |
 | 🔵 | X_eTaL-demos | X_eTaL | `#21` | feature | `s_ort` (and `g_rade`) of a list of boxed strings: `expected a number or Char, found Box Char`; `u_nique` and `m_atch` take boxes, sorting does not | declined (X_eTaL D20, B16: boxes are not ordered; the user's policy, 2026-12-16) | 2026-10-07 |
 
 ## Type checker bugs (Never, generalization)

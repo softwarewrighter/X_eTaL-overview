@@ -2,7 +2,7 @@
 <defs><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#777"/></marker><marker id="arrR" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c62828"/></marker></defs>
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="24" y="30" font-size="15" font-weight="600">The X_eTaL family: who pins whom</text>
-<text x="24" y="48" fill="#666">Read 2026-12-19T18:33:26Z. An arrow points at what a repository pins; an edge implied by a longer path is left out.</text>
+<text x="24" y="48" fill="#666">Read 2026-12-19T19:18:40Z. An arrow points at what a repository pins; an edge implied by a longer path is left out.</text>
 <path d="M403,294 C403,326 694,326 694,358" fill="none" stroke="#aaa" stroke-width="1" stroke-dasharray="2 3"><title>X_eTaL-ML asks X_eTaL-fine-tuning (no pin)</title></path>
 <path d="M403,294 C403,375 694,375 694,456" fill="none" stroke="#aaa" stroke-width="1" stroke-dasharray="2 3"><title>X_eTaL-ML asks X_eTaL-gpu (no pin)</title></path>
 <path d="M403,294 C403,326 888,326 888,358" fill="none" stroke="#aaa" stroke-width="1" stroke-dasharray="2 3"><title>X_eTaL-ML asks X_eTaL-manifolds (no pin)</title></path>
@@ -29,7 +29,7 @@
 <path d="M1664,358 C1664,326 1567,326 1567,294" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-extensions pins hex1000 at b7148fea, 0 commits behind</title></path>
 <path d="M694,358 C694,326 403,326 403,294" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-fine-tuning pins X_eTaL-ML at 39f9ebe6, 99 commits behind</title></path>
 <path d="M1082,456 C1082,424 1664,424 1664,392" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-fpga pins X_eTaL-extensions at 0917dfae, 269 commits behind</title></path>
-<path d="M694,162 C694,130 888,130 888,98" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-games pins X_eTaL at bcdd3530, 261 commits behind</title></path>
+<path d="M694,162 C694,130 888,130 888,98" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-games pins X_eTaL at c8ed0ab5, 0 commits behind</title></path>
 <path d="M694,456 C694,375 403,375 403,294" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-gpu pins X_eTaL-ML at c0327680, 243 commits behind</title></path>
 <path d="M694,456 C694,424 1664,424 1664,392" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-gpu pins X_eTaL-extensions at ee082313, 273 commits behind</title></path>
 <path d="M1276,456 C1276,424 1664,424 1664,392" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-graphics pins X_eTaL-extensions at a94d3824, 8 commits behind</title></path>
@@ -43,7 +43,7 @@
 <path d="M1082,162 C1082,130 888,130 888,98" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-video pins X_eTaL at 530594b8, 18 commits behind</title></path>
 <path d="M1470,456 C1470,424 1664,424 1664,392" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>console-3D pins X_eTaL-extensions at 0f93e069, 260 commits behind</title></path>
 <path d="M306,456 C306,424 1664,424 1664,392" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>evolving-game pins X_eTaL-extensions at b7f82eee, 176 commits behind</title></path>
-<path d="M306,456 C306,326 694,326 694,196" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>evolving-game pins X_eTaL-games at 8f5b9d39, 10 commits behind</title></path>
+<path d="M306,456 C306,326 694,326 694,196" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>evolving-game pins X_eTaL-games at 8f5b9d39, 13 commits behind</title></path>
 <path d="M1567,260 C1567,228 888,228 888,196" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>hex1000 pins X_eTaL-libraries at 69bb3698, 200 commits behind</title></path>
 <path d="M1082,358 C1082,326 403,326 403,294" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>reasoning-from-scratch pins X_eTaL-ML at b04bf347, 25 commits behind</title></path>
 <path d="M1082,358 C1082,326 791,326 791,294" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>reasoning-from-scratch pins X_eTaL-data-structures at fe4e9463, 6 commits behind</title></path>
@@ -54,7 +54,7 @@
 <a href="https://github.com/softwarewrighter/X_eTaL" target="_blank"><title>X_eTaL: the language: lexer, parser, types, evaluator, CLI, live demo; keeps the inbound asks ledger docs/asks.toml
 c8ed0ab5 2026-12-19 Merge pull request #232 from softwarewrighter/pr/trace-parens</title><rect x="800" y="64" width="176" height="34" rx="6" fill="#fde2a8" stroke="#888" stroke-width="1"/><text x="888" y="85" text-anchor="middle" font-weight="700">X_eTaL</text></a>
 <a href="https://github.com/softwarewrighter/X_eTaL-games" target="_blank"><title>X_eTaL-games: games
-c3df064 2026-12-03 build: pin Rust in rust-toolchain.toml; just warnings, just toolchain-bump</title><rect x="606" y="162" width="176" height="34" rx="6" fill="#eeeeec" stroke="#888" stroke-width="1"/><text x="694" y="183" text-anchor="middle" font-weight="500">X_eTaL-games</text></a>
+2b15d91 2026-12-19 saga: step 47 (xetal-bump-latest) complete</title><rect x="606" y="162" width="176" height="34" rx="6" fill="#eeeeec" stroke="#888" stroke-width="1"/><text x="694" y="183" text-anchor="middle" font-weight="500">X_eTaL-games</text></a>
 <a href="https://github.com/softwarewrighter/X_eTaL-libraries" target="_blank"><title>X_eTaL-libraries: general libraries (Strings, Format, Random, Bits, Matrix, Equations, ...)
 4deb6ca 2026-12-17 docs: ask X26, .xtln read and written in memory</title><rect x="800" y="162" width="176" height="34" rx="6" fill="#dcd0f5" stroke="#888" stroke-width="1"/><text x="888" y="183" text-anchor="middle" font-weight="500">X_eTaL-libraries</text></a>
 <a href="https://github.com/softwarewrighter/X_eTaL-video" target="_blank"><title>X_eTaL-video: video production in X_eTaL

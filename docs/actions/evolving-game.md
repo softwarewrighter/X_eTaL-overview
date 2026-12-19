@@ -8,7 +8,7 @@ an evolving game (sw-fun; not cloned on every machine). Head: a427d9c 2026-12-17
 ## As an asker
 
 - **Re-pin X_eTaL-extensions** (`EXTENSIONS_COMMIT` is 176 commits behind, pinned 2026-11-16); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL-games** (`GAMES_COMMIT` is 10 commits behind, pinned 2026-11-15); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL-games** (`GAMES_COMMIT` is 13 commits behind, pinned 2026-11-15); then re-run the gates and drop the workarounds.
 - **Re-pin X_eTaL-libraries** (`LIBRARIES_COMMIT` is 42 commits behind, pinned 2026-11-15); then re-run the gates and drop the workarounds.
 - **Re-pin X_eTaL** (`XETAL_COMMIT` is 360 commits behind, pinned 2026-11-15); then re-run the gates and drop the workarounds.
   - breaking since your pin, step 196, 2026-11-19: **data files are found beside the program that names them (QD9)**. a `[]T_ABLE` or `[]L_IST` path written from the working directory (`"games/capitals/world.toml"`) is written from the program's own folder (`"world.toml"`); `-e` text and absolute paths are unchanged.

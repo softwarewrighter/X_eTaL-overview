@@ -25,7 +25,7 @@ Bring `docs/asks.toml` in line (the verdicts are in the overview's data/asks.tom
 - X_eTaL-fpga `F14` (ledger `F14`, new): approved (the user, 2026-10-14); plan it (a saga step) and mark it planned.
 - X_eTaL-demos `#10` (ledger `D5`, planned): declined by your policy (P-SMALL). Mark it declined: Complex numbers are a new data type (decision D-COMPLEX, answered by this policy). Met instead by: Two Float planes, as the demos do now; a Complex library over pairs of planes if a second asker appears.
 
-## Asked of X_eTaL: 67 open
+## Asked of X_eTaL: 66 open
 
 Waiting for the user's verdict, not to be taken yet: X_eTaL-fpga `F4` (D-ACCEL follow-on (F1, F2 declined)), X_eTaL-fpga `F7` (D-ACCEL follow-on (F1, F2 declined)).
 
@@ -81,7 +81,6 @@ Waiting for the user's verdict, not to be taken yet: X_eTaL-fpga `F4` (D-ACCEL f
 | 🔴 | X_eTaL-games | `#8` | performance | `i_nner` on numeric matrices costs about 100 ns per multiply-add at 512b3ee: a 27 by 81 by 9 product (`units '+ '* i_nner onehot`) takes 1.9 ms (still so at 75… | open | 2026-10-04 |
 | 🟡 | X_eTaL-games | `#9` | performance | Reading numbers out of text is slow on long text (X_eTaL's G9): `n_umbers` on 3000 lines (30 KB) took 5.9 s, and `@ i_nclude< "coast.txt"` of a 228 KB file too… | partly landed | 2026-10-05 |
 | 🔴 | X_eTaL-games | `#11` | performance | Star Trek's scripted game went from 15 ms (f823212) to 39 ms at 512b3ee (v0.1.0) and 42 ms at 75e6a5c; its terminal game from 16 to 41 ms, its page from 1059 t… | open | 2026-10-07 |
-| 🔴 | X_eTaL-games | `#12` | feature | Numbers in data files: `[]L_IST` and `[]T_ABLE` give strings only, so a table of coordinates is written as strings and parsed in X_eTaL; X_eTaL's planned `.xtl… | open | 2026-10-07 |
 | 🔴 | X_eTaL-games | `#15` | performance | Fast paths for a few array idioms the games lean on (one request, from the capitals map and the sudoku solver at 75e6a5c; requests, not defects, to weigh again… | open | 2026-10-07 |
 | 🔴 | X_eTaL-video | `#1` | feature | In-memory `.xtln`: read a value from text, and write a value as text, with the checks of `[]X_GET` and `[]X_PUT` (proposed as X26, 2026-12-17). Today they work… | open | 2026-11-12 |
 | 🔴 | X_eTaL-microservices | `X1` | feature (diag… | X1. Say why a name cannot be applied. At 0e0787a, `f := { m -> m + 1 }` then `r := { m -> f m }` stops at `f m` with error[adjacent-values], "two values side b… | open | 2026-12-05 |
