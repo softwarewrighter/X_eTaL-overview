@@ -7,7 +7,7 @@ What each repository's agent should do at its next session: re-pins, asks files 
 
 | Repository | To do as an asker | Open asks of it |
 | ---------- | ----------------- | --------------- |
-| [X_eTaL](X_eTaL.md) | 0 | 65 |
+| [X_eTaL](X_eTaL.md) | 0 | 67 |
 | [X_eTaL-FBP](X_eTaL-FBP.md) | 6 | 4 |
 | [X_eTaL-ML](X_eTaL-ML.md) | 3 | 14 |
 | [X_eTaL-RET](X_eTaL-RET.md) | 7 | 0 |
@@ -17,21 +17,21 @@ What each repository's agent should do at its next session: re-pins, asks files 
 | [X_eTaL-algorithms](X_eTaL-algorithms.md) | 6 | 2 |
 | [X_eTaL-circuits](X_eTaL-circuits.md) | 5 | 0 |
 | [X_eTaL-data-structures](X_eTaL-data-structures.md) | 7 | 1 |
-| [X_eTaL-demos](X_eTaL-demos.md) | 5 | 0 |
-| [X_eTaL-extensions](X_eTaL-extensions.md) | 12 | 24 |
+| [X_eTaL-demos](X_eTaL-demos.md) | 3 | 0 |
+| [X_eTaL-extensions](X_eTaL-extensions.md) | 12 | 26 |
 | [X_eTaL-fine-tuning](X_eTaL-fine-tuning.md) | 3 | 1 |
 | [X_eTaL-fpga](X_eTaL-fpga.md) | 19 | 0 |
 | [X_eTaL-games](X_eTaL-games.md) | 8 | 0 |
-| [X_eTaL-gpu](X_eTaL-gpu.md) | 12 | 16 |
+| [X_eTaL-gpu](X_eTaL-gpu.md) | 10 | 16 |
 | [X_eTaL-graphics](X_eTaL-graphics.md) | 13 | 14 |
 | [X_eTaL-idiom-finder](X_eTaL-idiom-finder.md) | 4 | 0 |
-| [X_eTaL-libraries](X_eTaL-libraries.md) | 9 | 38 |
+| [X_eTaL-libraries](X_eTaL-libraries.md) | 10 | 38 |
 | [X_eTaL-manifolds](X_eTaL-manifolds.md) | 2 | 1 |
 | [X_eTaL-microservices](X_eTaL-microservices.md) | 6 | 0 |
 | [X_eTaL-shaders](X_eTaL-shaders.md) | 8 | 0 |
 | [X_eTaL-skills](X_eTaL-skills.md) | 1 | 0 |
-| [X_eTaL-tensors](X_eTaL-tensors.md) | 4 | 1 |
-| [X_eTaL-video](X_eTaL-video.md) | 1 | 0 |
+| [X_eTaL-tensors](X_eTaL-tensors.md) | 5 | 1 |
+| [X_eTaL-video](X_eTaL-video.md) | 2 | 0 |
 | [console-3D](console-3D.md) | 2 | 0 |
 | [evolving-game](evolving-game.md) | 14 | 0 |
 | [hex1000](hex1000.md) | 12 | 0 |

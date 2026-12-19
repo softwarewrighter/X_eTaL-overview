@@ -529,6 +529,17 @@
    "first": false
   },
   {
+   "repo": "X_eTaL-libraries",
+   "target": "X_eTaL",
+   "id": "X26",
+   "date": "2026-12-17T20:45:48-08:00",
+   "commit": "4deb6ca6",
+   "bucket": "blocked",
+   "status": "open",
+   "ask": "`.xtln` read and written in memory, not only in files: `text []X_READ example` (the value of an entry-free `.xtln` text, typed by the example as `[]X_GET` types",
+   "first": true
+  },
+  {
    "repo": "X_eTaL-data-structures",
    "target": "X_eTaL-algorithms",
    "id": "alg DS0",
@@ -1120,6 +1131,17 @@
    "bucket": "blocked",
    "status": "open (found at d02110b)",
    "ask": "`r_ank` over no cells gives a result without the cells' axes: `s_hape 1 'r_ev r_ank 0 2 r_eshape 1` is `0`, not `0 2`, though `r_ev` keeps a row's length; with ",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-tensors",
+   "target": "X_eTaL",
+   "id": "T7",
+   "date": "2026-12-18T11:45:47-08:00",
+   "commit": "b83a93d9",
+   "bucket": "blocked",
+   "status": "open (found at d02110b)",
+   "ask": "X_eTaL's shape lint (`xetal-shape`, in `xetal lint`) carries shapes through Core from literals, `r_eshape` and `r_equireShape`, by the catalog's rules for built",
    "first": true
   },
   {
@@ -3028,6 +3050,17 @@
   {
    "repo": "X_eTaL-ML",
    "target": "X_eTaL",
+   "id": "E3",
+   "date": "2026-10-23T07:29:48-07:00",
+   "commit": "235ee83e",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "The caller's functions by name: `D(z[k])` and `eps_theta(z[k], t, c)` are refused (`d_ecode is not a function of an equation (exp, log, sqrt, abs, max, min)`). ",
+   "first": false
+  },
+  {
+   "repo": "X_eTaL-ML",
+   "target": "X_eTaL",
    "id": "E2",
    "date": "2026-10-23T07:29:48-07:00",
    "commit": "235ee83e",
@@ -3045,17 +3078,6 @@
    "bucket": "removed",
    "status": "removed from the asks file",
    "ask": "A descending range, `sum t:=T..1 | dz[t-1]`, is not refused by the reader: the expansion dies with `error[domain]: a count cannot be -1` at the call, which name",
-   "first": false
-  },
-  {
-   "repo": "X_eTaL-ML",
-   "target": "X_eTaL",
-   "id": "E3",
-   "date": "2026-10-23T07:29:48-07:00",
-   "commit": "235ee83e",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "The caller's functions by name: `D(z[k])` and `eps_theta(z[k], t, c)` are refused (`d_ecode is not a function of an equation (exp, log, sqrt, abs, max, min)`). ",
    "first": false
   },
   {
@@ -4896,6 +4918,17 @@
    "first": false
   },
   {
+   "repo": "X_eTaL-demos",
+   "target": "X_eTaL",
+   "id": "#13",
+   "date": "2026-12-19T18:25:05+00:00",
+   "commit": "c0954492",
+   "bucket": "landed",
+   "status": "landed (X_eTaL D8: step 288, PR 231, and step 289, PR 232, which keeps a parenthesized argument's parentheses; `xetal_pl",
+   "ask": "A per-operation evaluation trace (the planned stepping debugger) exposed through `xetal-play`",
+   "first": false
+  },
+  {
    "repo": "X_eTaL-games",
    "target": "X_eTaL",
    "id": "#1",
@@ -5818,6 +5851,28 @@
    "status": "landed",
    "ask": "A reduce along the last axis whatever the rank: `'+ r_/_2 x` is `error[axis]` when `x` is a vector, so a function written for a vector of frames (a matrix of co",
    "first": false
+  },
+  {
+   "repo": "X_eTaL-video",
+   "target": "X_eTaL",
+   "id": "#1",
+   "date": "2026-12-18T11:39:43-08:00",
+   "commit": "8aca2eb5",
+   "bucket": "blocked",
+   "status": "open",
+   "ask": "In-memory `.xtln`: read a value from text, and write a value as text, with the checks of `[]X_GET` and `[]X_PUT` (proposed as X26, 2026-12-17). Today they work ",
+   "first": false
+  },
+  {
+   "repo": "X_eTaL-video",
+   "target": "X_eTaL",
+   "id": "#6",
+   "date": "2026-12-18T11:39:43-08:00",
+   "commit": "8aca2eb5",
+   "bucket": "landed",
+   "status": "landed",
+   "ask": "A reduce along the last axis whatever the rank: `'+ r_/_2 x` is `error[axis]` when `x` is a vector, so a function written for a vector of frames (a matrix of co",
+   "first": true
   },
   {
    "repo": "X_eTaL-microservices",
@@ -6899,6 +6954,28 @@
   },
   {
    "repo": "evolving-game",
+   "target": "X_eTaL-extensions",
+   "id": "#17",
+   "date": "2026-12-17T21:02:39-08:00",
+   "commit": "9b951c58",
+   "bucket": "blocked",
+   "status": "open",
+   "ask": "A `sculta` extension, as try-sculta asks it (its `docs/xetal-extensions-asks.md`, E1): `extensions/sculta`, built like `extensions/blender`, running the `sculta",
+   "first": true
+  },
+  {
+   "repo": "evolving-game",
+   "target": "X_eTaL-extensions",
+   "id": "#18",
+   "date": "2026-12-17T21:02:39-08:00",
+   "commit": "9b951c58",
+   "bucket": "blocked",
+   "status": "open",
+   "ask": "Textures by a material's name: Sculta, which makes the pieces without clips (plan D103), writes no image from a script, only named materials with colors and UVs",
+   "first": true
+  },
+  {
+   "repo": "evolving-game",
    "target": "X_eTaL-graphics",
    "id": "#1",
    "date": "2026-12-12T16:39:14-08:00",
@@ -7230,12 +7307,23 @@
   {
    "repo": "try-sculta",
    "target": "X_eTaL-graphics",
-   "id": "T3",
+   "id": "T5",
    "date": "2026-12-11T14:09:53-08:00",
    "commit": "cc93af80",
    "bucket": "removed",
    "status": "removed from the asks file",
-   "ask": "glTF import with the node tree",
+   "ask": "meshes over 65,536 vertices",
+   "first": false
+  },
+  {
+   "repo": "try-sculta",
+   "target": "X_eTaL-graphics",
+   "id": "T8",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "light-giving materials",
    "first": false
   },
   {
@@ -7247,39 +7335,6 @@
    "bucket": "removed",
    "status": "removed from the asks file",
    "ask": "skinning",
-   "first": false
-  },
-  {
-   "repo": "try-sculta",
-   "target": "X_eTaL-graphics",
-   "id": "T2",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "node trees for rigid rigs",
-   "first": false
-  },
-  {
-   "repo": "try-sculta",
-   "target": "X_eTaL-graphics",
-   "id": "T1",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "instance rows with a full transform",
-   "first": false
-  },
-  {
-   "repo": "try-sculta",
-   "target": "X_eTaL-graphics",
-   "id": "T5",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "meshes over 65,536 vertices",
    "first": false
   },
   {
@@ -7307,12 +7362,34 @@
   {
    "repo": "try-sculta",
    "target": "X_eTaL-graphics",
-   "id": "T8",
+   "id": "T1",
    "date": "2026-12-11T14:09:53-08:00",
    "commit": "cc93af80",
    "bucket": "removed",
    "status": "removed from the asks file",
-   "ask": "light-giving materials",
+   "ask": "instance rows with a full transform",
+   "first": false
+  },
+  {
+   "repo": "try-sculta",
+   "target": "X_eTaL-graphics",
+   "id": "T3",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "glTF import with the node tree",
+   "first": false
+  },
+  {
+   "repo": "try-sculta",
+   "target": "X_eTaL-graphics",
+   "id": "T2",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "node trees for rigid rigs",
    "first": false
   },
   {
@@ -7815,6 +7892,13 @@
   },
   {
    "repo": "X_eTaL-gpu",
+   "pin": "XETAL_COMMIT",
+   "target": "X_eTaL",
+   "date": "2026-12-17T20:16:21-08:00",
+   "commit": "6ce09a6ba92834087739af8de52d02266f99fd2c"
+  },
+  {
+   "repo": "X_eTaL-gpu",
    "pin": "XETAL_EXTENSIONS_COMMIT",
    "target": "X_eTaL-extensions",
    "date": "2026-10-07T15:58:15-07:00",
@@ -7854,6 +7938,13 @@
    "target": "X_eTaL-libraries",
    "date": "2026-11-06T15:53:08-08:00",
    "commit": "8bd438d21cce133ddcfced36b0e243b8377c7b8d"
+  },
+  {
+   "repo": "X_eTaL-gpu",
+   "pin": "XETAL_LIBRARIES_COMMIT",
+   "target": "X_eTaL-libraries",
+   "date": "2026-12-17T16:03:43-08:00",
+   "commit": "dc65b9e237218b3b5651161621481325fb40d57e"
   },
   {
    "repo": "X_eTaL-gpu",
@@ -8263,6 +8354,13 @@
   },
   {
    "repo": "X_eTaL-demos",
+   "pin": "LIBRARIES_COMMIT",
+   "target": "X_eTaL-libraries",
+   "date": "2026-12-19T18:33:21+00:00",
+   "commit": "4deb6ca63865ad355ffa5eab4b2e6c61db7e5071"
+  },
+  {
+   "repo": "X_eTaL-demos",
    "pin": "XETAL_COMMIT",
    "target": "X_eTaL",
    "date": "2026-10-04T23:55:20-07:00",
@@ -8309,6 +8407,20 @@
    "target": "X_eTaL",
    "date": "2026-12-17T23:44:22+00:00",
    "commit": "cb58b3dea6c5f51994a481161c6137242adab760"
+  },
+  {
+   "repo": "X_eTaL-demos",
+   "pin": "XETAL_COMMIT",
+   "target": "X_eTaL",
+   "date": "2026-12-18T00:20:10+00:00",
+   "commit": "84af7923e51b0664e7b628ed5b21383958360364"
+  },
+  {
+   "repo": "X_eTaL-demos",
+   "pin": "XETAL_COMMIT",
+   "target": "X_eTaL",
+   "date": "2026-12-19T18:25:04+00:00",
+   "commit": "c8ed0ab5c1086c78e1117c20d10f3c112f486f61"
   },
   {
    "repo": "X_eTaL-games",
@@ -10509,6 +10621,13 @@
    "date": "2026-12-17T12:40:06-08:00",
    "state": "landed",
    "first": true
+  },
+  {
+   "repo": "X_eTaL-demos",
+   "id": "D8",
+   "date": "2026-12-17T23:47:13+00:00",
+   "state": "landed",
+   "first": false
   }
  ]
 }

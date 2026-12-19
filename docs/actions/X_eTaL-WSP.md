@@ -7,5 +7,5 @@ WSP study (on X_eTaL-ML). Head: 199f7cb 2026-12-15 chore: complete and archive S
 
 ## As an asker
 
-- **Re-pin X_eTaL-ML** (`XETAL_ML_COMMIT` is 18 commits behind, pinned 2026-12-12); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL-ML** (`XETAL_ML_COMMIT` is 20 commits behind, pinned 2026-12-12); then re-run the gates and drop the workarounds.
 - `X1` (X_eTaL): declined by your policy (P-SMALL): A Float's bits as an Int is a new built-in for one domain. Mark it declined; meet it by: A Rust extension (X_eTaL-extensions) exposing to_bits and from_bits; X_eTaL-libraries Bits may wrap it.

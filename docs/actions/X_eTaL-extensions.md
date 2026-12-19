@@ -8,9 +8,9 @@ Rust extensions (web, values, array files, boards, ...); queues inbound work und
 ## As an asker
 
 - **Re-pin X_eTaL-fpga** (`FPGA_COMMIT` is 9 commits behind, pinned 2026-10-27); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL-gpu** (`GPU_COMMIT` is 91 commits behind, pinned 2026-10-14); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL-libraries** (`LIBRARIES_COMMIT` is 41 commits behind, pinned 2026-11-07); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL** (`XETAL_COMMIT` is 57 commits behind, pinned 2026-12-11): unblocks E14; then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL-gpu** (`GPU_COMMIT` is 94 commits behind, pinned 2026-10-14); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL-libraries** (`LIBRARIES_COMMIT` is 44 commits behind, pinned 2026-11-07); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL** (`XETAL_COMMIT` is 68 commits behind, pinned 2026-12-11): unblocks E14; then re-run the gates and drop the workarounds.
   - breaking since your pin, step 233, 2026-12-16: **a function name's underline goes on its first letter**. a function name underlined on a later letter (`u:ab_c`, a parameter `step_`) is error[bad-name], and the message gives the right spelling. Before moving the pin, run `xetal lint --fix FILE` with the xetal you are pinned to (2dd88be0 or later): it renames the name everywhere. The lint `underline-not-first` is gone from this version.
 - **Pin cycle: X_eTaL-extensions <-> X_eTaL-fpga <-> X_eTaL-gpu**: X_eTaL-extensions pins X_eTaL-fpga (`FPGA_COMMIT` = `8eeedf3d`); X_eTaL-extensions pins X_eTaL-gpu (`GPU_COMMIT` = `3910b5e2`); X_eTaL-fpga pins X_eTaL-extensions (`XETAL_EXTENSIONS_COMMIT` = `0917dfae`); X_eTaL-gpu pins X_eTaL-extensions (`XETAL_EXTENSIONS_COMMIT` = `ee082313`). A pin graph must be a DAG (decision D-PIN-CYCLE).
 - **Decided (D-PIN-CYCLE)**: Drop GPU_COMMIT and FPGA_COMMIT (the user, D-PIN-CYCLE). Hand what you use from each to that repository as an ask: the gpu library code scripts/libraries.sh fetches and the Blender gpu-core tool to X_eTaL-gpu; the Blender extension's Verilog run (iverilog) to X_eTaL-fpga. Until they land there, keep the pieces as copies, not pins.
@@ -20,7 +20,7 @@ Rust extensions (web, values, array files, boards, ...); queues inbound work und
 - `E12` (X_eTaL): declined by your policy (P-SMALL): Browser GPU kernels are an accelerator backend, not the language. Mark it declined; meet it by: X_eTaL-gpu (a WGSL backend of the shared IR) with X_eTaL-graphics for drawing.
 - `E14` (X_eTaL): landed upstream: re-pin, re-run gates, close the ask.
 
-## Asked of X_eTaL-extensions: 24 open
+## Asked of X_eTaL-extensions: 26 open
 
 The overview's [asks ledger](../asks.md) is the inbound record (decision D-HUB): take each ask into docs/plan.md (a saga step or a queued saga), or decline it with a reason; the asker then marks it taken or declined.
 
@@ -34,9 +34,9 @@ The overview's [asks ledger](../asks.md) is the inbound record (decision D-HUB):
 | ⚪ | X_eTaL-graphics | `G7` |  | a helper in xetal-ext-loader (or the template's test) that finds a package's freshly built library under cargo's per-unit build directories. |  | 2026-12-02 |
 | ⚪ | X_eTaL-graphics | `G8` |  | add `[lints] workspace = true` to crates/xetal-x/Cargo.toml (and any other member the lint names). |  | 2026-12-02 |
 | ⚪ | X_eTaL-microservices | `#1` | - | none yet | - | 2026-11-25 |
-| 🔴 | X_eTaL-WSL | `E1` | speed | X_eTaL-extensions Saga 20 (`tensors`): its kernels, and later a threaded matrix product, for training a weight autoencoder | not yet taken; to be measured | 2026-12-13 |
+| 🔴 | X_eTaL-WSL | `E1` | speed | X_eTaL-extensions Saga 20 (`tensors`): its kernels, and later a threaded matrix product, for training a weight autoencoder. The measured case for it: a Mini-Th… | not yet taken; measured (rec/bench, 2026-12-17) | 2026-12-13 |
 | 🔴 | X_eTaL-WSL | `E2` | feature | X_eTaL-extensions Saga 19's array files (XTLARR01, safetensors) readable from X_eTaL, for zoos past what text weights allow | not yet taken | 2026-12-13 |
-| 🔴 | X_eTaL-WSL | `E3` | pin | X_eTaL-extensions moves `XETAL_COMMIT` to b43a5346 (2026-12-12, "bits") or later, so `xetal-x` -- the X_eTaL CLI at its pin -- has Bits (B34) and Byte (T12) as… | not yet taken | 2026-12-16 |
+| 🔴 | X_eTaL-WSL | `E3` | pin | X_eTaL-extensions moves `XETAL_COMMIT` to b43a5346 (2026-12-12, "bits") or later, so `xetal-x` -- the X_eTaL CLI at its pin -- reaches Bits (B34) as `bin/xetal… | not yet taken | 2026-12-16 |
 | 🔴 | X_eTaL-circuits | `X1` | extension | An extension that reads array files into X_eTaL: XTLARR01 and safetensors (spec below) | not yet taken | 2026-11-18 |
 | 🔴 | X_eTaL-circuits | `X2` | shared crate | `crates/xetal-arrayfile`: the XTLARR01 and safetensors reading and writing, with no ABI or device dependency, for X1 and for X_eTaL-gpu (spec below) | not yet taken | 2026-11-18 |
 | 🔴 | reasoning-from-scratch | `RE1` | feature | A safetensors reader: header text, tensor directory, and a named tensor (or a row range of it) decoded from bf16, f16, or f32 to Floats, within ABI v1's 64 Mi… | not yet taken | 2026-12-11 |
@@ -49,4 +49,6 @@ The overview's [asks ledger](../asks.md) is the inbound record (decision D-HUB):
 | 🔴 | evolving-game | `#14` | feature | A light at a place: the board player's lights are the sun and the sky (`sun`, `sky`, `fog`), the same everywhere, so a lantern carried in the dark (`games/walk… | open | 2026-11-22 |
 | 🔴 | evolving-game | `#15` | feature | Sounds that are events, not music: the page plays a plan of looping music phrases and nothing else, so a find taken in the gate maze (feedback F53: coins, a he… | open | 2026-12-09 |
 | 🔴 | evolving-game | `#16` | feature | Music in the browser: the `audio` extension plays files natively (symphonia and cpal); a page has no counterpart. Wanted: a web side for it (a small module bes… | open | 2026-12-09 |
+| 🔴 | evolving-game | `#17` | feature | A `sculta` extension, as try-sculta asks it (its `docs/xetal-extensions-asks.md`, E1): `extensions/sculta`, built like `extensions/blender`, running the `scult… | open | 2026-12-17 |
+| 🔴 | evolving-game | `#18` | feature | Textures by a material's name: Sculta, which makes the pieces without clips (plan D103), writes no image from a script, only named materials with colors and UV… | open | 2026-12-17 |
 | 🔴 | try-sculta | `E1` |  | a `sculta` extension: run Sculta on a script and return what it built | open; relayed by the user | 2026-12-09 |

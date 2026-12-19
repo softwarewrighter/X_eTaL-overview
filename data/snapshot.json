@@ -1,12 +1,12 @@
 {
- "mirrored_at": "2026-12-17T23:47:40Z",
+ "mirrored_at": "2026-12-19T18:33:26Z",
  "repos": {
   "X_eTaL": {
    "tier": "core",
    "about": "the language: lexer, parser, types, evaluator, CLI, live demo; keeps the inbound asks ledger docs/asks.toml",
    "gh": "softwarewrighter/X_eTaL",
    "mirrored": true,
-   "head": "6ce09a6b 2026-12-17 Merge pull request #230 from softwarewrighter/pr/saga-order",
+   "head": "c8ed0ab5 2026-12-19 Merge pull request #232 from softwarewrighter/pr/trace-parens",
    "pins": {},
    "asks_files": [],
    "saga": {
@@ -14,7 +14,7 @@
     "status": "active",
     "current_step": 277,
     "current_slug": "277-notebook-bindings-page",
-    "steps": 287
+    "steps": 289
    },
    "changes": "2026-12-17",
    "xtl_files": 320
@@ -24,14 +24,14 @@
    "about": "general libraries (Strings, Format, Random, Bits, Matrix, Equations, ...)",
    "gh": "softwarewrighter/X_eTaL-libraries",
    "mirrored": true,
-   "head": "891cc1b 2026-12-17 docs: CHANGES.md, step 027's closing entry under its own day",
+   "head": "4deb6ca 2026-12-17 docs: ask X26, .xtln read and written in memory",
    "pins": {
     "XETAL_COMMIT": {
      "target": "X_eTaL",
      "commit": "13d763f217038285e6645fa9dcde8447034c412f",
      "lag": {
       "known": true,
-      "behind": 13,
+      "behind": 24,
       "date": "2026-12-16"
      }
     }
@@ -42,9 +42,9 @@
    "saga": {
     "name": "matrix-subspaces",
     "status": "active",
-    "current_step": 19,
-    "current_slug": "019-legacy-glass-sampling",
-    "steps": 27
+    "current_step": 28,
+    "current_slug": "028-site-run-worker",
+    "steps": 28
    },
    "changes": "2026-12-17",
    "xtl_files": 565
@@ -61,7 +61,7 @@
      "commit": "ce4d20849a3a47ec72e5f625e45a596f8695bbb0",
      "lag": {
       "known": true,
-      "behind": 16,
+      "behind": 19,
       "date": "2026-12-12"
      }
     },
@@ -70,7 +70,7 @@
      "commit": "b43a5346a1fa5f433c9c2943c5cf2e960109ecac",
      "lag": {
       "known": true,
-      "behind": 38,
+      "behind": 49,
       "date": "2026-12-12"
      }
     }
@@ -111,7 +111,7 @@
      "commit": "98e174e67b081894fc0ab4e3ac3c97784750e352",
      "lag": {
       "known": true,
-      "behind": 24,
+      "behind": 27,
       "date": "2026-12-03"
      }
     },
@@ -120,7 +120,7 @@
      "commit": "7d726a48a1cf73bcc2b8acb8aad50d3eec0e8271",
      "lag": {
       "known": true,
-      "behind": 116,
+      "behind": 127,
       "date": "2026-12-05"
      }
     }
@@ -144,14 +144,14 @@
    "about": "tensor libraries and notebooks",
    "gh": "softwarewrighter/X_eTaL-tensors",
    "mirrored": true,
-   "head": "a686b9d 2026-12-17 chore: complete Saga 2 step 3 (empty-axes)",
+   "head": "79375bd 2026-12-18 chore: complete Saga 2 step 4 (front-end)",
    "pins": {
     "LIBRARIES_COMMIT": {
      "target": "X_eTaL-libraries",
      "commit": "c7e812e5002c936f3cecdea1fa65dff772ea7119",
      "lag": {
       "known": true,
-      "behind": 39,
+      "behind": 42,
       "date": "2026-11-15"
      }
     },
@@ -160,7 +160,7 @@
      "commit": "d02110b8bdadf4ed380f9286b9d295a1849ad18c",
      "lag": {
       "known": true,
-      "behind": 16,
+      "behind": 27,
       "date": "2026-12-14"
      }
     }
@@ -172,11 +172,11 @@
    "saga": {
     "name": "shape-analysis",
     "status": "active",
-    "current_step": 4,
-    "current_slug": "004-front-end",
+    "current_step": 5,
+    "current_slug": "005-known-shapes",
     "steps": 10
    },
-   "changes": "2026-12-17",
+   "changes": "2026-12-18",
    "xtl_files": 117
   },
   "X_eTaL-extensions": {
@@ -200,7 +200,7 @@
      "commit": "3910b5e20f6d0951892143d787a1215b8c16c1fe",
      "lag": {
       "known": true,
-      "behind": 91,
+      "behind": 94,
       "date": "2026-10-14"
      }
     },
@@ -218,7 +218,7 @@
      "commit": "9132a1c4c8b3782f3a6477729f1b969dd586c0e4",
      "lag": {
       "known": true,
-      "behind": 41,
+      "behind": 44,
       "date": "2026-11-07"
      }
     },
@@ -227,7 +227,7 @@
      "commit": "c8b09e7aa79a8cf7b58fdd257e3568a559cba6d0",
      "lag": {
       "known": true,
-      "behind": 57,
+      "behind": 68,
       "date": "2026-12-11"
      }
     }
@@ -250,15 +250,15 @@
    "about": "GPU acceleration",
    "gh": "softwarewrighter/X_eTaL-gpu",
    "mirrored": true,
-   "head": "d8d65d1 2026-12-17 docs: ask RL12, the underline rename without RL7; the pin move waits for it",
+   "head": "2b2ab94 2026-12-17 chore: close step 071-xetal-pin-names",
    "pins": {
     "XETAL_COMMIT": {
      "target": "X_eTaL",
-     "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
+     "commit": "6ce09a6ba92834087739af8de52d02266f99fd2c",
      "lag": {
       "known": true,
-      "behind": 250,
-      "date": "2026-11-29"
+      "behind": 11,
+      "date": "2026-12-17"
      }
     },
     "XETAL_EXTENSIONS_COMMIT": {
@@ -272,11 +272,11 @@
     },
     "XETAL_LIBRARIES_COMMIT": {
      "target": "X_eTaL-libraries",
-     "commit": "8bd438d21cce133ddcfced36b0e243b8377c7b8d",
+     "commit": "dc65b9e237218b3b5651161621481325fb40d57e",
      "lag": {
       "known": true,
-      "behind": 50,
-      "date": "2026-11-06"
+      "behind": 53,
+      "date": "2026-12-17"
      }
     },
     "XETAL_ML_COMMIT": {
@@ -284,7 +284,7 @@
      "commit": "c0327680e5d642a89a4066904f0ed6b4fb1a8ee0",
      "lag": {
       "known": true,
-      "behind": 241,
+      "behind": 243,
       "date": "2026-10-13"
      }
     }
@@ -323,7 +323,7 @@
      "commit": "c8b09e7aa79a8cf7b58fdd257e3568a559cba6d0",
      "lag": {
       "known": true,
-      "behind": 57,
+      "behind": 68,
       "date": "2026-12-11"
      }
     }
@@ -353,7 +353,7 @@
      "commit": "9766314f63350d678f34dedbbc87f7be229ed48f",
      "lag": {
       "known": true,
-      "behind": 7,
+      "behind": 10,
       "date": "2026-12-03"
      }
     },
@@ -371,7 +371,7 @@
      "commit": "71a1b81eec487b4ba393f7112020a108e2242d30",
      "lag": {
       "known": true,
-      "behind": 15,
+      "behind": 18,
       "date": "2026-12-12"
      }
     },
@@ -380,7 +380,7 @@
      "commit": "c8b09e7aa79a8cf7b58fdd257e3568a559cba6d0",
      "lag": {
       "known": true,
-      "behind": 57,
+      "behind": 68,
       "date": "2026-12-11"
      }
     }
@@ -413,7 +413,7 @@
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 250,
+      "behind": 261,
       "date": "2026-11-29"
      }
     },
@@ -431,7 +431,7 @@
      "commit": "69bb369835e66641531cdee34502faeb92e56dc7",
      "lag": {
       "known": true,
-      "behind": 197,
+      "behind": 200,
       "date": "2026-10-08"
      }
     }
@@ -454,14 +454,14 @@
    "about": "machine-learning libraries and demos",
    "gh": "softwarewrighter/X_eTaL-ML",
    "mirrored": true,
-   "head": "f218106 2026-12-16 chore: agentrail complete step 21 (arena-3d)",
+   "head": "fe64f28 2026-12-18 chore: agentrail complete step 22 (arena-custom)",
    "pins": {
     "XETAL_COMMIT": {
      "target": "X_eTaL",
      "commit": "b43a5346a1fa5f433c9c2943c5cf2e960109ecac",
      "lag": {
       "known": true,
-      "behind": 38,
+      "behind": 49,
       "date": "2026-12-12"
      }
     },
@@ -470,7 +470,7 @@
      "commit": "891e78ba1b3751ecc4dd08c7a2a075e2eb2f2091",
      "lag": {
       "known": true,
-      "behind": 19,
+      "behind": 22,
       "date": "2026-12-12"
      }
     }
@@ -486,12 +486,12 @@
    "saga": {
     "name": "muon-adamw-gated",
     "status": "active",
-    "current_step": 22,
-    "current_slug": "022-arena-custom",
+    "current_step": 23,
+    "current_slug": "023-activations-more",
     "steps": 27
    },
-   "changes": "2026-12-16",
-   "xtl_files": 192
+   "changes": "2026-12-18",
+   "xtl_files": 194
   },
   "X_eTaL-FBP": {
    "tier": "domain",
@@ -505,7 +505,7 @@
      "commit": "c7e812e5002c936f3cecdea1fa65dff772ea7119",
      "lag": {
       "known": true,
-      "behind": 39,
+      "behind": 42,
       "date": "2026-11-15"
      }
     },
@@ -514,7 +514,7 @@
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 250,
+      "behind": 261,
       "date": "2026-11-29"
      }
     }
@@ -544,7 +544,7 @@
      "commit": "bf9e200b6fc6785356e02f496086afaed29720e1",
      "lag": {
       "known": true,
-      "behind": 79,
+      "behind": 82,
       "date": "2026-11-05"
      }
     },
@@ -553,7 +553,7 @@
      "commit": "39f9ebe667686cbdb63e54f3d31808c77c6aa41b",
      "lag": {
       "known": true,
-      "behind": 97,
+      "behind": 99,
       "date": "2026-11-29"
      }
     }
@@ -585,7 +585,7 @@
      "commit": "3465af308b0794fd54768912b43efe53935292fe",
      "lag": {
       "known": true,
-      "behind": 66,
+      "behind": 69,
       "date": "2026-11-06"
      }
     },
@@ -594,7 +594,7 @@
      "commit": "39f9ebe667686cbdb63e54f3d31808c77c6aa41b",
      "lag": {
       "known": true,
-      "behind": 97,
+      "behind": 99,
       "date": "2026-11-29"
      }
     }
@@ -619,11 +619,11 @@
    "about": "demonstration programs",
    "gh": "softwarewrighter/X_eTaL-demos",
    "mirrored": true,
-   "head": "149e443 2026-12-17 saga: step 9 (xetal-bump-latest) complete",
+   "head": "9bf0ccf 2026-12-19 vendor: pin X_eTaL-libraries 4deb6ca",
    "pins": {
     "LIBRARIES_COMMIT": {
      "target": "X_eTaL-libraries",
-     "commit": "891cc1bab3c908f82e7f24f06269d43e2a57f21a",
+     "commit": "4deb6ca63865ad355ffa5eab4b2e6c61db7e5071",
      "lag": {
       "known": true,
       "behind": 0,
@@ -632,11 +632,11 @@
     },
     "XETAL_COMMIT": {
      "target": "X_eTaL",
-     "commit": "cb58b3dea6c5f51994a481161c6137242adab760",
+     "commit": "c8ed0ab5c1086c78e1117c20d10f3c112f486f61",
      "lag": {
       "known": true,
-      "behind": 4,
-      "date": "2026-12-17"
+      "behind": 0,
+      "date": "2026-12-19"
      }
     }
    },
@@ -647,9 +647,9 @@
    "saga": {
     "name": "tuples-retrofit",
     "status": "active",
-    "current_step": 9,
-    "current_slug": "009-xetal-bump-latest",
-    "steps": 9
+    "current_step": 10,
+    "current_slug": "010-trace-landed",
+    "steps": 10
    },
    "changes": null,
    "xtl_files": 27
@@ -666,7 +666,7 @@
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 250,
+      "behind": 261,
       "date": "2026-11-29"
      }
     }
@@ -689,14 +689,14 @@
    "about": "video production in X_eTaL",
    "gh": "softwarewrighter/X_eTaL-video",
    "mirrored": true,
-   "head": "ec5a413 2026-12-17 asks: needless-apply lint and last-axis reduce landed (X_eTaL 2c48b28b)",
+   "head": "0f08ac5 2026-12-18 chore: saga, al-17-tuples done, al-18-boxes begun",
    "pins": {
     "XETAL_COMMIT": {
      "target": "X_eTaL",
      "commit": "530594b88c04101a66b088994d31732aef6b76d4",
      "lag": {
       "known": true,
-      "behind": 7,
+      "behind": 18,
       "date": "2026-12-17"
      }
     }
@@ -707,12 +707,12 @@
    "saga": {
     "name": "al-05-idioms",
     "status": "active",
-    "current_step": 29,
-    "current_slug": "029-al-17-tuples",
-    "steps": 29
+    "current_step": 30,
+    "current_slug": "030-al-18-boxes",
+    "steps": 30
    },
-   "changes": "2026-12-17",
-   "xtl_files": 60
+   "changes": "2026-12-18",
+   "xtl_files": 73
   },
   "X_eTaL-microservices": {
    "tier": "app",
@@ -726,7 +726,7 @@
      "commit": "0e0787a1a090807da1a77f1c9f6d59fbbd154547",
      "lag": {
       "known": true,
-      "behind": 120,
+      "behind": 131,
       "date": "2026-12-05"
      }
     },
@@ -744,7 +744,7 @@
      "commit": "1973e9b22d913c883320b514c01279016e7fd435",
      "lag": {
       "known": true,
-      "behind": 34,
+      "behind": 37,
       "date": "2026-11-29"
      }
     }
@@ -770,14 +770,14 @@
    "about": "RSI study",
    "gh": "softwarewrighter/X_eTaL-RSI",
    "mirrored": true,
-   "head": "3b3f93d 2026-12-17 saga: complete compile step 6 (xetal-coding)",
+   "head": "595d50e 2026-12-17 saga: complete compile step 7 (grounded-lessons)",
    "pins": {
     "XETAL_COMMIT": {
      "target": "X_eTaL",
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 250,
+      "behind": 261,
       "date": "2026-11-29"
      }
     },
@@ -786,7 +786,7 @@
      "commit": "c7e812e5002c936f3cecdea1fa65dff772ea7119",
      "lag": {
       "known": true,
-      "behind": 39,
+      "behind": 42,
       "date": "2026-11-15"
      }
     }
@@ -797,9 +797,9 @@
    "saga": {
     "name": "compile",
     "status": "active",
-    "current_step": 7,
-    "current_slug": "007-page-report",
-    "steps": 7
+    "current_step": 8,
+    "current_slug": "008-page-report",
+    "steps": 8
    },
    "changes": "2026-12-17",
    "xtl_files": 61
@@ -816,7 +816,7 @@
      "commit": "1f4cb9d784da8c027864f0f1a831c75795c45a16",
      "lag": {
       "known": true,
-      "behind": 23,
+      "behind": 26,
       "date": "2026-12-06"
      }
     },
@@ -825,7 +825,7 @@
      "commit": "fb30f104de79bc8285ec4594c060383050a77e59",
      "lag": {
       "known": true,
-      "behind": 17,
+      "behind": 19,
       "date": "2026-12-11"
      }
     },
@@ -834,7 +834,7 @@
      "commit": "8e3dd8165b412972af7eb2ac165afcfda3892ea9",
      "lag": {
       "known": true,
-      "behind": 50,
+      "behind": 61,
       "date": "2026-12-11"
      }
     }
@@ -867,7 +867,7 @@
      "commit": "d9a78292dbd3f8a8d702a090aff0c86b2807ddc1",
      "lag": {
       "known": true,
-      "behind": 18,
+      "behind": 20,
       "date": "2026-12-12"
      }
     }
@@ -884,7 +884,7 @@
    "about": "weight-space learning: populations of trained networks as data (new 2026-12-13)",
    "gh": "softwarewrighter/X_eTaL-WSL",
    "mirrored": true,
-   "head": "e2f1b01 2026-12-17 chore: complete step 002-papers (the specification, twelve papers read at source)",
+   "head": "ef5c848 2026-12-17 chore: complete step 003-bench (the speed budget, measured)",
    "pins": {
     "EXTENSIONS_COMMIT": {
      "target": "X_eTaL-extensions",
@@ -900,7 +900,7 @@
      "commit": "c59b7384124c702b4e4a15ac272a989f3859aa6e",
      "lag": {
       "known": true,
-      "behind": 3,
+      "behind": 5,
       "date": "2026-12-15"
      }
     }
@@ -911,12 +911,12 @@
    "saga": {
     "name": "foundations",
     "status": "active",
-    "current_step": 3,
-    "current_slug": "003-bench",
+    "current_step": 4,
+    "current_slug": "004-mlp",
     "steps": 6
    },
    "changes": "2026-12-17",
-   "xtl_files": 4
+   "xtl_files": 11
   },
   "X_eTaL-circuits": {
    "tier": "app",
@@ -930,7 +930,7 @@
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 250,
+      "behind": 261,
       "date": "2026-11-29"
      }
     },
@@ -939,7 +939,7 @@
      "commit": "39f9ebe667686cbdb63e54f3d31808c77c6aa41b",
      "lag": {
       "known": true,
-      "behind": 97,
+      "behind": 99,
       "date": "2026-11-29"
      }
     }
@@ -966,7 +966,7 @@
      "commit": "1f4cb9d784da8c027864f0f1a831c75795c45a16",
      "lag": {
       "known": true,
-      "behind": 23,
+      "behind": 26,
       "date": "2026-12-06"
      }
     },
@@ -975,7 +975,7 @@
      "commit": "915a0756a8f73e6710aca4efad9ab521f8048178",
      "lag": {
       "known": true,
-      "behind": 91,
+      "behind": 102,
       "date": "2026-12-06"
      }
     }
@@ -1005,7 +1005,7 @@
      "commit": "d1ba8a22a06ebe1493bd0c4f636c7d540e200805",
      "lag": {
       "known": true,
-      "behind": 63,
+      "behind": 74,
       "date": "2026-12-08"
      }
     },
@@ -1023,7 +1023,7 @@
      "commit": "c7e812e5002c936f3cecdea1fa65dff772ea7119",
      "lag": {
       "known": true,
-      "behind": 39,
+      "behind": 42,
       "date": "2026-11-15"
      }
     },
@@ -1032,7 +1032,7 @@
      "commit": "b04bf347d605d8a960a7d7597374eebba4de653f",
      "lag": {
       "known": true,
-      "behind": 23,
+      "behind": 25,
       "date": "2026-12-11"
      }
     }
@@ -1082,7 +1082,7 @@
    "about": "an evolving game (sw-fun; not cloned on every machine)",
    "gh": "sw-fun/evolving-game",
    "mirrored": true,
-   "head": "a1e918e 2026-12-17 saga: maintenance 087 complete",
+   "head": "a427d9c 2026-12-17 saga: maintenance 088 complete",
    "pins": {
     "EXTENSIONS_COMMIT": {
      "target": "X_eTaL-extensions",
@@ -1107,7 +1107,7 @@
      "commit": "c7e812e5002c936f3cecdea1fa65dff772ea7119",
      "lag": {
       "known": true,
-      "behind": 39,
+      "behind": 42,
       "date": "2026-11-15"
      }
     },
@@ -1116,7 +1116,7 @@
      "commit": "8c49bd809ebeabd72658bf5a9091e5424c1e09e2",
      "lag": {
       "known": true,
-      "behind": 349,
+      "behind": 360,
       "date": "2026-11-15"
      }
     }
@@ -1136,7 +1136,7 @@
     "steps": 29
    },
    "changes": null,
-   "xtl_files": 114
+   "xtl_files": 117
   },
   "try-sculta": {
    "tier": "app",
@@ -1159,7 +1159,7 @@
      "commit": "98e174e67b081894fc0ab4e3ac3c97784750e352",
      "lag": {
       "known": true,
-      "behind": 24,
+      "behind": 27,
       "date": "2026-12-03"
      }
     },
@@ -1168,7 +1168,7 @@
      "commit": "711c32f2cdf2b265d8c09107acd64c90e8c1ef70",
      "lag": {
       "known": true,
-      "behind": 22,
+      "behind": 24,
       "date": "2026-11-30"
      }
     }
@@ -1266,7 +1266,7 @@
      "commit": "d284a8cb226a2681dc99adbf364c8444ad34c6a2",
      "lag": {
       "known": true,
-      "behind": 632,
+      "behind": 643,
       "date": "2026-10-08"
      }
     },
@@ -1275,7 +1275,7 @@
      "commit": "69bb369835e66641531cdee34502faeb92e56dc7",
      "lag": {
       "known": true,
-      "behind": 197,
+      "behind": 200,
       "date": "2026-10-08"
      }
     }
@@ -1692,6 +1692,21 @@
    "ask": "The type of a function giving a pair of functions on a boxed list was printed with `Never` where a type variable belongs: Lens' `a_t` ran, and its uses were checked, but its type read `Int -> (Box Never -> Never, Never -> Box Never -> Box Never)`",
    "needed_by": "Lens (`a_t`)",
    "workaround": "none needed",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL",
+   "file": "docs/xetal-asks.md",
+   "repo": "X_eTaL-libraries"
+  },
+  {
+   "id": "X26",
+   "status": "open",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "`.xtln` read and written in memory, not only in files: `text []X_READ example` (the value of an entry-free `.xtln` text, typed by the example as `[]X_GET` types it, with its checks and errors) and `[]X_SHOW value` (the canonical text `[]X_PUT` writes). With them a library converts JSON, TOML or YAML to a typed value through `.xtln` text, and the language's one typed reader does every check",
+   "needed_by": "the planned format library (JSON, TOML, YAML; serde's role)",
+   "workaround": "a scratch file: `text []N_PUT f` then `(f, \"e\") []X_GET example`, and `f []X_PUT (\"e\", v)` then `[]N_GET f`",
    "theme": "",
    "positional": false,
    "target": "X_eTaL",
@@ -2148,6 +2163,21 @@
    "ask": "`r_ank` over no cells gives a result without the cells' axes: `s_hape 1 'r_ev r_ank 0 2 r_eshape 1` is `0`, not `0 2`, though `r_ev` keeps a row's length; with no cell to apply the function to, its result's shape is not known, and nothing says so. So a function written with `r_ank` silently gives an empty batch of another rank. APL and BQN apply the function to a cell of fill elements to learn the shape; an error, or a note in the reference, would also do",
    "needed_by": "Neural (`s_oftmax`, `l_ogSoftmax`), Conv (`p_ad`, `f_lip` and what uses them)",
    "workaround": "these exports test for a tensor with no elements first and give the result its shape themselves (Saga 2 step 3, empty-axes)",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL",
+   "file": "docs/xetal-asks.md",
+   "repo": "X_eTaL-tensors"
+  },
+  {
+   "id": "T7",
+   "status": "open (found at d02110b)",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "X_eTaL's shape lint (`xetal-shape`, in `xetal lint`) carries shapes through Core from literals, `r_eshape` and `r_equireShape`, by the catalog's rules for built-ins; its only API is `shapes(&Program) -> Vec<Diagnostic>`, and its facts and rules are private. A library cannot give it rules for its own exports, so `(2 3 r_eshape 1) ct:m_atmul 4 5 r_eshape 1` is not found before the run, and a tool for library calls must infer again the shapes the lint already knows. Asked: (a) a way to give the lint a library's rules (a `shapes_with(program, rules)` taking rules for `Global` names, or a `## shape:` line on an export read by X_eTaL itself, as this repository's `libs/<Name>/shapes.txt` writes them), and (b) its facts exposed, each node's known shape and items (`facts(&Program) -> HashMap<NodeId, Fact>`)",
+   "needed_by": "Saga 2's analyzer (crates/shape-analyzer), all libraries",
+   "workaround": "the analyzer (Saga 2 steps 5 to 7) infers the shapes it needs itself and reports only library calls, leaving built-ins to `xetal lint`, so nothing is reported twice",
    "theme": "",
    "positional": false,
    "target": "X_eTaL",
@@ -2627,7 +2657,7 @@
   },
   {
    "id": "G14",
-   "status": "landed (X_eTaL, 2026-11-29; not in our pin yet)",
+   "status": "landed (X_eTaL 032e047c, 2026-11-29; in our pin since 6ce09a6, 2026-12-17; the workaround, a hand rename, is no longer needed)",
    "bucket": "landed",
    "flags": [],
    "kind": "bug",
@@ -5003,13 +5033,13 @@
   },
   {
    "id": "#13",
-   "status": "open",
-   "bucket": "blocked",
+   "status": "landed (X_eTaL D8: step 288, PR 231, and step 289, PR 232, which keeps a parenthesized argument's parentheses; `xetal_play::trace(src, seed, limit)`; verified at c8ed0ab5 by `shared/microscope/tests/trace.rs`)",
+   "bucket": "landed",
    "flags": [],
    "kind": "feature",
    "ask": "A per-operation evaluation trace (the planned stepping debugger) exposed through `xetal-play`",
    "needed_by": "the microscope shell (all pages)",
-   "workaround": "pages print chosen intermediate arrays with `r_avel`",
+   "workaround": "none needed now; pages still print chosen intermediate arrays with `r_avel` until a page is moved to the trace",
    "theme": "",
    "positional": true,
    "target": "X_eTaL",
@@ -5500,6 +5530,21 @@
   },
   {
    "id": "#1",
+   "status": "open",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "In-memory `.xtln`: read a value from text, and write a value as text, with the checks of `[]X_GET` and `[]X_PUT` (proposed as X26, 2026-12-17). Today they work only on files. Wanted: something like `text []X_READ example` (the value, with the example's type, or `error[xtln-type]` naming what differs) and `[]X_SHOW value` (the canonical `.xtln` text). Then JSON (or TOML, YAML) to a typed value is three steps with no second type checker: the demos/xtln converters read it into the node table, write it as `.xtln` text, and `[]X_READ` checks it, the way `serde_json::from_str::<Config>` works in Rust. A library cannot do this generically: a function that takes any type cannot see that type when it runs (`error[xtln-type]`). Example: `(\"host\", \"\"), (\"port\", 0)` as the example, the text `server := ((\"host\", \"h\"), (\"port\", 9))`",
+   "needed_by": "al-17-tuples (episode 21 names typed JSON as the next step, in its serde scene); a later JSON library in X_eTaL-libraries",
+   "workaround": "write the text to a file, then read it: `_ := r#\"server := ((\"host\", \"h\"), (\"port\", 9))\"# []N_PUT \"tmp.xtln\"` and `(\"tmp.xtln\", \"server\") []X_GET ((\"host\", \"\"), (\"port\", 0))` gives `((\"host\", \"h\"), (\"port\", 9))` (checked at 530594b8)",
+   "theme": "",
+   "positional": true,
+   "target": "X_eTaL",
+   "file": "docs/xetal-asks.md",
+   "repo": "X_eTaL-video"
+  },
+  {
+   "id": "#2",
    "status": "landed",
    "bucket": "landed",
    "flags": [],
@@ -5514,7 +5559,7 @@
    "repo": "X_eTaL-video"
   },
   {
-   "id": "#2",
+   "id": "#3",
    "status": "landed",
    "bucket": "landed",
    "flags": [],
@@ -5529,7 +5574,7 @@
    "repo": "X_eTaL-video"
   },
   {
-   "id": "#3",
+   "id": "#4",
    "status": "landed",
    "bucket": "landed",
    "flags": [],
@@ -5544,7 +5589,7 @@
    "repo": "X_eTaL-video"
   },
   {
-   "id": "#4",
+   "id": "#5",
    "status": "landed",
    "bucket": "landed",
    "flags": [],
@@ -5559,7 +5604,7 @@
    "repo": "X_eTaL-video"
   },
   {
-   "id": "#5",
+   "id": "#6",
    "status": "landed",
    "bucket": "landed",
    "flags": [],
@@ -5898,13 +5943,13 @@
   },
   {
    "id": "X1",
-   "status": "not yet taken; to be measured (Saga 1 step 3)",
+   "status": "not yet taken; measured (rec/bench, 2026-12-17)",
    "bucket": "blocked",
    "flags": [],
    "kind": "speed",
-   "ask": "X_eTaL Saga 22 (vector kernels; its ask M16): a kernel for `'+ '* i_nner` on Float matrices; this repository adds its numbers (training a zoo member) to the existing ask, not a new one",
+   "ask": "X_eTaL Saga 22 (vector kernels; its ask M16): a kernel for `'+ '* i_nner` on Float matrices; this repository adds its numbers (training a zoo member) to the existing ask, not a new one. Measured on the Arch machine (beast48, Xeon E5-2680 v3): 280 to 350 ns a multiply-add, flat across shapes (64-square to 1024-square, and the zoo member's 1000x2x20, 1000x20x20, 1000x20x2); one 522-weight MLP's 100 epochs 144.2e6 multiply-adds in 42.3 s; a 2,000-member zoo 23.5 h of CPU",
    "needed_by": "every training loop (Saga 1 step 5 on)",
-   "workaround": "small networks, one process a core (plan L3)",
+   "workaround": "small networks, one process a core (plan L3); the zoo is 74 min at -j 48",
    "theme": "",
    "positional": false,
    "target": "X_eTaL",
@@ -5913,11 +5958,11 @@
   },
   {
    "id": "E1",
-   "status": "not yet taken; to be measured",
+   "status": "not yet taken; measured (rec/bench, 2026-12-17)",
    "bucket": "blocked",
    "flags": [],
    "kind": "speed",
-   "ask": "X_eTaL-extensions Saga 20 (`tensors`): its kernels, and later a threaded matrix product, for training a weight autoencoder",
+   "ask": "X_eTaL-extensions Saga 20 (`tensors`): its kernels, and later a threaded matrix product, for training a weight autoencoder. The measured case for it: a Mini-Theta of 1M weights over 2,000 models is about 1e13 multiply-adds, 33 days at this machine's measured 300 ns a multiply-add; nothing interpreted closes that. What linalg already carries: a 512-square eigendecomposition and SVD in 1.48 s (Jacobi cannot finish 128-square in 600 s), so Sagas 4 and 6's factorizations are native already; the training loop is the remaining need",
    "needed_by": "Saga 6",
    "workaround": "Saga 5 decides with the user (plan L4)",
    "theme": "",
@@ -5947,7 +5992,7 @@
    "bucket": "blocked",
    "flags": [],
    "kind": "pin",
-   "ask": "X_eTaL-extensions moves `XETAL_COMMIT` to b43a5346 (2026-12-12, \"bits\") or later, so `xetal-x` -- the X_eTaL CLI at its pin -- has Bits (B34) and Byte (T12) as `bin/xetal` does; then one program can use them with `la:`",
+   "ask": "X_eTaL-extensions moves `XETAL_COMMIT` to b43a5346 (2026-12-12, \"bits\") or later, so `xetal-x` -- the X_eTaL CLI at its pin -- reaches Bits (B34) as `bin/xetal` does (Byte, T12, is past both pins for now); then one program can use them with `la:`",
    "needed_by": "TIES sign masks and packed weights beside `la:` (Saga 3 on)",
    "workaround": "programs run under `scripts/xtx` avoid Bits and Byte; nothing yet needs both (plan L5)",
    "theme": "",
@@ -6619,6 +6664,36 @@
    "repo": "evolving-game"
   },
   {
+   "id": "#17",
+   "status": "open",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "A `sculta` extension, as try-sculta asks it (its `docs/xetal-extensions-asks.md`, E1): `extensions/sculta`, built like `extensions/blender`, running the `sculta` program on a script a program wrote and giving back what it built (sound or not, sizes, the files), so the pieces' programs check their own solids. Asked by try-sculta already; this repository needs the same, no more",
+   "needed_by": "the pieces made with Sculta (plan D103)",
+   "workaround": "`scripts/assets` runs `sculta eval --strict --scene` on the scripts the programs write, as try-sculta's build does",
+   "theme": "",
+   "positional": true,
+   "target": "X_eTaL-extensions",
+   "file": "docs/xetal-extensions-asks.md",
+   "repo": "evolving-game"
+  },
+  {
+   "id": "#18",
+   "status": "open",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "Textures by a material's name: Sculta, which makes the pieces without clips (plan D103), writes no image from a script, only named materials with colors and UVs. Wanted: the board player lays a texture on every material of that name in the models it loads, made from a description the scene gives (`texture(name, kind, a, b, c, cells, rough)`, kind bricks, boards or grain, as `assets/Castle.xtl`'s `l:textures` describes the textures Blender bakes today), mapped through the model's UVs at a meter of the world to the texture's width",
+   "needed_by": "every piece made with Sculta",
+   "workaround": "to be written with step 089: the page lays them on itself, as little code as can be, named here",
+   "theme": "",
+   "positional": true,
+   "target": "X_eTaL-extensions",
+   "file": "docs/xetal-extensions-asks.md",
+   "repo": "evolving-game"
+  },
+  {
    "id": "#1",
    "status": "open",
    "bucket": "blocked",
@@ -6987,9 +7062,9 @@
   {
    "repo": "X_eTaL-demos",
    "id": "D8",
-   "state": "planned",
+   "state": "landed",
    "ask": "a per-operation evaluation trace through `xetal-play`",
-   "here": "a step of Saga 17, trace and explain"
+   "here": "step 288 (Saga 17's xetal-play part): `xetal_play::trace(src, seed, limit)` lists each operation of the program's own text (a built-in or a function applied) in the order it finishes, with its line, column, text, printed value and shape; a library's inner operations are left out; past the limit it stops listing and the run finishes"
   },
   {
    "repo": "X_eTaL-demos",

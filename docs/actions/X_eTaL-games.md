@@ -9,7 +9,7 @@ games. Head: c3df064 2026-12-03 build: pin Rust in rust-toolchain.toml; just war
 
 ## As an asker
 
-- **Re-pin X_eTaL** (`XETAL_COMMIT` is 250 commits behind, pinned 2026-11-29): unblocks #12; then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL** (`XETAL_COMMIT` is 261 commits behind, pinned 2026-11-29): unblocks #12; then re-run the gates and drop the workarounds.
   - breaking since your pin, step 237, 2026-12-01: **a name bound in a function is the function's own, a ! one too (M6)**. a function that changed a plain top-level `n!` (`n! := n! + x` in a lambda) now makes a local from its value and leaves the global unchanged: write the global `h:n!` everywhere (`xetal lint --fix FILE` does it: global-assigned-in-function). Retry counters in a `t_ry<` body or a `[]T_RAP` operand are such globals. Found before the change across the siblings: X_eTaL-FBP audit/a6-mutable-trace.xtl, renamed on its main (cdcdec5); no other sibling has one. A sibling moving its pin past this commit needs nothing else.
   - breaking since your pin, step 233, 2026-12-16: **a function name's underline goes on its first letter**. a function name underlined on a later letter (`u:ab_c`, a parameter `step_`) is error[bad-name], and the message gives the right spelling. Before moving the pin, run `xetal lint --fix FILE` with the xetal you are pinned to (2dd88be0 or later): it renames the name everywhere. The lint `underline-not-first` is gone from this version.
 - `#2` (X_eTaL): not in X_eTaL's ledger. Ask: A terminal pane a page can take (X_eTaL's G23, planned as its step 194: the pane moved out of `xetal-web` into a crate…

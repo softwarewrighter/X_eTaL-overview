@@ -7,11 +7,11 @@ Build a Reasoning Model (from Scratch) in X_eTaL; the X_eTaL work is on feat/xet
 
 ## As an asker
 
-- **Re-pin X_eTaL** (`XETAL_COMMIT` is 63 commits behind, pinned 2026-12-08): unblocks RX1; then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL** (`XETAL_COMMIT` is 74 commits behind, pinned 2026-12-08): unblocks RX1; then re-run the gates and drop the workarounds.
   - breaking since your pin, step 233, 2026-12-16: **a function name's underline goes on its first letter**. a function name underlined on a later letter (`u:ab_c`, a parameter `step_`) is error[bad-name], and the message gives the right spelling. Before moving the pin, run `xetal lint --fix FILE` with the xetal you are pinned to (2dd88be0 or later): it renames the name everywhere. The lint `underline-not-first` is gone from this version.
 - **Re-pin X_eTaL-data-structures** (`XETAL_DATA_STRUCTURES_COMMIT` is 6 commits behind, pinned 2026-12-05); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL-libraries** (`XETAL_LIBRARIES_COMMIT` is 39 commits behind, pinned 2026-11-15); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL-ML** (`XETAL_ML_COMMIT` is 23 commits behind, pinned 2026-12-11); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL-libraries** (`XETAL_LIBRARIES_COMMIT` is 42 commits behind, pinned 2026-11-15); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL-ML** (`XETAL_ML_COMMIT` is 25 commits behind, pinned 2026-12-11); then re-run the gates and drop the workarounds.
 - `RX1` (X_eTaL): landed upstream: re-pin, re-run gates, close the ask.
 - `RX2` (X_eTaL): not in X_eTaL's ledger. Ask: `xetal fmt` fully parenthesizes a long right-to-left chain, and past 64 levels its own output no longer parses (error[t…
 - `RX3` (X_eTaL): declined by your policy (P-SMALL): Rename, append, remove and exists are new file built-ins. Mark it declined; meet it by: A files extension in X_eTaL-extensions (Rust std::fs), with the atomic replace there.

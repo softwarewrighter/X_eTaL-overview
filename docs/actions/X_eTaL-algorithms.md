@@ -10,8 +10,8 @@ algorithm libraries over the data structures. Head: 846f907 2026-12-05 vendor: p
 ## As an asker
 
 - **Re-pin X_eTaL-data-structures** (`DATA_STRUCTURES_COMMIT` is 8 commits behind, pinned 2026-12-05); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL-libraries** (`LIBRARIES_COMMIT` is 24 commits behind, pinned 2026-12-03); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL** (`XETAL_COMMIT` is 116 commits behind, pinned 2026-12-05); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL-libraries** (`LIBRARIES_COMMIT` is 27 commits behind, pinned 2026-12-03); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL** (`XETAL_COMMIT` is 127 commits behind, pinned 2026-12-05); then re-run the gates and drop the workarounds.
   - breaking since your pin, step 233, 2026-12-16: **a function name's underline goes on its first letter**. a function name underlined on a later letter (`u:ab_c`, a parameter `step_`) is error[bad-name], and the message gives the right spelling. Before moving the pin, run `xetal lint --fix FILE` with the xetal you are pinned to (2dd88be0 or later): it renames the name everywhere. The lint `underline-not-first` is gone from this version.
 - `X2` (X_eTaL): not in X_eTaL's ledger. Ask: Self-calls in tail position in constant stack (a runtime change to how calls execute, no new syntax or type): a loop is…
 - `X3` (X_eTaL): upstream says new. Ask: A tuple pattern rebinds an immutable name: `x := 5` then `x := 6` is `error[rebind]`, but `a := 1` then `(a, c) := (3,…

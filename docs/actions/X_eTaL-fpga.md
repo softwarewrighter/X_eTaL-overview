@@ -9,11 +9,11 @@ FPGA targets (not cloned on every machine). Head: 4be77d8 2026-12-05 plan: X_eTa
 
 ## As an asker
 
-- **Re-pin X_eTaL** (`XETAL_COMMIT` is 250 commits behind, pinned 2026-11-29): unblocks F6, F11; then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL** (`XETAL_COMMIT` is 261 commits behind, pinned 2026-11-29): unblocks F6, F11; then re-run the gates and drop the workarounds.
   - breaking since your pin, step 237, 2026-12-01: **a name bound in a function is the function's own, a ! one too (M6)**. a function that changed a plain top-level `n!` (`n! := n! + x` in a lambda) now makes a local from its value and leaves the global unchanged: write the global `h:n!` everywhere (`xetal lint --fix FILE` does it: global-assigned-in-function). Retry counters in a `t_ry<` body or a `[]T_RAP` operand are such globals. Found before the change across the siblings: X_eTaL-FBP audit/a6-mutable-trace.xtl, renamed on its main (cdcdec5); no other sibling has one. A sibling moving its pin past this commit needs nothing else.
   - breaking since your pin, step 233, 2026-12-16: **a function name's underline goes on its first letter**. a function name underlined on a later letter (`u:ab_c`, a parameter `step_`) is error[bad-name], and the message gives the right spelling. Before moving the pin, run `xetal lint --fix FILE` with the xetal you are pinned to (2dd88be0 or later): it renames the name everywhere. The lint `underline-not-first` is gone from this version.
 - **Re-pin X_eTaL-extensions** (`XETAL_EXTENSIONS_COMMIT` is 269 commits behind, pinned 2026-10-15); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL-libraries** (`XETAL_LIBRARIES_COMMIT` is 197 commits behind, pinned 2026-10-08); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL-libraries** (`XETAL_LIBRARIES_COMMIT` is 200 commits behind, pinned 2026-10-08); then re-run the gates and drop the workarounds.
 - **Pin cycle: X_eTaL-extensions <-> X_eTaL-fpga <-> X_eTaL-gpu**: X_eTaL-extensions pins X_eTaL-fpga (`FPGA_COMMIT` = `8eeedf3d`); X_eTaL-extensions pins X_eTaL-gpu (`GPU_COMMIT` = `3910b5e2`); X_eTaL-fpga pins X_eTaL-extensions (`XETAL_EXTENSIONS_COMMIT` = `0917dfae`); X_eTaL-gpu pins X_eTaL-extensions (`XETAL_EXTENSIONS_COMMIT` = `ee082313`). A pin graph must be a DAG (decision D-PIN-CYCLE).
 - **Decided (D-PIN-CYCLE)**: Take X_eTaL-extensions' handover (the Blender extension's run of your Verilog under iverilog) once it asks (the user, D-PIN-CYCLE).
 - `F1` (X_eTaL): declined by your policy (P-SMALL): As X_eTaL-gpu's G1: the accelerator IR does not go in X_eTaL (D-ACCEL). Mark it declined; meet it by: The IR shared with X_eTaL-gpu, in an extension crate.

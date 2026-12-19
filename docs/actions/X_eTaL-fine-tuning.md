@@ -5,10 +5,12 @@
 
 fine-tuning studies on X_eTaL-ML. Head: 7148801 2026-12-10 chore: saga step dynamic-training closed out of order (stranded behind the mhc saga's close while reserved for FM13).
 
+**Stale**: no commit since 2026-12-10; this repository's place in the queue is on [the stale page](../stale.md).
+
 ## As an asker
 
-- **Re-pin X_eTaL-libraries** (`XETAL_LIBRARIES_COMMIT` is 79 commits behind, pinned 2026-11-05); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL-ML** (`XETAL_ML_COMMIT` is 97 commits behind, pinned 2026-11-29); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL-libraries** (`XETAL_LIBRARIES_COMMIT` is 82 commits behind, pinned 2026-11-05); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL-ML** (`XETAL_ML_COMMIT` is 99 commits behind, pinned 2026-11-29); then re-run the gates and drop the workarounds.
 - `docs/xetal-extensions-asks.md`: no asks table read; use the common format (docs/process.md) or delete the file if nothing is asked.
 
 ## Asked of X_eTaL-fine-tuning: 1 open
