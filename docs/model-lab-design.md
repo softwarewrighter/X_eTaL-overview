@@ -6,8 +6,10 @@ fine-tunes, repairs or edits it, and tests it (inference, reasoning,
 tool use). Batches of variants run one after another and are compared.
 Everything is X_eTaL running as WebAssembly. Rust only hosts the page.
 
-Status: a proposal (2026-12-22). Where it lives is decision
-D-MODEL-LAB-HOME (docs/decisions.md). Claims about papers marked
+Status: the draft of 2026-12-22, kept for the record. The user placed
+the lab in X_eTaL-ML (decision D-MODEL-LAB-HOME): its Saga 12, whose
+plan, X_eTaL-ML docs/model-lab-plan.md, supersedes this draft (no new
+pins, the arena as its start, mHC from ML's own HC). Claims about papers marked
 "(to read at source)" are from memory and must be checked against the
 paper before anything is built on them (X_eTaL-manifolds' rule G12).
 
@@ -172,7 +174,7 @@ it runs, and a sweep is designed rather than enumerated.
 A recipe is validated by an X_eTaL function, not by the page. It
 answers "runnable" or a list of reasons ("expert LoRA needs an MoE
 block; this recipe has none"), so the same rules hold in the CLI. The
-assembler UI greys out a choice the current recipe forbids and shows
+assembler UI grays out a choice the current recipe forbids and shows
 the reason, rather than hiding it.
 
 ### 4.3 Sweeps
@@ -275,7 +277,7 @@ with the user: they are larger than the lab.
   with their state (waiting, running, done, failed, skipped with a
   reason). One worker runs them in sequence, because X_eTaL runs one
   program at a time and the page stays responsive. The queue can be
-  paused, resumed, or cancelled, and survives a reload.
+  paused, resumed, or canceled, and survives a reload.
 - **The budget per run**: steps, or time, or both; a run that exceeds
   it stops and is marked.
 - **A result** is one `.xtln` record: the recipe and its hash, the pins

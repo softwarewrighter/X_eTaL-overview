@@ -199,7 +199,9 @@ recommendation = "B, in two steps (A first): it serves the demos now and is the 
 
 [[decision]]
 id = "D-MODEL-LAB-HOME"
-state = "open"
+state = "answered"
+answered = "2026-12-22"
+answer = """B, the user (2026-12-22: "Demo in X_eTaL-ML"). It is X_eTaL-ML's Saga 12 (model-lab, proposed), grown out of its arena; the plan is X_eTaL-ML docs/model-lab-plan.md. No pin is added: X_eTaL-manifolds and X_eTaL-fine-tuning pin X_eTaL-ML, so the lab uses ML's own HC for mHC and a memory block of its own, and cites the others."""
 priority = "P2"
 question = "Where does the Model Lab (docs/model-lab-design.md: assemble, tune, repair and test small models in the browser, batches compared) live?"
 raised_by = "the user (2026-12-22)"
