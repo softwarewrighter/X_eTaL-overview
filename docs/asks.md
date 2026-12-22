@@ -34,7 +34,7 @@ Verdicts: **approved by you**, **declined by you**, **declined by your policy** 
 | ⛔ declined |  | 2 | 16 |  | 18 | 36 |
 | all | 8 | 2 | 16 | 2 | 347 | 375 |
 
-## Your call (2 asks, 6 open decisions)
+## Your call (2 asks, 7 open decisions)
 
 Asks that wait for your verdict, and the open questions in [decisions.md](decisions.md):
 
@@ -51,6 +51,7 @@ Asks that wait for your verdict, and the open questions in [decisions.md](decisi
 | [D-ONE-XETAL](decisions.md#d-one-xetal) | P1 | Should every sibling be required to sit on one X_eTaL commit (a family-wide pin train), or may pins drift? | repositories that combine two siblings pinned at different X_eTaL commits |
 | [D-FLOAT-SCAN](decisions.md#d-float-scan) | P2 | May a scan of Floats with a built-in operand run in one pass (linear), when its rounding then differs from the definition's? | long Float scans (64 by 4096 took 14.5 s); the last open speed ask of X_eTaL-de… |
 | [D-HOST-BINDINGS](decisions.md#d-host-bindings) | P2 | The API for binding host arrays into an xetal-play run and reading results back without text (X_eTaL's Saga 23 starts with this decision). | every live page that keeps state between frames writes it as literal matrices a… |
+| [D-MODEL-LAB-HOME](decisions.md#d-model-lab-home) | P2 | Where does the Model Lab (docs/model-lab-design.md: assemble, tune, repair and test small models in the browser, batches compared) live? | every step of the Model Lab design |
 
 ## Approved by you (8)
 

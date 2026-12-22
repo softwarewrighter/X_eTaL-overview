@@ -196,3 +196,15 @@ blocks = "every live page that keeps state between frames writes it as literal m
 context = "Pages pass state in as program text and read it back from printed r_avel lines. Saga 23 plans host bindings and a session object reusing the REPL's, starting with decisions with the user. No language change: a Rust API around the evaluator."
 options = ["A: a plain host value (shape plus Int, Float, Bool or Char items) bound to top-level names before a run, and named results read after it.", "B: A plus a session kept between runs (the REPL's), so a page steps a state without re-running the program.", "C: wait for the native-package work (E1) and design both at once, as Saga 23 plans."]
 recommendation = "B, in two steps (A first): it serves the demos now and is the session F10, M5 and G5 ask for."
+
+[[decision]]
+id = "D-MODEL-LAB-HOME"
+state = "open"
+priority = "P2"
+question = "Where does the Model Lab (docs/model-lab-design.md: assemble, tune, repair and test small models in the browser, batches compared) live?"
+raised_by = "the user (2026-12-22)"
+raised_in = "docs/model-lab-design.md"
+blocks = "every step of the Model Lab design"
+context = "The lab composes blocks from X_eTaL-ML (layers, MoE, HC, Optim, LoRA, Net), X_eTaL-manifolds (Mixing), X_eTaL-RSI (Memory) and X_eTaL-libraries, and adds a harness for reasoning and tool use. Nothing may depend on it, so a cycle is impossible wherever it goes. Its new blocks and the assembler are asks to X_eTaL-ML in every option."
+options = ["A: a new repository (X_eTaL-model-lab) pinning X_eTaL-ML, X_eTaL-manifolds, X_eTaL-RSI and X_eTaL-libraries; it composes, as X_eTaL-fine-tuning does.", "B: a demo in X_eTaL-ML, beside moe-finetune and net-macro; no new pins, but ML's gallery grows an app much larger than its demos, and RSI and manifolds would become ML's dependencies.", "C: X_eTaL-fine-tuning, whose rule 3 (compose, define nothing) and teaching shell fit; but inference, agents and memory go beyond fine-tuning."]
+recommendation = "A: the lab depends on four repositories and should not make any of them depend on the others; the harness (a Rust agent, an Emacs package) is decided separately."

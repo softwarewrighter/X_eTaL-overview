@@ -5,7 +5,7 @@
 
 Questions the agents cannot settle themselves: a language choice, a policy, a scope call. Each says who raised it, the context, the options and a recommendation. Answer by editing `data/decisions.toml` (state, answer, date) or tell an agent the answer; the agent records it there and in the repository it governs (for the language: X_eTaL's docs/lang-choices.md).
 
-## Open (6)
+## Open (7)
 
 | Id | Priority | Question | Raised by | Blocks |
 | -- | -------- | -------- | --------- | ------ |
@@ -15,6 +15,7 @@ Questions the agents cannot settle themselves: a language choice, a policy, a sc
 | [D-ONE-XETAL](#d-one-xetal) | P1 | Should every sibling be required to sit on one X_eTaL commit (a family-wide pin train), or may pins drift? | evolving-game (#1 to X_eTaL-graphics: 'One X_eTaL', its rule D11) | repositories that combine two siblings pinned at different X_eTaL commits |
 | [D-FLOAT-SCAN](#d-float-scan) | P2 | May a scan of Floats with a built-in operand run in one pass (linear), when its rounding then differs from the definition's? | X_eTaL-demos (#5; X_eTaL's ledger D15) | long Float scans (64 by 4096 took 14.5 s); the last open speed ask of X_eTaL-demos with a bounded fix |
 | [D-HOST-BINDINGS](#d-host-bindings) | P2 | The API for binding host arrays into an xetal-play run and reading results back without text (X_eTaL's Saga 23 starts with this decision). | X_eTaL-demos (#8; ledger D3), X_eTaL-fpga (F10), X_eTaL-ML (M5), X_eTaL-gpu (G5), X_eTaL-extensions (E1) | every live page that keeps state between frames writes it as literal matrices and parses printed lines |
+| [D-MODEL-LAB-HOME](#d-model-lab-home) | P2 | Where does the Model Lab (docs/model-lab-design.md: assemble, tune, repair and test small models in the browser, batches compared) live? | the user (2026-12-22) | every step of the Model Lab design |
 
 ## Answered (6)
 
@@ -230,3 +231,19 @@ Options:
 - C: wait for the native-package work (E1) and design both at once, as Saga 23 plans.
 
 Recommendation: B, in two steps (A first): it serves the demos now and is the session F10, M5 and G5 ask for.
+
+### D-MODEL-LAB-HOME
+
+**Where does the Model Lab (docs/model-lab-design.md: assemble, tune, repair and test small models in the browser, batches compared) live?**
+
+State: open · priority P2 · raised by the user (2026-12-22) (docs/model-lab-design.md) · blocks: every step of the Model Lab design
+
+Context: The lab composes blocks from X_eTaL-ML (layers, MoE, HC, Optim, LoRA, Net), X_eTaL-manifolds (Mixing), X_eTaL-RSI (Memory) and X_eTaL-libraries, and adds a harness for reasoning and tool use. Nothing may depend on it, so a cycle is impossible wherever it goes. Its new blocks and the assembler are asks to X_eTaL-ML in every option.
+
+Options:
+
+- A: a new repository (X_eTaL-model-lab) pinning X_eTaL-ML, X_eTaL-manifolds, X_eTaL-RSI and X_eTaL-libraries; it composes, as X_eTaL-fine-tuning does.
+- B: a demo in X_eTaL-ML, beside moe-finetune and net-macro; no new pins, but ML's gallery grows an app much larger than its demos, and RSI and manifolds would become ML's dependencies.
+- C: X_eTaL-fine-tuning, whose rule 3 (compose, define nothing) and teaching shell fit; but inference, agents and memory go beyond fine-tuning.
+
+Recommendation: A: the lab depends on four repositories and should not make any of them depend on the others; the harness (a Rust agent, an Emacs package) is decided separately.
