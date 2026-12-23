@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1776 806" width="1776" height="806" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">
+<defs><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#777"/></marker><marker id="arrR" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c62828"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="30" font-size="15" font-weight="600">The X_eTaL family: who pins whom</text>
+<text x="24" y="48" fill="#666">Read 2026-12-23T18:55:56Z. An arrow points at what a repository pins; an edge implied by a longer path is left out.</text>
+<path d="M403,294 C403,326 694,326 694,358" fill="none" stroke="#aaa" stroke-width="1" stroke-dasharray="2 3"><title>X_eTaL-ML asks X_eTaL-fine-tuning (no pin)</title></path>
+<path d="M403,294 C403,375 694,375 694,456" fill="none" stroke="#aaa" stroke-width="1" stroke-dasharray="2 3"><title>X_eTaL-ML asks X_eTaL-gpu (no pin)</title></path>
+<path d="M403,294 C403,326 888,326 888,358" fill="none" stroke="#aaa" stroke-width="1" stroke-dasharray="2 3"><title>X_eTaL-ML asks X_eTaL-manifolds (no pin)</title></path>
+<path d="M500,392 C500,375 1664,375 1664,358" fill="none" stroke="#aaa" stroke-width="1" stroke-dasharray="2 3"><title>X_eTaL-circuits asks X_eTaL-extensions (no pin)</title></path>
+<path d="M500,392 C500,424 694,424 694,456" fill="none" stroke="#aaa" stroke-width="1" stroke-dasharray="2 3"><title>X_eTaL-circuits asks X_eTaL-gpu (no pin)</title></path>
+<path d="M791,294 C791,326 1276,326 1276,358" fill="none" stroke="#aaa" stroke-width="1" stroke-dasharray="2 3"><title>X_eTaL-data-structures asks X_eTaL-algorithms (no pin)</title></path>
+<path d="M888,392 C888,375 694,375 694,358" fill="none" stroke="#aaa" stroke-width="1" stroke-dasharray="2 3"><title>X_eTaL-manifolds asks X_eTaL-fine-tuning (no pin)</title></path>
+<path d="M112,392 C112,375 1664,375 1664,358" fill="none" stroke="#aaa" stroke-width="1" stroke-dasharray="2 3"><title>X_eTaL-microservices asks X_eTaL-extensions (no pin)</title></path>
+<path d="M306,490 C306,473 1276,473 1276,456" fill="none" stroke="#aaa" stroke-width="1" stroke-dasharray="2 3"><title>evolving-game asks X_eTaL-graphics (no pin)</title></path>
+<path d="M1082,392 C1082,375 1664,375 1664,358" fill="none" stroke="#aaa" stroke-width="1" stroke-dasharray="2 3"><title>reasoning-from-scratch asks X_eTaL-extensions (no pin)</title></path>
+<path d="M888,490 C888,473 1276,473 1276,456" fill="none" stroke="#aaa" stroke-width="1" stroke-dasharray="2 3"><title>try-3D-modelling-engines asks X_eTaL-graphics (no pin)</title></path>
+<line x1="24" y1="662" x2="1752" y2="662" stroke="#ccc"/><text x="24" y="678" fill="#666">No pin file: repositories that hold X_eTaL code but pin no X_eTaL commit (not placed by pins)</text>
+<path d="M209,260 C209,228 888,228 888,196" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-FBP pins X_eTaL-libraries at c7e812e5, 42 commits behind</title></path>
+<path d="M403,260 C403,228 888,228 888,196" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-ML pins X_eTaL-libraries at 891e78ba, 22 commits behind</title></path>
+<path d="M1470,358 C1470,326 1373,326 1373,294" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-RET pins X_eTaL-tensors at fb30f104, 27 commits behind</title></path>
+<path d="M597,260 C597,228 888,228 888,196" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-RSI pins X_eTaL-libraries at c7e812e5, 42 commits behind</title></path>
+<path d="M500,456 C500,375 403,375 403,294" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-WSL pins X_eTaL-ML at c59b7384, 18 commits behind</title></path>
+<path d="M500,456 C500,424 1664,424 1664,392" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-WSL pins X_eTaL-extensions at 873dedaa, 0 commits behind</title></path>
+<path d="M306,358 C306,326 403,326 403,294" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-WSP pins X_eTaL-ML at d9a78292, 33 commits behind</title></path>
+<path d="M1276,358 C1276,326 791,326 791,294" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-algorithms pins X_eTaL-data-structures at a71bd796, 8 commits behind</title></path>
+<path d="M500,358 C500,326 403,326 403,294" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-circuits pins X_eTaL-ML at 39f9ebe6, 112 commits behind</title></path>
+<path d="M791,260 C791,228 888,228 888,196" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-data-structures pins X_eTaL-libraries at ce4d2084, 19 commits behind</title></path>
+<path d="M985,260 C985,228 888,228 888,196" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-demos pins X_eTaL-libraries at 4deb6ca6, 0 commits behind</title></path>
+<path d="M1664,358 C1664,326 1567,326 1567,294" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-extensions pins hex1000 at b7148fea, 0 commits behind</title></path>
+<path d="M694,358 C694,326 403,326 403,294" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-fine-tuning pins X_eTaL-ML at 39f9ebe6, 112 commits behind</title></path>
+<path d="M1082,456 C1082,424 1664,424 1664,392" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-fpga pins X_eTaL-extensions at 0917dfae, 269 commits behind</title></path>
+<path d="M694,162 C694,130 888,130 888,98" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-games pins X_eTaL at c8ed0ab5, 28 commits behind</title></path>
+<path d="M694,456 C694,375 403,375 403,294" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-gpu pins X_eTaL-ML at c0327680, 256 commits behind</title></path>
+<path d="M694,456 C694,424 1664,424 1664,392" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-gpu pins X_eTaL-extensions at ee082313, 273 commits behind</title></path>
+<path d="M1276,456 C1276,424 1664,424 1664,392" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-graphics pins X_eTaL-extensions at a94d3824, 8 commits behind</title></path>
+<path d="M1179,260 C1179,228 888,228 888,196" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-idiom-finder pins X_eTaL-libraries at 1f4cb9d7, 26 commits behind</title></path>
+<path d="M888,162 C888,130 888,130 888,98" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-libraries pins X_eTaL at 13d763f2, 52 commits behind</title></path>
+<path d="M888,358 C888,326 403,326 403,294" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-manifolds pins X_eTaL-ML at 39f9ebe6, 112 commits behind</title></path>
+<path d="M112,358 C112,326 209,326 209,294" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-microservices pins X_eTaL-FBP at a0ab7ab9, 14 commits behind</title></path>
+<path d="M888,554 C888,522 694,522 694,490" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-shaders pins X_eTaL-gpu at 9766314f, 10 commits behind</title></path>
+<path d="M888,554 C888,522 1276,522 1276,490" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-shaders pins X_eTaL-graphics at e6f67025, 5 commits behind</title></path>
+<path d="M1373,260 C1373,228 888,228 888,196" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-tensors pins X_eTaL-libraries at c7e812e5, 42 commits behind</title></path>
+<path d="M1082,162 C1082,130 888,130 888,98" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>X_eTaL-video pins X_eTaL at 530594b8, 46 commits behind</title></path>
+<path d="M1470,456 C1470,424 1664,424 1664,392" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>console-3D pins X_eTaL-extensions at 0f93e069, 260 commits behind</title></path>
+<path d="M306,456 C306,424 1664,424 1664,392" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>evolving-game pins X_eTaL-extensions at b7f82eee, 176 commits behind</title></path>
+<path d="M306,456 C306,326 694,326 694,196" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>evolving-game pins X_eTaL-games at 8f5b9d39, 13 commits behind</title></path>
+<path d="M1567,260 C1567,228 888,228 888,196" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>hex1000 pins X_eTaL-libraries at 69bb3698, 200 commits behind</title></path>
+<path d="M1082,358 C1082,326 403,326 403,294" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>reasoning-from-scratch pins X_eTaL-ML at b04bf347, 38 commits behind</title></path>
+<path d="M1082,358 C1082,326 791,326 791,294" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>reasoning-from-scratch pins X_eTaL-data-structures at fe4e9463, 6 commits behind</title></path>
+<path d="M888,456 C888,424 1664,424 1664,392" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>try-3D-modelling-engines pins X_eTaL-extensions at 4d063029, 2 commits behind</title></path>
+<path d="M888,456 C888,375 1373,375 1373,294" fill="none" stroke="#777" stroke-width="1.3" marker-end="url(#arr)"><title>try-3D-modelling-engines pins X_eTaL-tensors at 711c32f2, 32 commits behind</title></path>
+<path d="M1664,392 C1664,424 1082,424 1082,456" fill="none" stroke="#c62828" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrR)"><title>X_eTaL-extensions pins X_eTaL-fpga: to drop (D-PIN-CYCLE)</title></path>
+<path d="M1664,392 C1664,424 694,424 694,456" fill="none" stroke="#c62828" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrR)"><title>X_eTaL-extensions pins X_eTaL-gpu: to drop (D-PIN-CYCLE)</title></path>
+<a href="https://github.com/softwarewrighter/X_eTaL" target="_blank"><title>X_eTaL: the language: lexer, parser, types, evaluator, CLI, live demo; keeps the inbound asks ledger docs/asks.toml
+306f1648 2026-12-22 Merge pull request #242 from softwarewrighter/pr/complete-rank-session</title><rect x="800" y="64" width="176" height="34" rx="6" fill="#fde2a8" stroke="#888" stroke-width="1"/><text x="888" y="85" text-anchor="middle" font-weight="700">X_eTaL</text></a>
+<a href="https://github.com/softwarewrighter/X_eTaL-games" target="_blank"><title>X_eTaL-games: games
+2b15d91 2026-12-19 saga: step 47 (xetal-bump-latest) complete</title><rect x="606" y="162" width="176" height="34" rx="6" fill="#eeeeec" stroke="#888" stroke-width="1"/><text x="694" y="183" text-anchor="middle" font-weight="500">X_eTaL-games</text></a>
+<a href="https://github.com/softwarewrighter/X_eTaL-libraries" target="_blank"><title>X_eTaL-libraries: general libraries (Strings, Format, Random, Bits, Matrix, Equations, ...)
+4deb6ca 2026-12-17 docs: ask X26, .xtln read and written in memory</title><rect x="800" y="162" width="176" height="34" rx="6" fill="#dcd0f5" stroke="#888" stroke-width="1"/><text x="888" y="183" text-anchor="middle" font-weight="500">X_eTaL-libraries</text></a>
+<a href="https://github.com/softwarewrighter/X_eTaL-video" target="_blank"><title>X_eTaL-video: video production in X_eTaL
+db3a816 2026-12-23 lesson: sl-04-loops linked to its YouTube video (WGztEMcdhZ4)</title><rect x="994" y="162" width="176" height="34" rx="6" fill="#eeeeec" stroke="#888" stroke-width="1"/><text x="1082" y="183" text-anchor="middle" font-weight="500">X_eTaL-video</text></a>
+<a href="https://github.com/softwarewrighter/X_eTaL-FBP" target="_blank"><title>X_eTaL-FBP: flow-based programming
+62795a7 2026-12-06 chore: complete Saga 2 step 5 (records); ledger names 7f4d1cd</title><rect x="121" y="260" width="176" height="34" rx="6" fill="#cdeccd" stroke="#888" stroke-width="1"/><text x="209" y="281" text-anchor="middle" font-weight="500">X_eTaL-FBP</text></a>
+<a href="https://github.com/softwarewrighter/X_eTaL-ML" target="_blank"><title>X_eTaL-ML: machine-learning libraries and demos
+ef990cd 2026-12-22 chore: agentrail close step 34 (activations-more)</title><rect x="315" y="260" width="176" height="34" rx="6" fill="#cdeccd" stroke="#888" stroke-width="1"/><text x="403" y="281" text-anchor="middle" font-weight="500">X_eTaL-ML</text></a>
+<a href="https://github.com/softwarewrighter/X_eTaL-RSI" target="_blank"><title>X_eTaL-RSI: RSI study
+4c761b0 2026-12-19 saga: complete compile step 8 (page and report); Saga 7 done</title><rect x="509" y="260" width="176" height="34" rx="6" fill="#eeeeec" stroke="#888" stroke-width="1"/><text x="597" y="281" text-anchor="middle" font-weight="500">X_eTaL-RSI</text></a>
+<a href="https://github.com/softwarewrighter/X_eTaL-data-structures" target="_blank"><title>X_eTaL-data-structures: data-structure libraries
+d3e88b1 2026-12-13 saga: complete core step 3 (xl1-landed)</title><rect x="703" y="260" width="176" height="34" rx="6" fill="#dcd0f5" stroke="#888" stroke-width="1"/><text x="791" y="281" text-anchor="middle" font-weight="500">X_eTaL-data-structures</text></a>
+<a href="https://github.com/softwarewrighter/X_eTaL-demos" target="_blank"><title>X_eTaL-demos: demonstration programs
+9bf0ccf 2026-12-19 vendor: pin X_eTaL-libraries 4deb6ca</title><rect x="897" y="260" width="176" height="34" rx="6" fill="#eeeeec" stroke="#888" stroke-width="1"/><text x="985" y="281" text-anchor="middle" font-weight="500">X_eTaL-demos</text></a>
+<a href="https://github.com/softwarewrighter/X_eTaL-idiom-finder" target="_blank"><title>X_eTaL-idiom-finder: idiom mining over the family&#x27;s code
+a7af614 2026-12-07 step site: complete; publish begun</title><rect x="1091" y="260" width="176" height="34" rx="6" fill="#eeeeec" stroke="#888" stroke-width="1"/><text x="1179" y="281" text-anchor="middle" font-weight="500">X_eTaL-idiom-finder</text></a>
+<a href="https://github.com/softwarewrighter/X_eTaL-tensors" target="_blank"><title>X_eTaL-tensors: tensor libraries and notebooks
+11abf4b 2026-12-22 chore: complete Saga 2 step 8 (inspector)</title><rect x="1285" y="260" width="176" height="34" rx="6" fill="#dcd0f5" stroke="#888" stroke-width="1"/><text x="1373" y="281" text-anchor="middle" font-weight="500">X_eTaL-tensors</text></a>
+<a href="https://github.com/hardwarewrighter/hex1000" target="_blank"><title>hex1000: hex1000 hardware (some .xtl; pinned by X_eTaL-extensions)
+b7148fe 2026-10-19 Fix Nano 1K keypad output-enable polarity and record physical arithmetic</title><rect x="1479" y="260" width="176" height="34" rx="6" fill="#eeeeec" stroke="#888" stroke-width="1"/><text x="1567" y="273" text-anchor="middle" font-size="10" fill="#555">hardwarewrighter/</text><text x="1567" y="287" text-anchor="middle" font-weight="500">hex1000</text></a>
+<a href="https://github.com/softwarewrighter/X_eTaL-microservices" target="_blank"><title>X_eTaL-microservices: microservices on FBP
+4f95443 2026-12-07 chore: saga step studio-grid complete; site/dist ignored</title><rect x="24" y="358" width="176" height="34" rx="6" fill="#eeeeec" stroke="#888" stroke-width="1"/><text x="112" y="379" text-anchor="middle" font-weight="500">X_eTaL-microservices</text></a>
+<a href="https://github.com/softwarewrighter/X_eTaL-WSP" target="_blank"><title>X_eTaL-WSP: WSP study (on X_eTaL-ML)
+199f7cb 2026-12-15 chore: complete and archive Saga 1 (repair)</title><rect x="218" y="358" width="176" height="34" rx="6" fill="#eeeeec" stroke="#888" stroke-width="1"/><text x="306" y="379" text-anchor="middle" font-weight="500">X_eTaL-WSP</text></a>
+<a href="https://github.com/softwarewrighter/X_eTaL-circuits" target="_blank"><title>X_eTaL-circuits: circuit (interpretability) studies
+2136d3a 2026-12-04 chore: archive Saga 3 (circuit-discovery)</title><rect x="412" y="358" width="176" height="34" rx="6" fill="#eeeeec" stroke="#888" stroke-width="1"/><text x="500" y="379" text-anchor="middle" font-weight="500">X_eTaL-circuits</text></a>
+<a href="https://github.com/softwarewrighter/X_eTaL-fine-tuning" target="_blank"><title>X_eTaL-fine-tuning: fine-tuning studies on X_eTaL-ML
+7148801 2026-12-10 chore: saga step dynamic-training closed out of order (stranded behind the mhc saga&#x27;s close while reserved for FM13)</title><rect x="606" y="358" width="176" height="34" rx="6" fill="#cdeccd" stroke="#888" stroke-width="1"/><text x="694" y="379" text-anchor="middle" font-weight="500">X_eTaL-fine-tuning</text></a>
+<a href="https://github.com/softwarewrighter/X_eTaL-manifolds" target="_blank"><title>X_eTaL-manifolds: manifold studies on X_eTaL-ML
+f373315 2026-12-13 chore: saga topology-and-subspaces archived; saga adaptive-geometry created, its planning step first</title><rect x="800" y="358" width="176" height="34" rx="6" fill="#cdeccd" stroke="#888" stroke-width="1"/><text x="888" y="379" text-anchor="middle" font-weight="500">X_eTaL-manifolds</text></a>
+<a href="https://github.com/sw-ml-study/reasoning-from-scratch" target="_blank"><title>reasoning-from-scratch: Build a Reasoning Model (from Scratch) in X_eTaL; the X_eTaL work is on feat/xetal, not main
+06cae43 2026-12-19 step xetal-bpe: record completion metadata</title><rect x="994" y="358" width="176" height="34" rx="6" fill="#eeeeec" stroke="#888" stroke-width="1"/><text x="1082" y="371" text-anchor="middle" font-size="10" fill="#555">sw-ml-study/</text><text x="1082" y="385" text-anchor="middle" font-weight="500">reasoning-from-scratch</text></a>
+<a href="https://github.com/softwarewrighter/X_eTaL-algorithms" target="_blank"><title>X_eTaL-algorithms: algorithm libraries over the data structures
+846f907 2026-12-05 vendor: pin X_eTaL-data-structures at a71bd79 (from 9ebb068)</title><rect x="1188" y="358" width="176" height="34" rx="6" fill="#dcd0f5" stroke="#888" stroke-width="1"/><text x="1276" y="379" text-anchor="middle" font-weight="500">X_eTaL-algorithms</text></a>
+<a href="https://github.com/softwarewrighter/X_eTaL-RET" target="_blank"><title>X_eTaL-RET: RET study (on tensors)
+fbf948c 2026-12-15 chore: complete Saga 7 step 8 (supervision-scale)</title><rect x="1382" y="358" width="176" height="34" rx="6" fill="#eeeeec" stroke="#888" stroke-width="1"/><text x="1470" y="379" text-anchor="middle" font-weight="500">X_eTaL-RET</text></a>
+<a href="https://github.com/softwarewrighter/X_eTaL-extensions" target="_blank"><title>X_eTaL-extensions: Rust extensions (web, values, array files, boards, ...); queues inbound work under .agentrail-queue/
+873dedaa 2026-12-13 plan: step 050 covers Linux machines and the web VM</title><rect x="1576" y="358" width="176" height="34" rx="6" fill="#cfe0fb" stroke="#c62828" stroke-width="1"/><text x="1664" y="379" text-anchor="middle" font-weight="500">X_eTaL-extensions</text></a>
+<a href="https://github.com/sw-fun/evolving-game" target="_blank"><title>evolving-game: an evolving game (sw-fun; not cloned on every machine)
+a427d9c 2026-12-17 saga: maintenance 088 complete</title><rect x="218" y="456" width="176" height="34" rx="6" fill="#eeeeec" stroke="#888" stroke-width="1"/><text x="306" y="469" text-anchor="middle" font-size="10" fill="#555">sw-fun/</text><text x="306" y="483" text-anchor="middle" font-weight="500">evolving-game</text></a>
+<a href="https://github.com/softwarewrighter/X_eTaL-WSL" target="_blank"><title>X_eTaL-WSL: weight-space learning: populations of trained networks as data (new 2026-12-13)
+3249725 2026-12-23 chore: complete step 005-zoo (the model zoo, recorded)</title><rect x="412" y="456" width="176" height="34" rx="6" fill="#eeeeec" stroke="#888" stroke-width="1"/><text x="500" y="477" text-anchor="middle" font-weight="500">X_eTaL-WSL</text></a>
+<a href="https://github.com/softwarewrighter/X_eTaL-gpu" target="_blank"><title>X_eTaL-gpu: GPU acceleration
+2b2ab94 2026-12-17 chore: close step 071-xetal-pin-names</title><rect x="606" y="456" width="176" height="34" rx="6" fill="#cfe0fb" stroke="#c62828" stroke-width="1"/><text x="694" y="477" text-anchor="middle" font-weight="500">X_eTaL-gpu</text></a>
+<a href="https://github.com/softwarewrighter/try-3D-modelling-engines" target="_blank"><title>try-3D-modelling-engines: Sculta (formerly Forma) experiments on X_eTaL-graphics; try-forma until 2026-12-15, try-sculta until 2026-12-22
+e06780c 2026-12-22 step bob-page: complete</title><rect x="800" y="456" width="176" height="34" rx="6" fill="#eeeeec" stroke="#888" stroke-width="1"/><text x="888" y="477" text-anchor="middle" font-weight="500">try-3D-modelling-engines</text></a>
+<a href="https://github.com/hardwarewrighter/X_eTaL-fpga" target="_blank"><title>X_eTaL-fpga: FPGA targets (not cloned on every machine)
+4be77d8 2026-12-05 plan: X_eTaL-ML answered Saga 7&#x27;s five needs (its 921824b)</title><rect x="994" y="456" width="176" height="34" rx="6" fill="#cfe0fb" stroke="#c62828" stroke-width="1"/><text x="1082" y="469" text-anchor="middle" font-size="10" fill="#555">hardwarewrighter/</text><text x="1082" y="483" text-anchor="middle" font-weight="500">X_eTaL-fpga</text></a>
+<a href="https://github.com/softwarewrighter/X_eTaL-graphics" target="_blank"><title>X_eTaL-graphics: graphics host and operations
+82bd851 2026-12-17 chore: agentrail: Saga 5 step 12 (skinning) complete</title><rect x="1188" y="456" width="176" height="34" rx="6" fill="#cfe0fb" stroke="#888" stroke-width="1"/><text x="1276" y="477" text-anchor="middle" font-weight="500">X_eTaL-graphics</text></a>
+<a href="https://github.com/softwarewrighter/console-3D" target="_blank"><title>console-3D: 3D console models (some .xtl)
+597f0f0 2026-12-23 README render: 2741 from the current accepted build (a30bac680e46)</title><rect x="1382" y="456" width="176" height="34" rx="6" fill="#eeeeec" stroke="#888" stroke-width="1"/><text x="1470" y="477" text-anchor="middle" font-weight="500">console-3D</text></a>
+<a href="https://github.com/softwarewrighter/X_eTaL-shaders" target="_blank"><title>X_eTaL-shaders: shaders written in X_eTaL, compiled to WGSL (new 2026-12-15; planned, nothing built yet)
+35d493d 2026-12-19 chore: complete Saga 1 step 6 (interface)</title><rect x="800" y="554" width="176" height="34" rx="6" fill="#cfe0fb" stroke="#888" stroke-width="1"/><text x="888" y="575" text-anchor="middle" font-weight="500">X_eTaL-shaders</text></a>
+<a href="https://github.com/softwarewrighter/X_eTaL-skills" target="_blank"><title>X_eTaL-skills: agent skills for writing X_eTaL
+9a94800 2026-12-08 1st</title><rect x="121" y="688" width="176" height="34" rx="6" fill="#f5d9d0" stroke="#888" stroke-width="1"/><text x="209" y="709" text-anchor="middle" font-weight="500">X_eTaL-skills</text></a>
+<a href="https://github.com/sw-vibe-coding/agentrail-rs" target="_blank"><title>agentrail-rs: the saga/step tool every repository uses
+not mirrored</title><rect x="315" y="688" width="176" height="34" rx="6" fill="#f5d9d0" stroke="#888" stroke-width="1"/><text x="403" y="701" text-anchor="middle" font-size="10" fill="#555">sw-vibe-coding/</text><text x="403" y="715" text-anchor="middle" font-weight="500">agentrail-rs</text></a>
+<a href="https://github.com/softwarewrighter/modular-fork" target="_blank"><title>modular-fork: Adreno GPU research; 10 .xtl files kept as evidence, no asks or pins (a very large fork, so not mirrored)
+not mirrored</title><rect x="509" y="688" width="176" height="34" rx="6" fill="#eeeeec" stroke="#888" stroke-width="1"/><text x="597" y="709" text-anchor="middle" font-weight="500">modular-fork</text></a>
+<a href="https://github.com/softwarewrighter/s1130-3D" target="_blank"><title>s1130-3D: IBM 1130 3D model (some .xtl)
+f6301d7 2026-10-31 Set each data switch state explicitly</title><rect x="703" y="688" width="176" height="34" rx="6" fill="#eeeeec" stroke="#888" stroke-width="1"/><text x="791" y="709" text-anchor="middle" font-weight="500">s1130-3D</text></a>
+<a href="https://github.com/softwarewrighter/s5100-3D" target="_blank"><title>s5100-3D: IBM 5100 3D model (some .xtl)
+50ab29c 2026-12-14 Publish the clean 5100 GLB built from e77bd0a to docs/live/5100</title><rect x="897" y="688" width="176" height="34" rx="6" fill="#eeeeec" stroke="#888" stroke-width="1"/><text x="985" y="709" text-anchor="middle" font-weight="500">s5100-3D</text></a>
+<a href="https://github.com/softwarewrighter/snowflow_demo-fork" target="_blank"><title>snowflow_demo-fork: snowflow demo ported to X_eTaL
+6745f49 2026-11-14 saga: complete fine deformable snow layer milestone</title><rect x="1091" y="688" width="176" height="34" rx="6" fill="#eeeeec" stroke="#888" stroke-width="1"/><text x="1179" y="709" text-anchor="middle" font-weight="500">snowflow_demo-fork</text></a>
+<a href="https://github.com/sw-embed/sw-ga144" target="_blank"><title>sw-ga144: GA144 work (a couple of .xtl)
+502eaff 2026-12-02 Record torus verification and changelog</title><rect x="1285" y="688" width="176" height="34" rx="6" fill="#eeeeec" stroke="#888" stroke-width="1"/><text x="1373" y="701" text-anchor="middle" font-size="10" fill="#555">sw-embed/</text><text x="1373" y="715" text-anchor="middle" font-weight="500">sw-ga144</text></a>
+<a href="https://github.com/sw-ml-study/train-xetal" target="_blank"><title>train-xetal: training LLMs to write X_eTaL (no .xtl files or asks yet)
+d60cc90 2026-11-17 Match README title to train-xetal repository</title><rect x="1479" y="688" width="176" height="34" rx="6" fill="#eeeeec" stroke="#888" stroke-width="1"/><text x="1567" y="701" text-anchor="middle" font-size="10" fill="#555">sw-ml-study/</text><text x="1567" y="715" text-anchor="middle" font-weight="500">train-xetal</text></a>
+<rect x="24" y="762" width="14" height="14" rx="3" fill="#fde2a8" stroke="#888"/><text x="43" y="773">core</text>
+<rect x="119" y="762" width="14" height="14" rx="3" fill="#dcd0f5" stroke="#888"/><text x="138" y="773">library</text>
+<rect x="214" y="762" width="14" height="14" rx="3" fill="#cfe0fb" stroke="#888"/><text x="233" y="773">extension</text>
+<rect x="309" y="762" width="14" height="14" rx="3" fill="#cdeccd" stroke="#888"/><text x="328" y="773">domain</text>
+<rect x="404" y="762" width="14" height="14" rx="3" fill="#eeeeec" stroke="#888"/><text x="423" y="773">app</text>
+<rect x="499" y="762" width="14" height="14" rx="3" fill="#f5d9d0" stroke="#888"/><text x="518" y="773">tool</text>
+<line x1="604" y1="769" x2="634" y2="769" stroke="#777" stroke-width="1.3"/><text x="640" y="773">pins</text><line x1="689" y1="769" x2="719" y2="769" stroke="#c62828" stroke-width="1.6" stroke-dasharray="6 4"/><text x="725" y="773">pin to drop (a decision) or closing a cycle</text><line x1="994" y1="769" x2="1024" y2="769" stroke="#aaa" stroke-dasharray="2 3"/><text x="1030" y="773">asks without a pin</text>
+</svg>
