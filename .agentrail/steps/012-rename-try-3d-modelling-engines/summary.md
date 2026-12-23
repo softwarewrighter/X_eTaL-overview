@@ -1,0 +1,1 @@
+Renamed try-sculta to try-3D-modelling-engines in repos.toml, data/decisions.toml and asks_parse.py; mirror moved; pages regenerated (new actions page, old one removed). Remaining old-name text is quoted from siblings' asks.

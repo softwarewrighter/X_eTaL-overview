@@ -1,8 +1,9 @@
 number = 12
 slug = "rename-try-3d-modelling-engines"
-status = "in-progress"
+status = "completed"
 description = "The user said (2026-12-22) that try-sculta (formerly try-forma) was renamed t..."
 role = "production"
 context_files = []
 created_at = "2026-12-23T18:55:17"
-commits = []
+completed_at = "2026-12-23T18:56:38"
+commits = ["1ba7175280be86b4a4acff7b57cc106d144c8656"]
