@@ -7,6 +7,7 @@ demonstration programs. Head: 9bf0ccf 2026-12-19 vendor: pin X_eTaL-libraries 4d
 
 ## As an asker
 
+- **Re-pin X_eTaL** (`XETAL_COMMIT` is 28 commits behind, pinned 2026-12-19); then re-run the gates and drop the workarounds.
 - `#8` (X_eTaL): upstream says planned. Ask: `xetal-play`: pass arrays into a program and read them back without text, or keep a session between runs
 - `docs/xetal-ml-asks.md`: no asks table read; use the common format (docs/process.md) or delete the file if nothing is asked.
 - Add a CHANGES.md (newest first, grouped by day), as X_eTaL keeps one.

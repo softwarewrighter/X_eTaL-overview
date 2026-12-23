@@ -5,10 +5,12 @@
 
 manifold studies on X_eTaL-ML. Head: f373315 2026-12-13 chore: saga topology-and-subspaces archived; saga adaptive-geometry created, its planning step first.
 
+**Stale**: no commit since 2026-12-13; this repository's place in the queue is on [the stale page](../stale.md).
+
 ## As an asker
 
 - **Re-pin X_eTaL-libraries** (`XETAL_LIBRARIES_COMMIT` is 69 commits behind, pinned 2026-11-06); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL-ML** (`XETAL_ML_COMMIT` is 99 commits behind, pinned 2026-11-29); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL-ML** (`XETAL_ML_COMMIT` is 112 commits behind, pinned 2026-11-29); then re-run the gates and drop the workarounds.
 
 ## Asked of X_eTaL-manifolds: 1 open
 

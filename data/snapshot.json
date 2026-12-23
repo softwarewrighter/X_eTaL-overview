@@ -1,23 +1,23 @@
 {
- "mirrored_at": "2026-12-19T19:18:40Z",
+ "mirrored_at": "2026-12-23T18:55:56Z",
  "repos": {
   "X_eTaL": {
    "tier": "core",
    "about": "the language: lexer, parser, types, evaluator, CLI, live demo; keeps the inbound asks ledger docs/asks.toml",
    "gh": "softwarewrighter/X_eTaL",
    "mirrored": true,
-   "head": "c8ed0ab5 2026-12-19 Merge pull request #232 from softwarewrighter/pr/trace-parens",
+   "head": "306f1648 2026-12-22 Merge pull request #242 from softwarewrighter/pr/complete-rank-session",
    "pins": {},
    "asks_files": [],
    "saga": {
     "name": "web-playground",
     "status": "active",
-    "current_step": 277,
-    "current_slug": "277-notebook-bindings-page",
-    "steps": 289
+    "current_step": 291,
+    "current_slug": "291-complete-library-index",
+    "steps": 298
    },
-   "changes": "2026-12-17",
-   "xtl_files": 320
+   "changes": "2026-12-22",
+   "xtl_files": 321
   },
   "X_eTaL-libraries": {
    "tier": "library",
@@ -31,7 +31,7 @@
      "commit": "13d763f217038285e6645fa9dcde8447034c412f",
      "lag": {
       "known": true,
-      "behind": 24,
+      "behind": 52,
       "date": "2026-12-16"
      }
     }
@@ -70,7 +70,7 @@
      "commit": "b43a5346a1fa5f433c9c2943c5cf2e960109ecac",
      "lag": {
       "known": true,
-      "behind": 49,
+      "behind": 77,
       "date": "2026-12-12"
      }
     }
@@ -120,7 +120,7 @@
      "commit": "7d726a48a1cf73bcc2b8acb8aad50d3eec0e8271",
      "lag": {
       "known": true,
-      "behind": 127,
+      "behind": 155,
       "date": "2026-12-05"
      }
     }
@@ -144,7 +144,7 @@
    "about": "tensor libraries and notebooks",
    "gh": "softwarewrighter/X_eTaL-tensors",
    "mirrored": true,
-   "head": "79375bd 2026-12-18 chore: complete Saga 2 step 4 (front-end)",
+   "head": "11abf4b 2026-12-22 chore: complete Saga 2 step 8 (inspector)",
    "pins": {
     "LIBRARIES_COMMIT": {
      "target": "X_eTaL-libraries",
@@ -160,7 +160,7 @@
      "commit": "d02110b8bdadf4ed380f9286b9d295a1849ad18c",
      "lag": {
       "known": true,
-      "behind": 27,
+      "behind": 55,
       "date": "2026-12-14"
      }
     }
@@ -172,11 +172,11 @@
    "saga": {
     "name": "shape-analysis",
     "status": "active",
-    "current_step": 5,
-    "current_slug": "005-known-shapes",
+    "current_step": 9,
+    "current_slug": "009-live-analysis",
     "steps": 10
    },
-   "changes": "2026-12-18",
+   "changes": "2026-12-22",
    "xtl_files": 117
   },
   "X_eTaL-extensions": {
@@ -227,7 +227,7 @@
      "commit": "c8b09e7aa79a8cf7b58fdd257e3568a559cba6d0",
      "lag": {
       "known": true,
-      "behind": 68,
+      "behind": 96,
       "date": "2026-12-11"
      }
     }
@@ -257,7 +257,7 @@
      "commit": "6ce09a6ba92834087739af8de52d02266f99fd2c",
      "lag": {
       "known": true,
-      "behind": 11,
+      "behind": 39,
       "date": "2026-12-17"
      }
     },
@@ -284,7 +284,7 @@
      "commit": "c0327680e5d642a89a4066904f0ed6b4fb1a8ee0",
      "lag": {
       "known": true,
-      "behind": 243,
+      "behind": 256,
       "date": "2026-10-13"
      }
     }
@@ -323,7 +323,7 @@
      "commit": "c8b09e7aa79a8cf7b58fdd257e3568a559cba6d0",
      "lag": {
       "known": true,
-      "behind": 68,
+      "behind": 96,
       "date": "2026-12-11"
      }
     }
@@ -346,7 +346,7 @@
    "about": "shaders written in X_eTaL, compiled to WGSL (new 2026-12-15; planned, nothing built yet)",
    "gh": "softwarewrighter/X_eTaL-shaders",
    "mirrored": true,
-   "head": "25de279 2026-12-17 chore: complete Saga 1 step 5 (cli)",
+   "head": "35d493d 2026-12-19 chore: complete Saga 1 step 6 (interface)",
    "pins": {
     "GPU_COMMIT": {
      "target": "X_eTaL-gpu",
@@ -380,7 +380,7 @@
      "commit": "c8b09e7aa79a8cf7b58fdd257e3568a559cba6d0",
      "lag": {
       "known": true,
-      "behind": 68,
+      "behind": 96,
       "date": "2026-12-11"
      }
     }
@@ -394,12 +394,12 @@
    "saga": {
     "name": "proof",
     "status": "active",
-    "current_step": 6,
-    "current_slug": "006-interface",
+    "current_step": 7,
+    "current_slug": "007-triangle",
     "steps": 8
    },
-   "changes": "2026-12-17",
-   "xtl_files": 49
+   "changes": "2026-12-19",
+   "xtl_files": 50
   },
   "X_eTaL-fpga": {
    "tier": "extension",
@@ -413,7 +413,7 @@
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 261,
+      "behind": 289,
       "date": "2026-11-29"
      }
     },
@@ -454,14 +454,14 @@
    "about": "machine-learning libraries and demos",
    "gh": "softwarewrighter/X_eTaL-ML",
    "mirrored": true,
-   "head": "fe64f28 2026-12-18 chore: agentrail complete step 22 (arena-custom)",
+   "head": "ef990cd 2026-12-22 chore: agentrail close step 34 (activations-more)",
    "pins": {
     "XETAL_COMMIT": {
      "target": "X_eTaL",
      "commit": "b43a5346a1fa5f433c9c2943c5cf2e960109ecac",
      "lag": {
       "known": true,
-      "behind": 49,
+      "behind": 77,
       "date": "2026-12-12"
      }
     },
@@ -486,12 +486,12 @@
    "saga": {
     "name": "muon-adamw-gated",
     "status": "active",
-    "current_step": 23,
-    "current_slug": "023-activations-more",
-    "steps": 27
+    "current_step": 27,
+    "current_slug": "027-lab-page",
+    "steps": 38
    },
-   "changes": "2026-12-18",
-   "xtl_files": 194
+   "changes": "2026-12-22",
+   "xtl_files": 202
   },
   "X_eTaL-FBP": {
    "tier": "domain",
@@ -514,7 +514,7 @@
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 261,
+      "behind": 289,
       "date": "2026-11-29"
      }
     }
@@ -553,7 +553,7 @@
      "commit": "39f9ebe667686cbdb63e54f3d31808c77c6aa41b",
      "lag": {
       "known": true,
-      "behind": 99,
+      "behind": 112,
       "date": "2026-11-29"
      }
     }
@@ -594,7 +594,7 @@
      "commit": "39f9ebe667686cbdb63e54f3d31808c77c6aa41b",
      "lag": {
       "known": true,
-      "behind": 99,
+      "behind": 112,
       "date": "2026-11-29"
      }
     }
@@ -635,7 +635,7 @@
      "commit": "c8ed0ab5c1086c78e1117c20d10f3c112f486f61",
      "lag": {
       "known": true,
-      "behind": 0,
+      "behind": 28,
       "date": "2026-12-19"
      }
     }
@@ -666,7 +666,7 @@
      "commit": "c8ed0ab5c1086c78e1117c20d10f3c112f486f61",
      "lag": {
       "known": true,
-      "behind": 0,
+      "behind": 28,
       "date": "2026-12-19"
      }
     }
@@ -689,14 +689,14 @@
    "about": "video production in X_eTaL",
    "gh": "softwarewrighter/X_eTaL-video",
    "mirrored": true,
-   "head": "0f08ac5 2026-12-18 chore: saga, al-17-tuples done, al-18-boxes begun",
+   "head": "db3a816 2026-12-23 lesson: sl-04-loops linked to its YouTube video (WGztEMcdhZ4)",
    "pins": {
     "XETAL_COMMIT": {
      "target": "X_eTaL",
      "commit": "530594b88c04101a66b088994d31732aef6b76d4",
      "lag": {
       "known": true,
-      "behind": 18,
+      "behind": 46,
       "date": "2026-12-17"
      }
     }
@@ -707,12 +707,12 @@
    "saga": {
     "name": "al-05-idioms",
     "status": "active",
-    "current_step": 30,
-    "current_slug": "030-al-18-boxes",
-    "steps": 30
+    "current_step": 35,
+    "current_slug": "035-sl-04-loops",
+    "steps": 37
    },
-   "changes": "2026-12-18",
-   "xtl_files": 73
+   "changes": "2026-12-23",
+   "xtl_files": 105
   },
   "X_eTaL-microservices": {
    "tier": "app",
@@ -726,7 +726,7 @@
      "commit": "0e0787a1a090807da1a77f1c9f6d59fbbd154547",
      "lag": {
       "known": true,
-      "behind": 131,
+      "behind": 159,
       "date": "2026-12-05"
      }
     },
@@ -770,14 +770,14 @@
    "about": "RSI study",
    "gh": "softwarewrighter/X_eTaL-RSI",
    "mirrored": true,
-   "head": "595d50e 2026-12-17 saga: complete compile step 7 (grounded-lessons)",
+   "head": "4c761b0 2026-12-19 saga: complete compile step 8 (page and report); Saga 7 done",
    "pins": {
     "XETAL_COMMIT": {
      "target": "X_eTaL",
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 261,
+      "behind": 289,
       "date": "2026-11-29"
      }
     },
@@ -796,12 +796,12 @@
    ],
    "saga": {
     "name": "compile",
-    "status": "active",
+    "status": "completed",
     "current_step": 8,
     "current_slug": "008-page-report",
     "steps": 8
    },
-   "changes": "2026-12-17",
+   "changes": "2026-12-19",
    "xtl_files": 61
   },
   "X_eTaL-RET": {
@@ -825,7 +825,7 @@
      "commit": "fb30f104de79bc8285ec4594c060383050a77e59",
      "lag": {
       "known": true,
-      "behind": 19,
+      "behind": 27,
       "date": "2026-12-11"
      }
     },
@@ -834,7 +834,7 @@
      "commit": "8e3dd8165b412972af7eb2ac165afcfda3892ea9",
      "lag": {
       "known": true,
-      "behind": 61,
+      "behind": 89,
       "date": "2026-12-11"
      }
     }
@@ -867,7 +867,7 @@
      "commit": "d9a78292dbd3f8a8d702a090aff0c86b2807ddc1",
      "lag": {
       "known": true,
-      "behind": 20,
+      "behind": 33,
       "date": "2026-12-12"
      }
     }
@@ -884,7 +884,7 @@
    "about": "weight-space learning: populations of trained networks as data (new 2026-12-13)",
    "gh": "softwarewrighter/X_eTaL-WSL",
    "mirrored": true,
-   "head": "ef5c848 2026-12-17 chore: complete step 003-bench (the speed budget, measured)",
+   "head": "3249725 2026-12-23 chore: complete step 005-zoo (the model zoo, recorded)",
    "pins": {
     "EXTENSIONS_COMMIT": {
      "target": "X_eTaL-extensions",
@@ -900,7 +900,7 @@
      "commit": "c59b7384124c702b4e4a15ac272a989f3859aa6e",
      "lag": {
       "known": true,
-      "behind": 5,
+      "behind": 18,
       "date": "2026-12-15"
      }
     }
@@ -911,12 +911,12 @@
    "saga": {
     "name": "foundations",
     "status": "active",
-    "current_step": 4,
-    "current_slug": "004-mlp",
+    "current_step": 6,
+    "current_slug": "006-inspect",
     "steps": 6
    },
-   "changes": "2026-12-17",
-   "xtl_files": 11
+   "changes": "2026-12-23",
+   "xtl_files": 22
   },
   "X_eTaL-circuits": {
    "tier": "app",
@@ -930,7 +930,7 @@
      "commit": "bcdd3530491d7277014cd650c65fa644c01e339c",
      "lag": {
       "known": true,
-      "behind": 261,
+      "behind": 289,
       "date": "2026-11-29"
      }
     },
@@ -939,7 +939,7 @@
      "commit": "39f9ebe667686cbdb63e54f3d31808c77c6aa41b",
      "lag": {
       "known": true,
-      "behind": 99,
+      "behind": 112,
       "date": "2026-11-29"
      }
     }
@@ -975,7 +975,7 @@
      "commit": "915a0756a8f73e6710aca4efad9ab521f8048178",
      "lag": {
       "known": true,
-      "behind": 102,
+      "behind": 130,
       "date": "2026-12-06"
      }
     }
@@ -998,14 +998,14 @@
    "about": "Build a Reasoning Model (from Scratch) in X_eTaL; the X_eTaL work is on feat/xetal, not main",
    "gh": "sw-ml-study/reasoning-from-scratch",
    "mirrored": true,
-   "head": "af3a1e7 2026-12-17 step xetal-tokenizer-fixtures: record completion metadata",
+   "head": "06cae43 2026-12-19 step xetal-bpe: record completion metadata",
    "pins": {
     "XETAL_COMMIT": {
      "target": "X_eTaL",
      "commit": "d1ba8a22a06ebe1493bd0c4f636c7d540e200805",
      "lag": {
       "known": true,
-      "behind": 74,
+      "behind": 102,
       "date": "2026-12-08"
      }
     },
@@ -1032,7 +1032,7 @@
      "commit": "b04bf347d605d8a960a7d7597374eebba4de653f",
      "lag": {
       "known": true,
-      "behind": 25,
+      "behind": 38,
       "date": "2026-12-11"
      }
     }
@@ -1051,7 +1051,7 @@
     "steps": 3
    },
    "changes": null,
-   "xtl_files": 41
+   "xtl_files": 43
   },
   "train-xetal": {
    "tier": "app",
@@ -1116,7 +1116,7 @@
      "commit": "8c49bd809ebeabd72658bf5a9091e5424c1e09e2",
      "lag": {
       "known": true,
-      "behind": 360,
+      "behind": 388,
       "date": "2026-11-15"
      }
     }
@@ -1138,12 +1138,12 @@
    "changes": null,
    "xtl_files": 117
   },
-  "try-sculta": {
+  "try-3D-modelling-engines": {
    "tier": "app",
-   "about": "Sculta (formerly Forma) experiments on X_eTaL-graphics; try-forma until 2026-12-15",
-   "gh": "softwarewrighter/try-sculta",
+   "about": "Sculta (formerly Forma) experiments on X_eTaL-graphics; try-forma until 2026-12-15, try-sculta until 2026-12-22",
+   "gh": "softwarewrighter/try-3D-modelling-engines",
    "mirrored": true,
-   "head": "a0d2b43 2026-12-17 step readme-and-vertical-clips: complete",
+   "head": "e06780c 2026-12-22 step bob-page: complete",
    "pins": {
     "EXTENSIONS_COMMIT": {
      "target": "X_eTaL-extensions",
@@ -1168,7 +1168,7 @@
      "commit": "711c32f2cdf2b265d8c09107acd64c90e8c1ef70",
      "lag": {
       "known": true,
-      "behind": 24,
+      "behind": 32,
       "date": "2026-11-30"
      }
     }
@@ -1179,11 +1179,11 @@
     "docs/xetal-graphics-asks.md"
    ],
    "saga": {
-    "name": "xetal-to-forma",
-    "status": "completed",
-    "current_step": 29,
-    "current_slug": "029-readme-and-vertical-clips",
-    "steps": 30
+    "name": "xetal-to-bob",
+    "status": "active",
+    "current_step": 3,
+    "current_slug": "003-bob-scene-lib",
+    "steps": 8
    },
    "changes": null,
    "xtl_files": 77
@@ -1213,7 +1213,7 @@
    "about": "3D console models (some .xtl)",
    "gh": "softwarewrighter/console-3D",
    "mirrored": true,
-   "head": "0654a09 2026-12-15 README: all nine models from the live demo, with direct links",
+   "head": "597f0f0 2026-12-23 README render: 2741 from the current accepted build (a30bac680e46)",
    "pins": {
     "EXTENSIONS_COMMIT": {
      "target": "X_eTaL-extensions",
@@ -1226,9 +1226,15 @@
     }
    },
    "asks_files": [],
-   "saga": null,
+   "saga": {
+    "name": "spot-feedback-20261222",
+    "status": "active",
+    "current_step": 27,
+    "current_slug": "027-upstream-handoff",
+    "steps": 56
+   },
    "changes": null,
-   "xtl_files": 18
+   "xtl_files": 29
   },
   "s1130-3D": {
    "tier": "app",
@@ -1266,7 +1272,7 @@
      "commit": "d284a8cb226a2681dc99adbf364c8444ad34c6a2",
      "lag": {
       "known": true,
-      "behind": 643,
+      "behind": 671,
       "date": "2026-10-08"
      }
     },
@@ -2177,7 +2183,22 @@
    "kind": "feature",
    "ask": "X_eTaL's shape lint (`xetal-shape`, in `xetal lint`) carries shapes through Core from literals, `r_eshape` and `r_equireShape`, by the catalog's rules for built-ins; its only API is `shapes(&Program) -> Vec<Diagnostic>`, and its facts and rules are private. A library cannot give it rules for its own exports, so `(2 3 r_eshape 1) ct:m_atmul 4 5 r_eshape 1` is not found before the run, and a tool for library calls must infer again the shapes the lint already knows. Asked: (a) a way to give the lint a library's rules (a `shapes_with(program, rules)` taking rules for `Global` names, or a `## shape:` line on an export read by X_eTaL itself, as this repository's `libs/<Name>/shapes.txt` writes them), and (b) its facts exposed, each node's known shape and items (`facts(&Program) -> HashMap<NodeId, Fact>`)",
    "needed_by": "Saga 2's analyzer (crates/shape-analyzer), all libraries",
-   "workaround": "the analyzer (Saga 2 steps 5 to 7) infers the shapes it needs itself and reports only library calls, leaving built-ins to `xetal lint`, so nothing is reported twice",
+   "workaround": "the analyzer (Saga 2 steps 5 to 7) infers the shapes it needs itself and reports only library calls, leaving built-ins to `xetal lint`, so nothing is reported twice; it reads each built-in's rule name from the catalog (`xetal_catalog::find`) and applies it with its own code, since the lint's is private",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL",
+   "file": "docs/xetal-asks.md",
+   "repo": "X_eTaL-tensors"
+  },
+  {
+   "id": "T8",
+   "status": "open (found at d02110b)",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "The catalog's shape rules (`shape` in builtins.toml) leave out built-ins whose result's shape follows from their operands: `r_ange` and `o_ffsets` (`n` gives a vector of `n`), `t_able` (`a 'f t_able b` gives `a`'s shape then `b`'s), `t_ranspose` and `o_\\` (the shape reversed), `e_ach` (the operand's shape, when the function gives a single value). And `e_nclose` (a box: a scalar, whose contents' shape a rule could carry). The shape lint, and a tool reusing its rules, knows nothing after one: in `rows := r_ange 10`, `rows`'s shape 10 is not known before the run. Asked: rules for these (new rule kinds where none fits)",
+   "needed_by": "Saga 2's analyzer, every demo using them (Conv's edge-detect)",
+   "workaround": "the analyzer leaves their results unknown rather than writing rules for built-ins itself; with every library's rules applied (Saga 2 step 6), 19 of the demos' 97 bound shapes are unknown before the run, most of them after one of these; and 6 of the 60 panic programs are not reported before the run (`just shapes`), since their data comes from `r_ange` or `e_nclose`",
    "theme": "",
    "positional": false,
    "target": "X_eTaL",
@@ -2828,7 +2849,7 @@
    "kind": "feature",
    "ask": "a tuple result as several program outputs: `{ p c -> ((p c_at 0.0 1.0), c) }` is refused with \"the function gives a tuple, which the device cannot return\"",
    "needed_by": "vertex stages (Saga 2 step 5)",
-   "workaround": "one lowering per component, through a wrapper `{ p c -> (a, b) := p f c` newline `a }`, which lowers; common work is then merged here",
+   "workaround": "`xetal-shader compile --vertex` is refused, naming this ask; the interface's default vertex stage is used. one lowering per component, through a wrapper `{ p c -> (a, b) := p f c` newline `a }`, which lowers; common work is then merged here",
    "theme": "",
    "positional": false,
    "target": "X_eTaL-gpu",
@@ -2993,7 +3014,7 @@
    "kind": "feature",
    "ask": "agree the interfaces `flat-v1`, `surface-v1`, `instanced-v1` and `post-v1` as versioned contracts (docs/plan.md S10): what each pipeline gives a shader and expects back",
    "needed_by": "Sagas 1 and 4",
-   "workaround": "written here from the WGSL at `GRAPHICS_COMMIT`; may change when agreed",
+   "workaround": "`interfaces/flat-v1.xtln`, written here from triangle.wgsl and triangle.rs at `GRAPHICS_COMMIT`; its module reflects as triangle.wgsl does (Naga). May change when agreed",
    "theme": "",
    "positional": false,
    "target": "X_eTaL-graphics",
@@ -3988,6 +4009,21 @@
    "ask": "The expansion's reflow (D159) broke a long line inside a lambda's parameter tuple, where the parser took no line break, so a valid one-line expansion was refused (Net's `t_rain<` for four layers, or a gated two-layer one once its fresh names passed `g9`). Landed in X_eTaL's step 272 (reflow-params, pinned here at d1ba8a22): the parser takes a line break inside a lambda's parameter `( )`, as S2 says of any `( )`, and an expansion's layout is kept only when it parses where the macro's text did (D243)",
    "needed_by": "Net (`t_rain<`, `g_radient<`)",
    "workaround": "none now: Net's step took its state as one parameter and took it apart on its first line until step m21-unwind (2026-12-08) dropped it",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL",
+   "file": "docs/xetal-asks.md",
+   "repo": "X_eTaL-ML"
+  },
+  {
+   "id": "M22",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "bug",
+   "ask": "A relative `.xtln` path given to `[]X_GET` inside a library function is found beside the library's file, not beside the program that runs (the reference: \"a relative file is found beside the program\"); and inside a function a bare `0` in the example stays any number, so the read is refused (`xtln-type`)",
+   "needed_by": "Blocks (`bk:s_chema`, `bk:f_rom`), the Model Lab's recipes",
+   "workaround": "the program reads the recipe at its top level, `bk:f_rom (file, entry) []X_GET bk:s_chema 0`; the library does no I/O",
    "theme": "",
    "positional": false,
    "target": "X_eTaL",
@@ -5942,6 +5978,21 @@
    "repo": "X_eTaL-WSP"
   },
   {
+   "id": "M1",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "feature",
+   "ask": "X_eTaL-ML takes a network-as-a-value and seeded generated tasks as libraries of its own: X_eTaL-WSP's `libs/Model` and `libs/Tasks` (read at its HEAD, 2026-12-16) are the design this repository adapted; `libs/Mlp` and `libs/Tasks` here are local copies, recorded as this workaround. Every X_eTaL project that trains networks needs the same two things; WSP, WSL (and any later zoo consumer) would share one implementation",
+   "needed_by": "Sagas 1 to 7 (every step that trains or reads a network)",
+   "workaround": "the local libraries, cited as adaptations in their docs",
+   "theme": "",
+   "positional": false,
+   "target": "X_eTaL-ML",
+   "file": "docs/asks.md",
+   "repo": "X_eTaL-WSL"
+  },
+  {
    "id": "X1",
    "status": "not yet taken; measured (rec/bench, 2026-12-17)",
    "bucket": "blocked",
@@ -5949,7 +6000,7 @@
    "kind": "speed",
    "ask": "X_eTaL Saga 22 (vector kernels; its ask M16): a kernel for `'+ '* i_nner` on Float matrices; this repository adds its numbers (training a zoo member) to the existing ask, not a new one. Measured on the Arch machine (beast48, Xeon E5-2680 v3): 280 to 350 ns a multiply-add, flat across shapes (64-square to 1024-square, and the zoo member's 1000x2x20, 1000x20x20, 1000x20x2); one 522-weight MLP's 100 epochs 144.2e6 multiply-adds in 42.3 s; a 2,000-member zoo 23.5 h of CPU",
    "needed_by": "every training loop (Saga 1 step 5 on)",
-   "workaround": "small networks, one process a core (plan L3); the zoo is 74 min at -j 48",
+   "workaround": "small networks, one process a core (plan L3); the zoo as made (rec/zoo/large) is 2 h 39 min at -j 48",
    "theme": "",
    "positional": false,
    "target": "X_eTaL",
@@ -6312,6 +6363,21 @@
    "ask": "A function with a guard whose branch signals gets `Never` as its result type and element type in `xetal type`: `l:g_uarded := { r x -> r < 1 ? \"bad\" []S_IGNAL \"no\"; d_isclose r s_elect x }` is shown as `Int -> Box Never -> Never`, while the same function without the guard is `Any a => Int -> Box a -> a`. Call sites still type-check correctly (`(1 g_uarded \"ab\" \"c\") + 1` is rejected), so only the shown and exported signature is wrong. Acceptance: the guarded function has the unguarded one's type",
    "needed_by": "the types goldens of this repository's libraries (`libs/Tokenizer` `m_erge`, `t_oken`)",
    "workaround": "none needed; goldens pin the shown type and will move when it is fixed",
+   "theme": "Asks",
+   "positional": false,
+   "target": "X_eTaL",
+   "file": "docs/xetal-asks.md",
+   "repo": "reasoning-from-scratch"
+  },
+  {
+   "id": "RX6",
+   "status": "not yet taken",
+   "bucket": "blocked",
+   "flags": [],
+   "kind": "performance",
+   "ask": "`u_nique` is quadratic in the item count: `t_ally u_nique a c_at a + 1` with `a := 3 * r_ange 64000` (128,000 Ints) takes 53 s on an M1 Max, while a scan over 224,000 items takes 0.1 s. Acceptance: `u_nique` of 128,000 Ints in well under a second (a sort or hash), same results and order",
+   "needed_by": "`libs/Tokenizer` pre-tokenization (positions reachable by doubling), any later set of ids",
+   "workaround": "a 0/1 mask of positions updated with `a_mend`, which keeps pre-tokenization linear",
    "theme": "Asks",
    "positional": false,
    "target": "X_eTaL",
@@ -6871,7 +6937,7 @@
    "positional": false,
    "target": "X_eTaL-extensions",
    "file": "docs/xetal-extensions-asks.md",
-   "repo": "try-sculta"
+   "repo": "try-3D-modelling-engines"
   },
   {
    "id": "E2",
@@ -6886,7 +6952,7 @@
    "positional": false,
    "target": "X_eTaL-extensions",
    "file": "docs/xetal-extensions-asks.md",
-   "repo": "try-sculta"
+   "repo": "try-3D-modelling-engines"
   },
   {
    "id": "T1",
@@ -6901,7 +6967,7 @@
    "positional": false,
    "target": "X_eTaL-graphics",
    "file": "docs/xetal-graphics-asks.md",
-   "repo": "try-sculta"
+   "repo": "try-3D-modelling-engines"
   },
   {
    "id": "T2",
@@ -6916,7 +6982,7 @@
    "positional": false,
    "target": "X_eTaL-graphics",
    "file": "docs/xetal-graphics-asks.md",
-   "repo": "try-sculta"
+   "repo": "try-3D-modelling-engines"
   },
   {
    "id": "T3",
@@ -6931,7 +6997,7 @@
    "positional": false,
    "target": "X_eTaL-graphics",
    "file": "docs/xetal-graphics-asks.md",
-   "repo": "try-sculta"
+   "repo": "try-3D-modelling-engines"
   },
   {
    "id": "T4",
@@ -6946,7 +7012,7 @@
    "positional": false,
    "target": "X_eTaL-graphics",
    "file": "docs/xetal-graphics-asks.md",
-   "repo": "try-sculta"
+   "repo": "try-3D-modelling-engines"
   },
   {
    "id": "T5",
@@ -6961,7 +7027,7 @@
    "positional": false,
    "target": "X_eTaL-graphics",
    "file": "docs/xetal-graphics-asks.md",
-   "repo": "try-sculta"
+   "repo": "try-3D-modelling-engines"
   },
   {
    "id": "T6",
@@ -6976,7 +7042,7 @@
    "positional": false,
    "target": "X_eTaL-graphics",
    "file": "docs/xetal-graphics-asks.md",
-   "repo": "try-sculta"
+   "repo": "try-3D-modelling-engines"
   },
   {
    "id": "T7",
@@ -6991,7 +7057,7 @@
    "positional": false,
    "target": "X_eTaL-graphics",
    "file": "docs/xetal-graphics-asks.md",
-   "repo": "try-sculta"
+   "repo": "try-3D-modelling-engines"
   },
   {
    "id": "T8",
@@ -7006,7 +7072,7 @@
    "positional": false,
    "target": "X_eTaL-graphics",
    "file": "docs/xetal-graphics-asks.md",
-   "repo": "try-sculta"
+   "repo": "try-3D-modelling-engines"
   }
  ],
  "ledger": [
@@ -8075,11 +8141,25 @@
    "here": "step 276 (notebook-bindings, D247): `Run.bindings` from `notebook_to` and `Interactive::notebook`, a `Binding` per name (statement, name, type, shape, value when at most 64 items); the live demo's page shows them in step 277"
   },
   {
+   "repo": "X_eTaL-tensors",
+   "id": "T6",
+   "state": "landed",
+   "ask": "`r_ank` over no cells gives a result without the cells' axes: `s_hape 1 'r_ev r_ank 0 2 r_eshape 1` is `0`, not `0 2`",
+   "here": "A10, D257: with no cells, f runs once on a cell of fill items to learn its result's shape (as APL and BQN); decided with the user 2026-12-18. spec/eval/rank-empty.case"
+  },
+  {
    "repo": "X_eTaL-libraries",
    "id": "X24",
    "state": "landed",
    "ask": "bitwise and, or, xor, not and shifts on whole Int arrays (Bits' emulated `b:x_or` is about 14 times slower than plain arithmetic; Random's Philox, X_eTaL-WSP's L1)",
    "here": "step 278 (bits, D248): B34, a class Bits (Int, and Byte with T12), b_itAnd b_itOr b_itXor b_itNot, s_hiftLeft (checked), s_hiftLeftWrap, s_hiftRight; decided with the user 2026-12-12. Ten xors of 32,000 words: 0.02 s, as plain arithmetic, against 1.48 s"
+  },
+  {
+   "repo": "X_eTaL-libraries",
+   "id": "X26",
+   "state": "landed",
+   "ask": "`.xtln` read and written in memory: `text []X_READ example` and `[]X_SHOW value`, so a format library reaches the one typed reader without a scratch file",
+   "here": "XN16, D256: `text []X_READ example` reads a text holding one value (no entry name) with []X_GET's rules, the type fixed where the program is compiled, the example's shape and field names checked; `[]X_SHOW value` is the canonical text []X_PUT writes, so they round-trip. spec/xtln/read-show.case and the reject-read-*, reject-show-* cases; xetal-xtln's tests/bare.rs"
   },
   {
    "repo": "reasoning-from-scratch",

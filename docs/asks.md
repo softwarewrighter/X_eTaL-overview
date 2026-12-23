@@ -27,12 +27,12 @@ Verdicts: **approved by you**, **declined by you**, **declined by your policy** 
 
 | Stage | approved by you | declined by you | declined by your policy | your call | within policy | Total |
 | ----- | --------------- | --------------- | ----------------------- | --------- | ------------- | ----- |
-| 📝 asked | 4 |  |  | 2 | 122 | 128 |
+| 📝 asked | 4 |  |  | 2 | 124 | 130 |
 | 📅 planned | 3 |  |  |  | 45 | 48 |
-| 🔧 implemented |  |  |  |  | 10 | 10 |
+| 🔧 implemented |  |  |  |  | 12 | 12 |
 | ✅ closed | 1 |  |  |  | 152 | 153 |
 | ⛔ declined |  | 2 | 16 |  | 18 | 36 |
-| all | 8 | 2 | 16 | 2 | 347 | 375 |
+| all | 8 | 2 | 16 | 2 | 351 | 379 |
 
 ## Your call (2 asks, 6 open decisions)
 
@@ -47,7 +47,7 @@ Asks that wait for your verdict, and the open questions in [decisions.md](decisi
 | -------- | -------- | -------- | ------ |
 | [D-TAILCALLS](decisions.md#d-tailcalls) | P2 | Proper tail calls (constant stack for self-calls in tail position) in the evaluator? | loops without a count |
 | [D-TEXT-BYTES](decisions.md#d-text-bytes) | P2 | Text questions still open in lang-choices section 15: normalization beyond literals, and a compact in-memory form for character arrays. | X_eTaL-libraries X16 ([]U_CHAR beyond ASCII) indirectly |
-| [D-GRAPHICS-QUESTIONS](decisions.md#d-graphics-questions) | P1 | X_eTaL-graphics' six questions to X_eTaL-extensions (G1-G8): supported third-party hosts, a registration hook, continuous drawing, API-change notices… | X_eTaL-graphics Saga 3+, evolving-game's 3D asks, try-sculta |
+| [D-GRAPHICS-QUESTIONS](decisions.md#d-graphics-questions) | P1 | X_eTaL-graphics' six questions to X_eTaL-extensions (G1-G8): supported third-party hosts, a registration hook, continuous drawing, API-change notices… | X_eTaL-graphics Saga 3+, evolving-game's 3D asks, try-3D-modelling-engines |
 | [D-ONE-XETAL](decisions.md#d-one-xetal) | P1 | Should every sibling be required to sit on one X_eTaL commit (a family-wide pin train), or may pins drift? | repositories that combine two siblings pinned at different X_eTaL commits |
 | [D-FLOAT-SCAN](decisions.md#d-float-scan) | P2 | May a scan of Floats with a built-in operand run in one pass (linear), when its rounding then differs from the definition's? | long Float scans (64 by 4096 took 14.5 s); the last open speed ask of X_eTaL-de… |
 | [D-HOST-BINDINGS](decisions.md#d-host-bindings) | P2 | The API for binding host arrays into an xetal-play run and reading results back without text (X_eTaL's Saga 23 starts with this decision). | every live page that keeps state between frames writes it as literal matrices a… |
@@ -113,7 +113,7 @@ The asker marks each declined (with this reason) and keeps or adopts the answer 
 | X_eTaL-ML | X_eTaL-fine-tuning | `FM8` |  | not planned |  |
 | X_eTaL-ML | X_eTaL-fine-tuning | `FM9` |  | not planned |  |
 
-## Implemented, not yet verified (10)
+## Implemented, not yet verified (12)
 
 Landed upstream; the asker re-pins, re-runs its gates, drops the workaround and marks the ask landed with the commit. Grouped by asker, who has to act.
 
@@ -127,20 +127,23 @@ Landed upstream; the asker re-pins, re-runs its gates, drops the workaround and 
 | X_eTaL-fpga | X_eTaL | `F6` | **Typed, shaped data files in and out** (narrowed 2026-10-07, `docs/calc-approaches.md` section 3). Input is covered today: literals, `@ i_nclude< "f… | open (planned upstream, not blocking) | within policy | X_eTaL ledger F6: landed |
 | X_eTaL-libraries | X_eTaL | `X16` | `[]U_CHAR` beyond ASCII: it takes codes 0 to 127 (`[]U_CHAR 200` is `error[domain]`), so text outside ASCII cannot be made from codes, nor its case c… | open (upstream ledger at bcdd353: planned, deferred with Unicode text… | within policy | X_eTaL ledger X16: landed |
 | X_eTaL-libraries | X_eTaL | `X23` | An empty result typed `Char` that is a numeric empty at run time: `f_ormat` of an empty number vector (typed `a -> Char`), `e_nlist` of no boxes, and… | open | within policy | X_eTaL ledger X23: landed |
+| X_eTaL-libraries | X_eTaL | `X26` | `.xtln` read and written in memory, not only in files: `text []X_READ example` (the value of an entry-free `.xtln` text, typed by the example as `[]X… | open | within policy | X_eTaL ledger X26: landed |
 | X_eTaL-shaders | X_eTaL-gpu | `GP8` | `lower_function` told which file its text is from (and which libraries to search), as `xetal_program::load_with` is. Today it loads under the name `g… | not yet taken | within policy | landed in X_eTaL-gpu 58691b5 (2026-12-16): lower_function_in, a function of a program fil… |
+| X_eTaL-tensors | X_eTaL | `T6` | `r_ank` over no cells gives a result without the cells' axes: `s_hape 1 'r_ev r_ank 0 2 r_eshape 1` is `0`, not `0 2`, though `r_ev` keeps a row's le… | open (found at d02110b) | within policy | X_eTaL ledger T6: landed |
 | reasoning-from-scratch | X_eTaL | `RX1` | Read a file's bytes as an Int vector (0 to 255), with an offset and a length, so a range of a large binary file can be read without loading it whole | not yet taken | within policy | X_eTaL ledger RX1: landed |
 
-## Asked, not yet planned (128)
+## Asked, not yet planned (130)
 
 Grouped by the repository asked, which has to plan each one (a saga step or a queued saga) or decline it with a reason.
 
-### Asked of X_eTaL (34)
+### Asked of X_eTaL (35)
 
 | Asker | Id | Ask | Asker's status | Verdict | Where | First seen |
 | ----- | -- | --- | -------------- | ------- | ----- | ---------- |
 | X_eTaL-FBP | `X3` | A guard ending in an error (`[]S_IGNAL`) makes a tuple part that only passes through infer as `Never`: `u:f_ := { (a, b) -> a < 0 ? "x" []S_IGNAL "y"… | open | within policy | X_eTaL ledger FBP3: new | 2026-11-28 |
 | X_eTaL-FBP | `X4` | A lambda given to a function that answers a closure is fixed too early: in `'{ v -> f_loor v }`, `f_loor` is `Num a => a -> Int`, and `v` defaults to… | open | within policy |  | 2026-11-29 |
 | X_eTaL-FBP | `X5` | A top-level definition used before it is written is not generic: its first use fixes its type. `u:f_l := { x -> u:g_en 1.0 c_at x }` above `u:g_en :=… | open | within policy |  | 2026-12-06 |
+| X_eTaL-ML | `M22` | A relative `.xtln` path given to `[]X_GET` inside a library function is found beside the library's file, not beside the program that runs (the refere… | not yet taken | within policy |  | 2026-12-23 |
 | X_eTaL-RET | `X1` | A faster matrix product. `'+ '* i_nner` runs at about 100 ns per multiply-add (X_eTaL's own `bench/inner.xtl`: a 64 by 512 by 64 product in about 0.2… | open (found 2026-12-01, at bcdd353; re-checked 2026-12-04 at dec771e,… | within policy |  | 2026-12-01 |
 | X_eTaL-RET | `X2` | A memory store that keeps bytes. `xetal_store::Memory`, the store a host without a file system installs, keeps text only: `put_bytes` refuses bytes t… | open (found 2026-12-08, at dec771e; not landed at 15bfe83 or at 8e3dd… | within policy |  | 2026-12-08 |
 | X_eTaL-WSL | `X1` | X_eTaL Saga 22 (vector kernels; its ask M16): a kernel for `'+ '* i_nner` on Float matrices; this repository adds its numbers (training a zoo member)… | not yet taken; measured (rec/bench, 2026-12-17) | within policy |  | 2026-12-13 |
@@ -161,22 +164,23 @@ Grouped by the repository asked, which has to plan each one (a saga step or a qu
 | X_eTaL-gpu | `G6` | **Device selection at the command line** (research7 section 11: `xetal run --target opencl FILE`), a compiler and runtime concern, not language seman… | open | within policy | X_eTaL ledger GPU6: new | 2026-10-06 |
 | X_eTaL-graphics | `G4` | a date or an order for E1 relative to Saga 3 here; until then Saga 3 measures the text channel and plans instancing from arrays sent once and updated… |  | within policy |  | 2026-12-02 |
 | X_eTaL-idiom-finder | `1` | The playground opens a program given in its URL (for example `#src=` with the program encoded), so a page can link to it with code filled in | open | within policy |  | 2026-12-07 |
-| X_eTaL-libraries | `X26` | `.xtln` read and written in memory, not only in files: `text []X_READ example` (the value of an entry-free `.xtln` text, typed by the example as `[]X… | open | within policy |  | 2026-12-17 |
 | X_eTaL-microservices | `X1` | X1. Say why a name cannot be applied. At 0e0787a, `f := { m -> m + 1 }` then `r := { m -> f m }` stops at `f m` with error[adjacent-values], "two val… | open | within policy |  | 2026-12-05 |
 | X_eTaL-shaders | `X1` | a promised crate API from source to Core: parse a program, load its libraries, give each definition's Core and source span. At X_eTaL d02110b8 X_eTaL… | not yet taken (supports X_eTaL's ledger GPU11, new there) | within policy |  | 2026-12-15 |
-| X_eTaL-tensors | `T6` | `r_ank` over no cells gives a result without the cells' axes: `s_hape 1 'r_ev r_ank 0 2 r_eshape 1` is `0`, not `0 2`, though `r_ev` keeps a row's le… | open (found at d02110b) | within policy |  | 2026-12-16 |
 | X_eTaL-tensors | `T7` | X_eTaL's shape lint (`xetal-shape`, in `xetal lint`) carries shapes through Core from literals, `r_eshape` and `r_equireShape`, by the catalog's rule… | open (found at d02110b) | within policy |  | 2026-12-18 |
+| X_eTaL-tensors | `T8` | The catalog's shape rules (`shape` in builtins.toml) leave out built-ins whose result's shape follows from their operands: `r_ange` and `o_ffsets` (`… | open (found at d02110b) | within policy |  | 2026-12-20 |
 | X_eTaL-video | `#1` | In-memory `.xtln`: read a value from text, and write a value as text, with the checks of `[]X_GET` and `[]X_PUT` (proposed as X26, 2026-12-17). Today… | open | approved by you |  | 2026-11-12 |
 | evolving-game | `#1` | A built-in join of boxed texts (raze), and cheaper copying of long texts | open | within policy |  | 2026-11-23 |
 | evolving-game | `#2` | Host events for the mouse wheel, and the keys Page Up and Page Down | open | within policy |  | 2026-12-01 |
 | reasoning-from-scratch | `RX2` | `xetal fmt` fully parenthesizes a long right-to-left chain, and past 64 levels its own output no longer parses (error[too-deep]), which breaks `parse… | not yet taken | within policy |  | 2026-12-13 |
 | reasoning-from-scratch | `RX4` | A way for `[]X_GET` (and `d_ata<`) to read a relative path from the working directory, as `[]N_GET` and `[]N_PUT` do: today a relative path is found… | not yet taken | within policy |  | 2026-12-17 |
 | reasoning-from-scratch | `RX5` | A function with a guard whose branch signals gets `Never` as its result type and element type in `xetal type`: `l:g_uarded := { r x -> r < 1 ? "bad"… | not yet taken | within policy |  | 2026-12-17 |
+| reasoning-from-scratch | `RX6` | `u_nique` is quadratic in the item count: `t_ally u_nique a c_at a + 1` with `a := 3 * r_ange 64000` (128,000 Ints) takes 53 s on an M1 Max, while a… | not yet taken | within policy |  | 2026-12-19 |
 
-### Asked of X_eTaL-ML (12)
+### Asked of X_eTaL-ML (13)
 
 | Asker | Id | Ask | Asker's status | Verdict | Where | First seen |
 | ----- | -- | --- | -------------- | ------- | ----- | ---------- |
+| X_eTaL-WSL | `M1` | X_eTaL-ML takes a network-as-a-value and seeded generated tasks as libraries of its own: X_eTaL-WSP's `libs/Model` and `libs/Tasks` (read at its HEAD… | not yet taken | within policy |  | 2026-12-22 |
 | X_eTaL-circuits | `M1` | Its proposed "in-context learning" saga and this repository split the work (D5 in [`design.md`](design.md), the user's choice). X_eTaL-ML keeps the t… | not yet taken | within policy |  | 2026-11-18 |
 | X_eTaL-circuits | `M2` | The analysis here reuses its `Attention` (`c_ausal`, `w_eights`, `s_cores`), `Norm` and `NN` libraries rather than redefining them, pinned by `XETAL_… | in use (no change asked) | within policy |  | 2026-11-18 |
 | X_eTaL-fine-tuning | `FM11` | Flow's mathematics with its symbols marked: `flow:m_ath<` draws a pipeline's stages through Equations' `e:t_ex<`; X_eTaL-libraries is adding `e:t_exS… | not yet taken | within policy |  | 2026-11-05 |
@@ -225,7 +229,7 @@ Grouped by the repository asked, which has to plan each one (a saga step or a qu
 | reasoning-from-scratch | `RE2` | A byte-level BPE tokenizer from a Hugging Face `tokenizer.json`, including its NFC normalizer and added control tokens: Text to Int ids, ids to Text | not yet taken | within policy |  | 2026-12-11 |
 | reasoning-from-scratch | `RE3` | Generic dense kernels: matrix product and matrix-vector product in f32 accumulation, portable (Accelerate on macOS, a portable or OpenBLAS path on Li… | not yet taken | within policy |  | 2026-12-11 |
 | reasoning-from-scratch | `RE4` | Resident tensors: handles to native arrays (ABI v1 reserves handle tags) so weights and the KV cache load once and RE3's kernels take handles instead… | not yet taken | within policy |  | 2026-12-11 |
-| try-sculta | `E1` | a `sculta` extension: run Sculta on a script and return what it built | open; relayed by the user | within policy |  | 2026-12-09 |
+| try-3D-modelling-engines | `E1` | a `sculta` extension: run Sculta on a script and return what it built | open; relayed by the user | within policy |  | 2026-12-09 |
 
 ### Asked of X_eTaL-fine-tuning (1)
 
@@ -386,7 +390,7 @@ Grouped by the repository doing the work.
 
 | Asker | Id | Ask | Asker's status | Verdict | Where | First seen |
 | ----- | -- | --- | -------------- | ------- | ----- | ---------- |
-| try-sculta | `T4` | skinning | planned, Saga 5 (skinning) | within policy |  | 2026-12-07 |
+| try-3D-modelling-engines | `T4` | skinning | planned, Saga 5 (skinning) | within policy |  | 2026-12-07 |
 
 ### Asked of X_eTaL-libraries (11)
 

@@ -1,0 +1,1 @@
+The user said (2026-12-22) that try-sculta (formerly try-forma) was renamed to try-3D-modelling-engines (github.com/softwarewrighter/try-3D-modelling-engines; Pages at softwarewrighter.github.io/try-3D-modelling-engines/). Rename it in the registry, curated data, scripts' comments and the mirror; refresh and regenerate every page; publish the dashboard.

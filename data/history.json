@@ -1146,6 +1146,17 @@
   },
   {
    "repo": "X_eTaL-tensors",
+   "target": "X_eTaL",
+   "id": "T8",
+   "date": "2026-12-20T08:39:15-08:00",
+   "commit": "f90de8e5",
+   "bucket": "blocked",
+   "status": "open (found at d02110b)",
+   "ask": "The catalog's shape rules (`shape` in builtins.toml) leave out built-ins whose result's shape follows from their operands: `r_ange` and `o_ffsets` (`n` gives a ",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-tensors",
    "target": "X_eTaL-libraries",
    "id": "L1",
    "date": "2026-11-29T09:50:30-08:00",
@@ -3050,12 +3061,12 @@
   {
    "repo": "X_eTaL-ML",
    "target": "X_eTaL",
-   "id": "E2",
+   "id": "E3",
    "date": "2026-10-23T07:29:48-07:00",
    "commit": "235ee83e",
    "bucket": "removed",
    "status": "removed from the asks file",
-   "ask": "A recurrence word: a sum whose term uses the one before (the sampler's sum from T down to 1, a scan) cannot be a `sum`, whose references are all to the caller's",
+   "ask": "The caller's functions by name: `D(z[k])` and `eps_theta(z[k], t, c)` are refused (`d_ecode is not a function of an equation (exp, log, sqrt, abs, max, min)`). ",
    "first": false
   },
   {
@@ -3072,12 +3083,12 @@
   {
    "repo": "X_eTaL-ML",
    "target": "X_eTaL",
-   "id": "E3",
+   "id": "E2",
    "date": "2026-10-23T07:29:48-07:00",
    "commit": "235ee83e",
    "bucket": "removed",
    "status": "removed from the asks file",
-   "ask": "The caller's functions by name: `D(z[k])` and `eps_theta(z[k], t, c)` are refused (`d_ecode is not a function of an equation (exp, log, sqrt, abs, max, min)`). ",
+   "ask": "A recurrence word: a sum whose term uses the one before (the sampler's sum from T down to 1, a scan) cannot be a `sum`, whose references are all to the caller's",
    "first": false
   },
   {
@@ -3255,6 +3266,17 @@
    "status": "landed",
    "ask": "The expansion's reflow (D159) broke a long line inside a lambda's parameter tuple, where the parser took no line break, so a valid one-line expansion was refuse",
    "first": false
+  },
+  {
+   "repo": "X_eTaL-ML",
+   "target": "X_eTaL",
+   "id": "M22",
+   "date": "2026-12-23T00:23:35+00:00",
+   "commit": "98b46a03",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "A relative `.xtln` path given to `[]X_GET` inside a library function is found beside the library's file, not beside the program that runs (the reference: \"a rel",
+   "first": true
   },
   {
    "repo": "X_eTaL-ML",
@@ -6326,6 +6348,17 @@
    "first": true
   },
   {
+   "repo": "X_eTaL-WSL",
+   "target": "X_eTaL-ML",
+   "id": "M1",
+   "date": "2026-12-22T17:48:16-08:00",
+   "commit": "3870787f",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "X_eTaL-ML takes a network-as-a-value and seeded generated tasks as libraries of its own: X_eTaL-WSP's `libs/Model` and `libs/Tasks` (read at its HEAD, 2026-12-1",
+   "first": true
+  },
+  {
    "repo": "X_eTaL-circuits",
    "target": "X_eTaL-extensions",
    "id": "X1",
@@ -6554,6 +6587,17 @@
    "bucket": "blocked",
    "status": "not yet taken",
    "ask": "A function with a guard whose branch signals gets `Never` as its result type and element type in `xetal type`: `l:g_uarded := { r x -> r < 1 ? \"bad\" []S_IGNAL \"",
+   "first": true
+  },
+  {
+   "repo": "reasoning-from-scratch",
+   "target": "X_eTaL",
+   "id": "RX6",
+   "date": "2026-12-19T18:22:12-08:00",
+   "commit": "6df4b470",
+   "bucket": "blocked",
+   "status": "not yet taken",
+   "ask": "`u_nique` is quadratic in the item count: `t_ally u_nique a c_at a + 1` with `a := 3 * r_ange 64000` (128,000 Ints) takes 53 s on an M1 Max, while a scan over 2",
    "first": true
   },
   {
@@ -7107,7 +7151,7 @@
    "first": true
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "forma",
    "id": "F1",
    "date": "2026-12-09T16:47:51-08:00",
@@ -7118,7 +7162,7 @@
    "first": true
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "forma",
    "id": "F1",
    "date": "2026-12-11T14:09:53-08:00",
@@ -7129,7 +7173,7 @@
    "first": false
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-graphics",
    "id": "T1",
    "date": "2026-12-07T19:08:53-08:00",
@@ -7140,7 +7184,7 @@
    "first": true
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-graphics",
    "id": "T2",
    "date": "2026-12-07T19:08:53-08:00",
@@ -7151,7 +7195,7 @@
    "first": true
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-graphics",
    "id": "T3",
    "date": "2026-12-07T19:08:53-08:00",
@@ -7162,7 +7206,7 @@
    "first": true
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-graphics",
    "id": "T4",
    "date": "2026-12-07T19:08:53-08:00",
@@ -7173,7 +7217,7 @@
    "first": true
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-graphics",
    "id": "T5",
    "date": "2026-12-07T19:08:53-08:00",
@@ -7184,7 +7228,7 @@
    "first": true
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-graphics",
    "id": "T6",
    "date": "2026-12-07T19:08:53-08:00",
@@ -7195,7 +7239,7 @@
    "first": true
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-extensions",
    "id": "T7",
    "date": "2026-12-07T19:08:53-08:00",
@@ -7206,7 +7250,7 @@
    "first": true
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-graphics",
    "id": "T8",
    "date": "2026-12-08T14:27:36-08:00",
@@ -7217,7 +7261,7 @@
    "first": true
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-graphics",
    "id": "T1",
    "date": "2026-12-09T12:22:25-08:00",
@@ -7228,7 +7272,7 @@
    "first": false
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-graphics",
    "id": "T2",
    "date": "2026-12-09T12:22:25-08:00",
@@ -7239,7 +7283,7 @@
    "first": false
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-graphics",
    "id": "T3",
    "date": "2026-12-09T12:22:25-08:00",
@@ -7250,7 +7294,7 @@
    "first": false
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-graphics",
    "id": "T4",
    "date": "2026-12-09T12:22:25-08:00",
@@ -7261,7 +7305,7 @@
    "first": false
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-graphics",
    "id": "T5",
    "date": "2026-12-09T12:22:25-08:00",
@@ -7272,7 +7316,7 @@
    "first": false
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-graphics",
    "id": "T6",
    "date": "2026-12-09T12:22:25-08:00",
@@ -7283,7 +7327,7 @@
    "first": false
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-graphics",
    "id": "T7",
    "date": "2026-12-09T12:22:25-08:00",
@@ -7294,7 +7338,7 @@
    "first": true
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-graphics",
    "id": "T8",
    "date": "2026-12-09T12:22:25-08:00",
@@ -7305,7 +7349,7 @@
    "first": false
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-extensions",
    "id": "T7",
    "date": "2026-12-09T12:22:25-08:00",
@@ -7316,7 +7360,7 @@
    "first": false
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-graphics",
    "id": "T6",
    "date": "2026-12-11T14:09:53-08:00",
@@ -7327,62 +7371,7 @@
    "first": false
   },
   {
-   "repo": "try-sculta",
-   "target": "X_eTaL-graphics",
-   "id": "T4",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "skinning",
-   "first": false
-  },
-  {
-   "repo": "try-sculta",
-   "target": "X_eTaL-graphics",
-   "id": "T5",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "meshes over 65,536 vertices",
-   "first": false
-  },
-  {
-   "repo": "try-sculta",
-   "target": "X_eTaL-graphics",
-   "id": "T2",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "node trees for rigid rigs",
-   "first": false
-  },
-  {
-   "repo": "try-sculta",
-   "target": "X_eTaL-graphics",
-   "id": "T1",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "instance rows with a full transform",
-   "first": false
-  },
-  {
-   "repo": "try-sculta",
-   "target": "X_eTaL-graphics",
-   "id": "T7",
-   "date": "2026-12-11T14:09:53-08:00",
-   "commit": "cc93af80",
-   "bucket": "removed",
-   "status": "removed from the asks file",
-   "ask": "pins with `d_ata<` and `[]ARGS`",
-   "first": false
-  },
-  {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-graphics",
    "id": "T3",
    "date": "2026-12-11T14:09:53-08:00",
@@ -7393,7 +7382,18 @@
    "first": false
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
+   "target": "X_eTaL-graphics",
+   "id": "T2",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "node trees for rigid rigs",
+   "first": false
+  },
+  {
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-graphics",
    "id": "T8",
    "date": "2026-12-11T14:09:53-08:00",
@@ -7404,7 +7404,51 @@
    "first": false
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
+   "target": "X_eTaL-graphics",
+   "id": "T7",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "pins with `d_ata<` and `[]ARGS`",
+   "first": false
+  },
+  {
+   "repo": "try-3D-modelling-engines",
+   "target": "X_eTaL-graphics",
+   "id": "T5",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "meshes over 65,536 vertices",
+   "first": false
+  },
+  {
+   "repo": "try-3D-modelling-engines",
+   "target": "X_eTaL-graphics",
+   "id": "T1",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "instance rows with a full transform",
+   "first": false
+  },
+  {
+   "repo": "try-3D-modelling-engines",
+   "target": "X_eTaL-graphics",
+   "id": "T4",
+   "date": "2026-12-11T14:09:53-08:00",
+   "commit": "cc93af80",
+   "bucket": "removed",
+   "status": "removed from the asks file",
+   "ask": "skinning",
+   "first": false
+  },
+  {
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-extensions",
    "id": "E1",
    "date": "2026-12-09T16:47:51-08:00",
@@ -7415,7 +7459,7 @@
    "first": true
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-extensions",
    "id": "E2",
    "date": "2026-12-09T16:47:51-08:00",
@@ -7426,7 +7470,7 @@
    "first": true
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-extensions",
    "id": "E2",
    "date": "2026-12-15T20:05:46-08:00",
@@ -7437,7 +7481,7 @@
    "first": false
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-graphics",
    "id": "T1",
    "date": "2026-12-11T14:09:53-08:00",
@@ -7448,7 +7492,7 @@
    "first": true
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-graphics",
    "id": "T2",
    "date": "2026-12-11T14:09:53-08:00",
@@ -7459,7 +7503,7 @@
    "first": true
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-graphics",
    "id": "T3",
    "date": "2026-12-11T14:09:53-08:00",
@@ -7470,7 +7514,7 @@
    "first": true
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-graphics",
    "id": "T4",
    "date": "2026-12-11T14:09:53-08:00",
@@ -7481,7 +7525,7 @@
    "first": true
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-graphics",
    "id": "T5",
    "date": "2026-12-11T14:09:53-08:00",
@@ -7492,7 +7536,7 @@
    "first": true
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-graphics",
    "id": "T6",
    "date": "2026-12-11T14:09:53-08:00",
@@ -7503,7 +7547,7 @@
    "first": true
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-graphics",
    "id": "T7",
    "date": "2026-12-11T14:09:53-08:00",
@@ -7514,7 +7558,7 @@
    "first": true
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-graphics",
    "id": "T8",
    "date": "2026-12-11T14:09:53-08:00",
@@ -7525,7 +7569,7 @@
    "first": true
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "target": "X_eTaL-graphics",
    "id": "T7",
    "date": "2026-12-11T14:44:26-08:00",
@@ -8889,28 +8933,28 @@
    "commit": "8c49bd809ebeabd72658bf5a9091e5424c1e09e2"
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "pin": "EXTENSIONS_COMMIT",
    "target": "X_eTaL-extensions",
    "date": "2026-12-08T09:19:03-08:00",
    "commit": "ecf574e458627098c8e0f414c7930f3962088b47"
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "pin": "EXTENSIONS_COMMIT",
    "target": "X_eTaL-extensions",
    "date": "2026-12-15T20:05:46-08:00",
    "commit": "4d063029f26d839493af99dadfa822c1630b2320"
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "pin": "LIBRARIES_COMMIT",
    "target": "X_eTaL-libraries",
    "date": "2026-12-07T19:44:49-08:00",
    "commit": "98e174e67b081894fc0ab4e3ac3c97784750e352"
   },
   {
-   "repo": "try-sculta",
+   "repo": "try-3D-modelling-engines",
    "pin": "TENSORS_COMMIT",
    "target": "X_eTaL-tensors",
    "date": "2026-12-09T12:52:52-08:00",
@@ -10646,6 +10690,20 @@
    "date": "2026-12-17T23:47:13+00:00",
    "state": "landed",
    "first": false
+  },
+  {
+   "repo": "X_eTaL-libraries",
+   "id": "X26",
+   "date": "2026-12-19T11:30:48-08:00",
+   "state": "landed",
+   "first": true
+  },
+  {
+   "repo": "X_eTaL-tensors",
+   "id": "T6",
+   "date": "2026-12-19T15:41:18-08:00",
+   "state": "landed",
+   "first": true
   }
  ]
 }

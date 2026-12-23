@@ -7,10 +7,10 @@ GPU acceleration. Head: 2b2ab94 2026-12-17 chore: close step 071-xetal-pin-names
 
 ## As an asker
 
-- **Re-pin X_eTaL** (`XETAL_COMMIT` is 11 commits behind, pinned 2026-12-17); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL** (`XETAL_COMMIT` is 39 commits behind, pinned 2026-12-17); then re-run the gates and drop the workarounds.
 - **Re-pin X_eTaL-extensions** (`XETAL_EXTENSIONS_COMMIT` is 273 commits behind, pinned 2026-10-12); then re-run the gates and drop the workarounds.
 - **Re-pin X_eTaL-libraries** (`XETAL_LIBRARIES_COMMIT` is 53 commits behind, pinned 2026-12-17); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL-ML** (`XETAL_ML_COMMIT` is 243 commits behind, pinned 2026-10-13); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL-ML** (`XETAL_ML_COMMIT` is 256 commits behind, pinned 2026-10-13); then re-run the gates and drop the workarounds.
 - **Pin cycle: X_eTaL-extensions <-> X_eTaL-fpga <-> X_eTaL-gpu**: X_eTaL-extensions pins X_eTaL-fpga (`FPGA_COMMIT` = `8eeedf3d`); X_eTaL-extensions pins X_eTaL-gpu (`GPU_COMMIT` = `3910b5e2`); X_eTaL-fpga pins X_eTaL-extensions (`XETAL_EXTENSIONS_COMMIT` = `0917dfae`); X_eTaL-gpu pins X_eTaL-extensions (`XETAL_EXTENSIONS_COMMIT` = `ee082313`). A pin graph must be a DAG (decision D-PIN-CYCLE).
 - **Decided (D-PIN-CYCLE)**: Take X_eTaL-extensions' handover (the gpu library code and the Blender gpu-core tool) once it asks (the user, D-PIN-CYCLE). Never pin X_eTaL-graphics or X_eTaL-shaders: shared needs go as asks, as X_eTaL-shaders' GP7 does.
 - `G1` (X_eTaL): declined by your policy (P-SMALL): An accelerator IR inside X_eTaL grows the core (decision D-ACCEL, answered by this policy). Mark it declined; meet it by: A shared extension crate (today X_eTaL-gpu's components/xir), fed by G4's stable Core dump and G11's source-to-Core crate API, which stay asks of X_eTaL.

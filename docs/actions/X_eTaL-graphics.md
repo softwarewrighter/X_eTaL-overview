@@ -8,7 +8,7 @@ graphics host and operations. Head: 82bd851 2026-12-17 chore: agentrail: Saga 5 
 ## As an asker
 
 - **Re-pin X_eTaL-extensions** (`EXTENSIONS_COMMIT` is 8 commits behind, pinned 2026-12-12); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL** (`XETAL_COMMIT` is 68 commits behind, pinned 2026-12-11); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL** (`XETAL_COMMIT` is 96 commits behind, pinned 2026-12-11); then re-run the gates and drop the workarounds.
   - breaking since your pin, step 233, 2026-12-16: **a function name's underline goes on its first letter**. a function name underlined on a later letter (`u:ab_c`, a parameter `step_`) is error[bad-name], and the message gives the right spelling. Before moving the pin, run `xetal lint --fix FILE` with the xetal you are pinned to (2dd88be0 or later): it renames the name everywhere. The lint `underline-not-first` is gone from this version.
 - **Decided (D-PIN-CYCLE)**: Never pin X_eTaL-shaders (the user, D-PIN-CYCLE): compiled shaders come as files; keep the interface files (flat-v1, surface-v1, instanced-v1, ...) here for X_eTaL-shaders to read at its pin; a test drawing its shaders lives there, or is copied here as data.
 - `G1` (X_eTaL-extensions): state a status (open, taken, landed, declined).
@@ -40,4 +40,4 @@ The overview's [asks ledger](../asks.md) is the inbound record (decision D-HUB):
 | 🔴 | evolving-game | `#7` | feature | Water that moves: the river and the sea as a translucent surface whose ripples move along a flow (two numbers, tiles a second east and south), as the Three.js… | open | 2026-12-12 |
 | 🔴 | evolving-game | `#8` | feature | Shadows and HDR for the `high` detail level: the sun's cascaded shadows, bloom on fires, the lantern and lit windows, tone mapping (X_eTaL-graphics' own steps… | open | 2026-12-12 |
 | 🔴 | evolving-game | `#9` | feature | A report a starter can read before the game opens: `xetal-gfx info --json` gives the backend, the adapters, their drivers and profiles. Wanted, in the same rep… | open | 2026-12-12 |
-| 🟡 | try-sculta | `T4` |  | skinning | planned, Saga 5 (skinning) | 2026-12-07 |
+| 🟡 | try-3D-modelling-engines | `T4` |  | skinning | planned, Saga 5 (skinning) | 2026-12-07 |

@@ -1,4 +1,4 @@
-number = 18
+number = 19
 slug = "refresh-automation"
 status = "pending"
 description = "Schedule mirror/collect/report and commit the pages; fail on a new unparsed a..."

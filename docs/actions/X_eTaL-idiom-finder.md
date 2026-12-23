@@ -10,6 +10,6 @@ idiom mining over the family's code. Head: a7af614 2026-12-07 step site: complet
 ## As an asker
 
 - **Re-pin X_eTaL-libraries** (`LIBRARIES_COMMIT` is 26 commits behind, pinned 2026-12-06); then re-run the gates and drop the workarounds.
-- **Re-pin X_eTaL** (`XETAL_COMMIT` is 102 commits behind, pinned 2026-12-06); then re-run the gates and drop the workarounds.
+- **Re-pin X_eTaL** (`XETAL_COMMIT` is 130 commits behind, pinned 2026-12-06); then re-run the gates and drop the workarounds.
   - breaking since your pin, step 233, 2026-12-16: **a function name's underline goes on its first letter**. a function name underlined on a later letter (`u:ab_c`, a parameter `step_`) is error[bad-name], and the message gives the right spelling. Before moving the pin, run `xetal lint --fix FILE` with the xetal you are pinned to (2dd88be0 or later): it renames the name everywhere. The lint `underline-not-first` is gone from this version.
 - `1` (X_eTaL): not in X_eTaL's ledger. Ask: The playground opens a program given in its URL (for example `#src=` with the program encoded), so a page can link to i…
